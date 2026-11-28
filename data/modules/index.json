@@ -34,7 +34,7 @@
   {
     "id": "vokabeln-5",
     "name": "Vokabeln 5",
-    "description": "Aufbau-Wortschatz – Alltag & Mittelstufe",
+    "description": "Basis-Wortschatz – häufigste Wörter",
     "icon": "📓",
     "type": "vocabulary",
     "file": "vokabeln-5.json"
@@ -42,7 +42,7 @@
   {
     "id": "vokabeln-6",
     "name": "Vokabeln 6",
-    "description": "Aufbau-Wortschatz – Alltag & Mittelstufe",
+    "description": "Basis-Wortschatz – häufigste Wörter",
     "icon": "📔",
     "type": "vocabulary",
     "file": "vokabeln-6.json"
@@ -82,7 +82,7 @@
   {
     "id": "vokabeln-11",
     "name": "Vokabeln 11",
-    "description": "Fortgeschrittener Wortschatz",
+    "description": "Aufbau-Wortschatz – Alltag & Mittelstufe",
     "icon": "🔖",
     "type": "vocabulary",
     "file": "vokabeln-11.json"
@@ -90,7 +90,7 @@
   {
     "id": "vokabeln-12",
     "name": "Vokabeln 12",
-    "description": "Fortgeschrittener Wortschatz",
+    "description": "Aufbau-Wortschatz – Alltag & Mittelstufe",
     "icon": "📘",
     "type": "vocabulary",
     "file": "vokabeln-12.json"
@@ -122,26 +122,18 @@
   {
     "id": "vokabeln-16",
     "name": "Vokabeln 16",
-    "description": "Meine eigene Sammlung — Wörter aus Filmen und Serien",
-    "icon": "🆕",
+    "description": "Fortgeschrittener Wortschatz",
+    "icon": "📓",
     "type": "vocabulary",
     "file": "vokabeln-16.json"
   },
   {
     "id": "vokabeln-17",
     "name": "Vokabeln 17",
-    "description": "Meine eigene Sammlung — Wörter aus Filmen und Serien",
-    "icon": "🆕",
+    "description": "Fortgeschrittener Wortschatz",
+    "icon": "📔",
     "type": "vocabulary",
     "file": "vokabeln-17.json"
-  },
-  {
-    "id": "vokabeln-new",
-    "name": "New",
-    "description": "Neue Wörter — frisch gesammelt",
-    "icon": "🆕",
-    "type": "vocabulary",
-    "file": "vokabeln-new.json"
   },
   {
     "id": "phrasen",

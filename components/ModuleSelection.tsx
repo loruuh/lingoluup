@@ -25,7 +25,7 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
     sublabel: "Anfänger · A1 – A2",
     emoji: "🌱",
     color: { accent: "#84cc16", bg: "rgba(132,204,22,0.07)", border: "rgba(132,204,22,0.22)", glow: "rgba(132,204,22,0.14)", badge: "rgba(132,204,22,0.12)" },
-    moduleIds: ["vokabeln-1", "vokabeln-2", "vokabeln-3", "vokabeln-4"],
+    moduleIds: ["vokabeln-1", "vokabeln-2", "vokabeln-3", "vokabeln-4", "vokabeln-5", "vokabeln-6"],
   },
   {
     id: "aufbau",
@@ -33,7 +33,7 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
     sublabel: "Mittelstufe · A2 – B1",
     emoji: "🔥",
     color: { accent: "#fbbf24", bg: "rgba(251,191,36,0.07)", border: "rgba(251,191,36,0.22)", glow: "rgba(251,191,36,0.14)", badge: "rgba(251,191,36,0.12)" },
-    moduleIds: ["vokabeln-5", "vokabeln-6", "vokabeln-7", "vokabeln-8", "vokabeln-9", "vokabeln-10"],
+    moduleIds: ["vokabeln-7", "vokabeln-8", "vokabeln-9", "vokabeln-10", "vokabeln-11", "vokabeln-12"],
   },
   {
     id: "fortgeschritten",
@@ -41,15 +41,7 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
     sublabel: "Oberstufe · B1 – C1",
     emoji: "🚀",
     color: { accent: "#f97316", bg: "rgba(249,115,22,0.07)", border: "rgba(249,115,22,0.22)", glow: "rgba(249,115,22,0.14)", badge: "rgba(249,115,22,0.12)" },
-    moduleIds: ["vokabeln-11", "vokabeln-12", "vokabeln-13", "vokabeln-14", "vokabeln-15"],
-  },
-  {
-    id: "sammlung",
-    label: "Meine Sammlung",
-    sublabel: "Eigene Wörter · Filme & Serien",
-    emoji: "🆕",
-    color: { accent: "#f472b6", bg: "rgba(244,114,182,0.07)", border: "rgba(244,114,182,0.22)", glow: "rgba(244,114,182,0.14)", badge: "rgba(244,114,182,0.12)" },
-    moduleIds: ["vokabeln-16", "vokabeln-17", "vokabeln-new"],
+    moduleIds: ["vokabeln-13", "vokabeln-14", "vokabeln-15", "vokabeln-16", "vokabeln-17"],
   },
   {
     id: "phrasen",
