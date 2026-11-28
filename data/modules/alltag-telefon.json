@@ -1,0 +1,359 @@
+{
+  "id": "alltag-telefon",
+  "name": "Telefon, Termine & Höflichkeit",
+  "description": "Anrufen, Termine machen, höfliche Wendungen",
+  "icon": "📞",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s8-01",
+      "spanish": "¿Diga?",
+      "german": "Hallo?",
+      "literal": "",
+      "note": "am Telefon; Spanien: ¿Diga? / ¿Dígame?; Mexiko: ¿Bueno?; viele Länder: ¿Aló?",
+      "sentence_es": "¿Diga? - Hola, buenos días, llamo por la reserva.",
+      "sentence_de": "Hallo? - Guten Tag, ich rufe wegen der Reservierung an.",
+      "audio": "",
+      "word_translations": {
+        "diga": "hallo (am Telefon)",
+        "llamo por": "ich rufe an wegen",
+        "la reserva": "der Reservierung"
+      }
+    },
+    {
+      "id": "s8-02",
+      "spanish": "¿De parte de quién?",
+      "german": "Wer ist am Apparat?",
+      "literal": "",
+      "note": "hört man am Telefon",
+      "sentence_es": "¿De parte de quién? - De parte de Anna Weber.",
+      "sentence_de": "Wer ist am Apparat? - Hier ist Anna Weber.",
+      "audio": "",
+      "word_translations": {
+        "de parte de quién": "wer ist am Apparat",
+        "de parte de": "hier ist"
+      }
+    },
+    {
+      "id": "s8-03",
+      "spanish": "¿Podría hablar con el señor Schneider?",
+      "german": "Könnte ich mit Herrn Schneider sprechen?",
+      "literal": "",
+      "note": "höflich",
+      "sentence_es": "¿Podría hablar con el señor Schneider?",
+      "sentence_de": "Könnte ich mit Herrn Schneider sprechen?",
+      "audio": "",
+      "word_translations": {
+        "podría hablar": "könnte ich sprechen",
+        "con el señor": "mit Herrn"
+      }
+    },
+    {
+      "id": "s8-04",
+      "spanish": "Un momento, no cuelgue.",
+      "german": "Einen Moment, bleiben Sie dran.",
+      "literal": "",
+      "note": "hört man am Telefon",
+      "sentence_es": "Un momento, no cuelgue.",
+      "sentence_de": "Einen Moment, bleiben Sie dran.",
+      "audio": "",
+      "word_translations": {
+        "un momento": "einen Moment",
+        "no cuelgue": "legen Sie nicht auf"
+      }
+    },
+    {
+      "id": "s8-05",
+      "spanish": "¿Quiere dejarle un mensaje?",
+      "german": "Möchten Sie eine Nachricht hinterlassen?",
+      "literal": "",
+      "note": "hört man am Telefon",
+      "sentence_es": "Ahora no está. ¿Quiere dejarle un mensaje?",
+      "sentence_de": "Er ist gerade nicht da. Möchten Sie ihm eine Nachricht hinterlassen?",
+      "audio": "",
+      "word_translations": {
+        "ahora no está": "er ist gerade nicht da",
+        "quiere dejarle": "möchten Sie ihm hinterlassen",
+        "un mensaje": "eine Nachricht"
+      }
+    },
+    {
+      "id": "s8-06",
+      "spanish": "Le llamo más tarde.",
+      "german": "Ich rufe Sie später an.",
+      "literal": "",
+      "note": "Spanien oft: le llamo; LatAm: lo / la llamo",
+      "sentence_es": "Le llamo más tarde.",
+      "sentence_de": "Ich rufe Sie später an.",
+      "audio": "",
+      "word_translations": {
+        "le llamo": "ich rufe Sie an",
+        "más tarde": "später"
+      }
+    },
+    {
+      "id": "s8-07",
+      "spanish": "Quisiera pedir una cita.",
+      "german": "Ich möchte einen Termin vereinbaren.",
+      "literal": "",
+      "note": "Argentinien: sacar un turno",
+      "sentence_es": "Quisiera pedir una cita.",
+      "sentence_de": "Ich möchte einen Termin vereinbaren.",
+      "audio": "",
+      "word_translations": {
+        "quisiera": "ich möchte",
+        "pedir una cita": "einen Termin vereinbaren"
+      }
+    },
+    {
+      "id": "s8-08",
+      "spanish": "¿Le viene bien el martes a las diez?",
+      "german": "Passt Ihnen Dienstag um zehn?",
+      "literal": "",
+      "note": "formell",
+      "sentence_es": "¿Le viene bien el martes a las diez? - Sí, perfecto.",
+      "sentence_de": "Passt Ihnen Dienstag um zehn? - Ja, perfekt.",
+      "audio": "",
+      "word_translations": {
+        "le viene bien": "passt es Ihnen",
+        "el martes": "am Dienstag",
+        "a las diez": "um zehn"
+      }
+    },
+    {
+      "id": "s8-09",
+      "spanish": "¿Podemos cambiar la cita?",
+      "german": "Können wir den Termin verschieben?",
+      "literal": "",
+      "sentence_es": "Lo siento, ¿podemos cambiar la cita al jueves?",
+      "sentence_de": "Tut mir leid, können wir den Termin auf Donnerstag verschieben?",
+      "audio": "",
+      "word_translations": {
+        "podemos cambiar": "können wir verschieben",
+        "la cita": "den Termin",
+        "al jueves": "auf Donnerstag"
+      }
+    },
+    {
+      "id": "s8-10",
+      "spanish": "Tengo que cancelar la cita.",
+      "german": "Ich muss den Termin absagen.",
+      "literal": "",
+      "sentence_es": "Tengo que cancelar la cita.",
+      "sentence_de": "Ich muss den Termin absagen.",
+      "audio": "",
+      "word_translations": {
+        "tengo que": "ich muss",
+        "cancelar": "absagen",
+        "la cita": "den Termin"
+      }
+    },
+    {
+      "id": "s8-11",
+      "spanish": "¿Me lo puede deletrear?",
+      "german": "Können Sie mir das buchstabieren?",
+      "literal": "",
+      "sentence_es": "¿Su apellido? ¿Me lo puede deletrear, por favor?",
+      "sentence_de": "Ihr Nachname? Können Sie ihn mir bitte buchstabieren?",
+      "audio": "",
+      "word_translations": {
+        "su apellido": "Ihr Nachname",
+        "me lo puede deletrear": "können Sie es mir buchstabieren"
+      }
+    },
+    {
+      "id": "s8-12",
+      "spanish": "¿Podría repetirlo, por favor?",
+      "german": "Könnten Sie das bitte wiederholen?",
+      "literal": "",
+      "note": "höflich",
+      "sentence_es": "¿Podría repetirlo, por favor?",
+      "sentence_de": "Könnten Sie das bitte wiederholen?",
+      "audio": "",
+      "word_translations": {
+        "podría": "könnten Sie",
+        "repetirlo": "es wiederholen"
+      }
+    },
+    {
+      "id": "s8-13",
+      "spanish": "¿Podría hablar un poco más despacio?",
+      "german": "Könnten Sie etwas langsamer sprechen?",
+      "literal": "",
+      "note": "vgl. Más despacio, por favor",
+      "sentence_es": "¿Podría hablar un poco más despacio?",
+      "sentence_de": "Könnten Sie etwas langsamer sprechen?",
+      "audio": "",
+      "word_translations": {
+        "podría hablar": "könnten Sie sprechen",
+        "un poco más despacio": "etwas langsamer"
+      }
+    },
+    {
+      "id": "s8-14",
+      "spanish": "Se ha cortado la llamada.",
+      "german": "Die Verbindung ist abgebrochen.",
+      "literal": "",
+      "note": "LatAm eher: Se cortó la llamada.",
+      "sentence_es": "Se ha cortado la llamada.",
+      "sentence_de": "Die Verbindung ist abgebrochen.",
+      "audio": "",
+      "word_translations": {
+        "se ha cortado": "ist abgebrochen",
+        "la llamada": "der Anruf"
+      }
+    },
+    {
+      "id": "s8-15",
+      "spanish": "Disculpe la molestia.",
+      "german": "Entschuldigen Sie die Störung.",
+      "literal": "",
+      "note": "formell",
+      "sentence_es": "Disculpe la molestia.",
+      "sentence_de": "Entschuldigen Sie die Störung.",
+      "audio": "",
+      "word_translations": {
+        "disculpe": "entschuldigen Sie",
+        "la molestia": "die Störung"
+      }
+    },
+    {
+      "id": "s8-16",
+      "spanish": "Muchas gracias por su ayuda.",
+      "german": "Vielen Dank für Ihre Hilfe.",
+      "literal": "",
+      "sentence_es": "Muchas gracias por su ayuda.",
+      "sentence_de": "Vielen Dank für Ihre Hilfe.",
+      "audio": "",
+      "word_translations": {
+        "muchas gracias": "vielen Dank",
+        "por su ayuda": "für Ihre Hilfe"
+      }
+    },
+    {
+      "id": "s8-17",
+      "spanish": "No hay de qué.",
+      "german": "Keine Ursache.",
+      "literal": "",
+      "note": "vgl. de nada",
+      "sentence_es": "Muchas gracias. - No hay de qué.",
+      "sentence_de": "Vielen Dank. - Keine Ursache.",
+      "audio": "",
+      "word_translations": {
+        "no hay de qué": "keine Ursache"
+      }
+    },
+    {
+      "id": "s8-18",
+      "spanish": "Con mucho gusto.",
+      "german": "Sehr gern.",
+      "literal": "",
+      "note": "in LatAm sehr häufig als Antwort auf Danke",
+      "sentence_es": "Gracias por la información. - Con mucho gusto.",
+      "sentence_de": "Danke für die Auskunft. - Sehr gern.",
+      "audio": "",
+      "word_translations": {
+        "con mucho gusto": "sehr gern",
+        "la información": "die Auskunft"
+      }
+    },
+    {
+      "id": "s8-19",
+      "spanish": "No se preocupe.",
+      "german": "Machen Sie sich keine Sorgen.",
+      "literal": "",
+      "note": "formell; vgl. no te preocupes",
+      "sentence_es": "Perdone el retraso. - No se preocupe.",
+      "sentence_de": "Entschuldigen Sie die Verspätung. - Machen Sie sich keine Sorgen.",
+      "audio": "",
+      "word_translations": {
+        "perdone el retraso": "entschuldigen Sie die Verspätung",
+        "no se preocupe": "machen Sie sich keine Sorgen"
+      }
+    },
+    {
+      "id": "s8-20",
+      "spanish": "Que tenga un buen día.",
+      "german": "Einen schönen Tag noch.",
+      "literal": "",
+      "note": "formell; vgl. ¡Que tengas un buen día!",
+      "sentence_es": "Que tenga un buen día.",
+      "sentence_de": "Einen schönen Tag noch.",
+      "audio": "",
+      "word_translations": {
+        "que tenga": "haben Sie",
+        "un buen día": "einen schönen Tag"
+      }
+    },
+    {
+      "id": "s8-21",
+      "spanish": "¿Le importa si abro la ventana?",
+      "german": "Stört es Sie, wenn ich das Fenster öffne?",
+      "literal": "",
+      "sentence_es": "¿Le importa si abro la ventana?",
+      "sentence_de": "Stört es Sie, wenn ich das Fenster öffne?",
+      "audio": "",
+      "word_translations": {
+        "le importa": "stört es Sie",
+        "si abro": "wenn ich öffne",
+        "la ventana": "das Fenster"
+      }
+    },
+    {
+      "id": "s8-22",
+      "spanish": "Perdone, ¿me deja pasar?",
+      "german": "Entschuldigung, darf ich mal vorbei?",
+      "literal": "",
+      "sentence_es": "Perdone, ¿me deja pasar?",
+      "sentence_de": "Entschuldigung, darf ich mal vorbei?",
+      "audio": "",
+      "word_translations": {
+        "perdone": "Entschuldigung",
+        "me deja pasar": "lassen Sie mich vorbei"
+      }
+    },
+    {
+      "id": "s8-23",
+      "spanish": "¿Sería tan amable de ayudarme?",
+      "german": "Wären Sie so freundlich, mir zu helfen?",
+      "literal": "",
+      "note": "sehr höflich",
+      "sentence_es": "¿Sería tan amable de ayudarme?",
+      "sentence_de": "Wären Sie so freundlich, mir zu helfen?",
+      "audio": "",
+      "word_translations": {
+        "sería tan amable": "wären Sie so freundlich",
+        "de ayudarme": "mir zu helfen"
+      }
+    },
+    {
+      "id": "s8-24",
+      "spanish": "Le confirmo la cita para el jueves.",
+      "german": "Ich bestätige Ihnen den Termin am Donnerstag.",
+      "literal": "",
+      "note": "hört man am Telefon oder per Nachricht",
+      "sentence_es": "Le confirmo la cita para el jueves a las cuatro.",
+      "sentence_de": "Ich bestätige Ihnen den Termin am Donnerstag um vier.",
+      "audio": "",
+      "word_translations": {
+        "le confirmo": "ich bestätige Ihnen",
+        "la cita": "den Termin",
+        "para el jueves": "am Donnerstag"
+      }
+    },
+    {
+      "id": "s8-25",
+      "spanish": "Le escribo un correo electrónico.",
+      "german": "Ich schreibe Ihnen eine E-Mail.",
+      "literal": "",
+      "sentence_es": "Le escribo un correo electrónico con todos los detalles.",
+      "sentence_de": "Ich schreibe Ihnen eine E-Mail mit allen Details.",
+      "audio": "",
+      "word_translations": {
+        "le escribo": "ich schreibe Ihnen",
+        "un correo electrónico": "eine E-Mail",
+        "todos los detalles": "alle Details"
+      }
+    }
+  ]
+}

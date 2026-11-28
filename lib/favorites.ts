@@ -1,15 +1,16 @@
 import { getVocabById, type Vocabulary } from "./spaced-repetition";
 import { moduleDataMap, type PhrasesModule } from "./ModuleContext";
 import { getFavorites, setFavorites } from "./local-storage";
+import { getCustomWordById, isCustomId } from "./custom-words";
 
 export interface FavoriteEntry extends Vocabulary {
-  source: "vocab" | "phrase";
+  source: "vocab" | "phrase" | "custom";
 }
 
 // Index aller Phrasen (p-IDs aus phrasen.json, r-IDs aus redewendungen.json, …)
 let phraseIndex: Map<string, FavoriteEntry> | null = null;
 
-function getPhraseIndex(): Map<string, FavoriteEntry> {
+export function getPhraseIndex(): Map<string, FavoriteEntry> {
   if (phraseIndex) return phraseIndex;
   phraseIndex = new Map();
   for (const mod of Object.values(moduleDataMap)) {
@@ -37,6 +38,23 @@ function getPhraseIndex(): Map<string, FavoriteEntry> {
 // Löst eine Favoriten-ID auf: erst vocabulario-es.json, dann alle Phrasen-Module
 export function resolveFavorite(id: string | number): FavoriteEntry | null {
   const key = String(id);
+  // Eigene Wörter (u-<timestamp>, nur lokal gespeichert)
+  if (isCustomId(key)) {
+    const w = getCustomWordById(key);
+    if (!w) return null;
+    return {
+      id: w.id,
+      spanish: w.spanish,
+      german: w.german,
+      type: "phrase",
+      sentence_es: "",
+      sentence_de: "",
+      audio: "",
+      note: w.note,
+      word_translations: {},
+      source: "custom",
+    };
+  }
   const vocab = getVocabById(key);
   if (vocab) return { ...vocab, source: "vocab" };
   return getPhraseIndex().get(key) ?? null;

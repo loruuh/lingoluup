@@ -1,0 +1,357 @@
+{
+  "id": "alltag-arzt",
+  "name": "Arzt, Apotheke & Notfall",
+  "description": "Beschwerden schildern, Apotheke, Hilfe holen",
+  "icon": "🏥",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s6-01",
+      "spanish": "Necesito un médico.",
+      "german": "Ich brauche einen Arzt.",
+      "literal": "",
+      "note": "Ärztin: una médica",
+      "sentence_es": "Necesito un médico, me encuentro muy mal.",
+      "sentence_de": "Ich brauche einen Arzt, mir geht es sehr schlecht.",
+      "audio": "",
+      "word_translations": {
+        "necesito": "ich brauche",
+        "un médico": "einen Arzt",
+        "me encuentro muy mal": "mir geht es sehr schlecht"
+      }
+    },
+    {
+      "id": "s6-02",
+      "spanish": "Me duele la cabeza.",
+      "german": "Ich habe Kopfschmerzen.",
+      "literal": "",
+      "note": "wörtl. Mir tut der Kopf weh",
+      "sentence_es": "Me duele la cabeza.",
+      "sentence_de": "Ich habe Kopfschmerzen.",
+      "audio": "",
+      "word_translations": {
+        "me duele": "mir tut weh",
+        "la cabeza": "der Kopf"
+      }
+    },
+    {
+      "id": "s6-03",
+      "spanish": "Tengo fiebre.",
+      "german": "Ich habe Fieber.",
+      "literal": "",
+      "sentence_es": "Tengo fiebre desde ayer.",
+      "sentence_de": "Ich habe seit gestern Fieber.",
+      "audio": "",
+      "word_translations": {
+        "tengo fiebre": "ich habe Fieber",
+        "desde ayer": "seit gestern"
+      }
+    },
+    {
+      "id": "s6-04",
+      "spanish": "¿Dónde le duele?",
+      "german": "Wo tut es Ihnen weh?",
+      "literal": "",
+      "note": "hört man beim Arzt",
+      "sentence_es": "¿Dónde le duele? - Aquí, en el estómago.",
+      "sentence_de": "Wo tut es Ihnen weh? - Hier, im Magen.",
+      "audio": "",
+      "word_translations": {
+        "dónde le duele": "wo tut es Ihnen weh",
+        "en el estómago": "im Magen"
+      }
+    },
+    {
+      "id": "s6-05",
+      "spanish": "¿Desde cuándo tiene estos síntomas?",
+      "german": "Seit wann haben Sie diese Beschwerden?",
+      "literal": "",
+      "note": "hört man beim Arzt",
+      "sentence_es": "¿Desde cuándo tiene estos síntomas? - Desde hace tres días.",
+      "sentence_de": "Seit wann haben Sie diese Beschwerden? - Seit drei Tagen.",
+      "audio": "",
+      "word_translations": {
+        "desde cuándo": "seit wann",
+        "estos síntomas": "diese Beschwerden",
+        "desde hace tres días": "seit drei Tagen"
+      }
+    },
+    {
+      "id": "s6-06",
+      "spanish": "¿Toma algún medicamento?",
+      "german": "Nehmen Sie Medikamente?",
+      "literal": "",
+      "note": "hört man beim Arzt",
+      "sentence_es": "¿Toma algún medicamento?",
+      "sentence_de": "Nehmen Sie Medikamente?",
+      "audio": "",
+      "word_translations": {
+        "toma": "nehmen Sie",
+        "algún medicamento": "irgendein Medikament"
+      }
+    },
+    {
+      "id": "s6-07",
+      "spanish": "Soy alérgico a la penicilina.",
+      "german": "Ich bin allergisch gegen Penicillin.",
+      "literal": "",
+      "note": "Frau: alérgica",
+      "sentence_es": "Soy alérgico a la penicilina.",
+      "sentence_de": "Ich bin allergisch gegen Penicillin.",
+      "audio": "",
+      "word_translations": {
+        "soy alérgico a": "ich bin allergisch gegen",
+        "la penicilina": "Penicillin"
+      }
+    },
+    {
+      "id": "s6-08",
+      "spanish": "¿Tiene algo para el dolor de garganta?",
+      "german": "Haben Sie etwas gegen Halsschmerzen?",
+      "literal": "",
+      "note": "in der Apotheke",
+      "sentence_es": "¿Tiene algo para el dolor de garganta?",
+      "sentence_de": "Haben Sie etwas gegen Halsschmerzen?",
+      "audio": "",
+      "word_translations": {
+        "tiene algo para": "haben Sie etwas gegen",
+        "el dolor de garganta": "Halsschmerzen"
+      }
+    },
+    {
+      "id": "s6-09",
+      "spanish": "¿Necesito receta?",
+      "german": "Brauche ich ein Rezept?",
+      "literal": "",
+      "sentence_es": "¿Necesito receta para este medicamento?",
+      "sentence_de": "Brauche ich für dieses Medikament ein Rezept?",
+      "audio": "",
+      "word_translations": {
+        "necesito receta": "brauche ich ein Rezept",
+        "este medicamento": "dieses Medikament"
+      }
+    },
+    {
+      "id": "s6-10",
+      "spanish": "Tómese una pastilla cada ocho horas.",
+      "german": "Nehmen Sie alle acht Stunden eine Tablette.",
+      "literal": "",
+      "note": "hört man in der Apotheke",
+      "sentence_es": "Tómese una pastilla cada ocho horas.",
+      "sentence_de": "Nehmen Sie alle acht Stunden eine Tablette.",
+      "audio": "",
+      "word_translations": {
+        "tómese": "nehmen Sie",
+        "una pastilla": "eine Tablette",
+        "cada ocho horas": "alle acht Stunden"
+      }
+    },
+    {
+      "id": "s6-11",
+      "spanish": "Estoy mareado.",
+      "german": "Mir ist schwindelig.",
+      "literal": "",
+      "note": "Frau: mareada",
+      "sentence_es": "Estoy mareado, necesito sentarme.",
+      "sentence_de": "Mir ist schwindelig, ich muss mich setzen.",
+      "audio": "",
+      "word_translations": {
+        "estoy mareado": "mir ist schwindelig",
+        "necesito sentarme": "ich muss mich setzen"
+      }
+    },
+    {
+      "id": "s6-12",
+      "spanish": "Me he torcido el tobillo.",
+      "german": "Ich habe mir den Knöchel verstaucht.",
+      "literal": "",
+      "note": "LatAm eher: Me torcí el tobillo.",
+      "sentence_es": "Me he torcido el tobillo.",
+      "sentence_de": "Ich habe mir den Knöchel verstaucht.",
+      "audio": "",
+      "word_translations": {
+        "me he torcido": "ich habe mir verstaucht",
+        "el tobillo": "den Knöchel"
+      }
+    },
+    {
+      "id": "s6-13",
+      "spanish": "¡Llame a una ambulancia!",
+      "german": "Rufen Sie einen Krankenwagen!",
+      "literal": "",
+      "note": "Notruf: Spanien 112, Mexiko 911",
+      "sentence_es": "¡Llame a una ambulancia!",
+      "sentence_de": "Rufen Sie einen Krankenwagen!",
+      "audio": "",
+      "word_translations": {
+        "llame a": "rufen Sie",
+        "una ambulancia": "einen Krankenwagen"
+      }
+    },
+    {
+      "id": "s6-14",
+      "spanish": "¡Ayuda!",
+      "german": "Hilfe!",
+      "literal": "",
+      "note": "vgl. ¡Socorro!; LatAm eher: se desmayó",
+      "sentence_es": "¡Ayuda! ¡Mi amigo se ha desmayado!",
+      "sentence_de": "Hilfe! Mein Freund ist ohnmächtig geworden!",
+      "audio": "",
+      "word_translations": {
+        "ayuda": "Hilfe",
+        "mi amigo": "mein Freund",
+        "se ha desmayado": "ist ohnmächtig geworden"
+      }
+    },
+    {
+      "id": "s6-15",
+      "spanish": "Es urgente.",
+      "german": "Es ist dringend.",
+      "literal": "",
+      "sentence_es": "Por favor, es urgente.",
+      "sentence_de": "Bitte, es ist dringend.",
+      "audio": "",
+      "word_translations": {
+        "por favor": "bitte",
+        "es urgente": "es ist dringend"
+      }
+    },
+    {
+      "id": "s6-16",
+      "spanish": "¿Dónde está el hospital más cercano?",
+      "german": "Wo ist das nächste Krankenhaus?",
+      "literal": "",
+      "sentence_es": "¿Dónde está el hospital más cercano?",
+      "sentence_de": "Wo ist das nächste Krankenhaus?",
+      "audio": "",
+      "word_translations": {
+        "el hospital": "das Krankenhaus",
+        "más cercano": "nächste"
+      }
+    },
+    {
+      "id": "s6-17",
+      "spanish": "¿Hay una farmacia de guardia?",
+      "german": "Gibt es eine Notdienst-Apotheke?",
+      "literal": "",
+      "note": "LatAm auch: farmacia de turno",
+      "sentence_es": "¿Hay una farmacia de guardia cerca de aquí?",
+      "sentence_de": "Gibt es hier in der Nähe eine Notdienst-Apotheke?",
+      "audio": "",
+      "word_translations": {
+        "hay": "gibt es",
+        "una farmacia de guardia": "eine Notdienst-Apotheke",
+        "cerca de aquí": "hier in der Nähe"
+      }
+    },
+    {
+      "id": "s6-18",
+      "spanish": "Me han robado la cartera.",
+      "german": "Mir wurde der Geldbeutel gestohlen.",
+      "literal": "",
+      "note": "LatAm eher: Me robaron la billetera.",
+      "sentence_es": "Me han robado la cartera.",
+      "sentence_de": "Mir wurde der Geldbeutel gestohlen.",
+      "audio": "",
+      "word_translations": {
+        "me han robado": "mir wurde gestohlen",
+        "la cartera": "der Geldbeutel"
+      }
+    },
+    {
+      "id": "s6-19",
+      "spanish": "He perdido mi pasaporte.",
+      "german": "Ich habe meinen Reisepass verloren.",
+      "literal": "",
+      "note": "LatAm eher: Perdí mi pasaporte.",
+      "sentence_es": "He perdido mi pasaporte.",
+      "sentence_de": "Ich habe meinen Reisepass verloren.",
+      "audio": "",
+      "word_translations": {
+        "he perdido": "ich habe verloren",
+        "mi pasaporte": "meinen Reisepass"
+      }
+    },
+    {
+      "id": "s6-20",
+      "spanish": "¿Dónde está la comisaría?",
+      "german": "Wo ist die Polizeiwache?",
+      "literal": "",
+      "note": "LatAm auch: la estación de policía",
+      "sentence_es": "¿Dónde está la comisaría?",
+      "sentence_de": "Wo ist die Polizeiwache?",
+      "audio": "",
+      "word_translations": {
+        "la comisaría": "die Polizeiwache"
+      }
+    },
+    {
+      "id": "s6-21",
+      "spanish": "Llame a la policía, por favor.",
+      "german": "Rufen Sie bitte die Polizei.",
+      "literal": "",
+      "sentence_es": "Llame a la policía, por favor.",
+      "sentence_de": "Rufen Sie bitte die Polizei.",
+      "audio": "",
+      "word_translations": {
+        "llame a": "rufen Sie",
+        "la policía": "die Polizei"
+      }
+    },
+    {
+      "id": "s6-22",
+      "spanish": "¿Tiene seguro médico?",
+      "german": "Haben Sie eine Krankenversicherung?",
+      "literal": "",
+      "note": "hört man beim Arzt",
+      "sentence_es": "¿Tiene seguro médico? - Sí, tengo un seguro de viaje.",
+      "sentence_de": "Haben Sie eine Krankenversicherung? - Ja, ich habe eine Reiseversicherung.",
+      "audio": "",
+      "word_translations": {
+        "seguro médico": "Krankenversicherung",
+        "un seguro de viaje": "eine Reiseversicherung"
+      }
+    },
+    {
+      "id": "s6-23",
+      "spanish": "Tengo tos.",
+      "german": "Ich habe Husten.",
+      "literal": "",
+      "sentence_es": "Tengo tos y me cuesta respirar.",
+      "sentence_de": "Ich habe Husten und bekomme schlecht Luft.",
+      "audio": "",
+      "word_translations": {
+        "tengo tos": "ich habe Husten",
+        "me cuesta respirar": "ich bekomme schlecht Luft"
+      }
+    },
+    {
+      "id": "s6-24",
+      "spanish": "Me he quemado con el sol.",
+      "german": "Ich habe einen Sonnenbrand.",
+      "literal": "",
+      "note": "LatAm eher: Me quemé con el sol.",
+      "sentence_es": "Me he quemado con el sol.",
+      "sentence_de": "Ich habe einen Sonnenbrand.",
+      "audio": "",
+      "word_translations": {
+        "me he quemado": "ich habe mich verbrannt",
+        "con el sol": "in der Sonne"
+      }
+    },
+    {
+      "id": "s6-25",
+      "spanish": "Le voy a recetar un antibiótico.",
+      "german": "Ich verschreibe Ihnen ein Antibiotikum.",
+      "literal": "",
+      "note": "hört man beim Arzt",
+      "sentence_es": "Le voy a recetar un antibiótico.",
+      "sentence_de": "Ich verschreibe Ihnen ein Antibiotikum.",
+      "audio": "",
+      "word_translations": {
+        "le voy a recetar": "ich werde Ihnen verschreiben",
+        "un antibiótico": "ein Antibiotikum"
+      }
+    }
+  ]
+}

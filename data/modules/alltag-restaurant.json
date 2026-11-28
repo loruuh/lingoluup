@@ -1,0 +1,368 @@
+{
+  "id": "alltag-restaurant",
+  "name": "Restaurant & Café",
+  "description": "Reservieren, bestellen, bezahlen",
+  "icon": "🍽️",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s1-01",
+      "spanish": "¿Podemos reservar una mesa?",
+      "german": "Können wir einen Tisch reservieren?",
+      "literal": "",
+      "note": "höflich",
+      "sentence_es": "¿Podemos reservar una mesa para esta noche?",
+      "sentence_de": "Können wir für heute Abend einen Tisch reservieren?",
+      "audio": "",
+      "word_translations": {
+        "reservar": "reservieren",
+        "una mesa": "einen Tisch",
+        "esta noche": "heute Abend"
+      }
+    },
+    {
+      "id": "s1-02",
+      "spanish": "¿Para cuántas personas?",
+      "german": "Für wie viele Personen?",
+      "literal": "",
+      "note": "hört man vom Personal",
+      "sentence_es": "¿Para cuántas personas? - Para cuatro, por favor.",
+      "sentence_de": "Für wie viele Personen? - Für vier, bitte.",
+      "audio": "",
+      "word_translations": {
+        "para cuántas personas": "für wie viele Personen",
+        "para cuatro": "für vier"
+      }
+    },
+    {
+      "id": "s1-03",
+      "spanish": "¿Tienen una mesa libre?",
+      "german": "Haben Sie einen freien Tisch?",
+      "literal": "",
+      "sentence_es": "¿Tienen una mesa libre en la terraza?",
+      "sentence_de": "Haben Sie einen freien Tisch auf der Terrasse?",
+      "audio": "",
+      "word_translations": {
+        "tienen": "haben Sie",
+        "libre": "frei",
+        "en la terraza": "auf der Terrasse"
+      }
+    },
+    {
+      "id": "s1-04",
+      "spanish": "¿Nos trae la carta, por favor?",
+      "german": "Bringen Sie uns bitte die Speisekarte?",
+      "literal": "",
+      "note": "LatAm auch: el menú",
+      "sentence_es": "¿Nos trae la carta, por favor? - Ahora mismo se la traigo.",
+      "sentence_de": "Bringen Sie uns bitte die Speisekarte? - Ich bringe sie Ihnen sofort.",
+      "audio": "",
+      "word_translations": {
+        "nos trae": "bringen Sie uns",
+        "la carta": "die Speisekarte",
+        "ahora mismo": "sofort"
+      }
+    },
+    {
+      "id": "s1-05",
+      "spanish": "¿Qué nos recomienda?",
+      "german": "Was empfehlen Sie uns?",
+      "literal": "",
+      "note": "formell (usted); vgl. ¿Qué recomiendas?",
+      "sentence_es": "¿Qué nos recomienda? - El pescado del día está muy bueno.",
+      "sentence_de": "Was empfehlen Sie uns? - Der Fisch des Tages ist sehr gut.",
+      "audio": "",
+      "word_translations": {
+        "nos recomienda": "empfehlen Sie uns",
+        "el pescado del día": "der Fisch des Tages"
+      }
+    },
+    {
+      "id": "s1-06",
+      "spanish": "¿Ya saben qué van a pedir?",
+      "german": "Wissen Sie schon, was Sie bestellen möchten?",
+      "literal": "",
+      "note": "hört man vom Personal",
+      "sentence_es": "¿Ya saben qué van a pedir? - Sí, ya estamos listos.",
+      "sentence_de": "Wissen Sie schon, was Sie bestellen möchten? - Ja, wir sind so weit.",
+      "audio": "",
+      "word_translations": {
+        "ya saben": "wissen Sie schon",
+        "pedir": "bestellen",
+        "estamos listos": "wir sind so weit"
+      }
+    },
+    {
+      "id": "s1-07",
+      "spanish": "Para mí, la ensalada, por favor.",
+      "german": "Für mich bitte den Salat.",
+      "literal": "",
+      "sentence_es": "Para mí, la ensalada, por favor.",
+      "sentence_de": "Für mich bitte den Salat.",
+      "audio": "",
+      "word_translations": {
+        "para mí": "für mich",
+        "la ensalada": "den Salat"
+      }
+    },
+    {
+      "id": "s1-08",
+      "spanish": "¿Qué van a tomar?",
+      "german": "Was möchten Sie trinken?",
+      "literal": "",
+      "note": "hört man vom Personal; tomar = trinken / nehmen",
+      "sentence_es": "¿Qué van a tomar? - Un agua sin gas y una cerveza.",
+      "sentence_de": "Was möchten Sie trinken? - Ein stilles Wasser und ein Bier.",
+      "audio": "",
+      "word_translations": {
+        "qué van a tomar": "was möchten Sie trinken",
+        "un agua sin gas": "ein stilles Wasser",
+        "una cerveza": "ein Bier"
+      }
+    },
+    {
+      "id": "s1-09",
+      "spanish": "Un zumo de naranja, por favor.",
+      "german": "Einen Orangensaft, bitte.",
+      "literal": "",
+      "note": "Spanien: zumo, LatAm: jugo",
+      "sentence_es": "Un zumo de naranja, por favor. Sin hielo.",
+      "sentence_de": "Einen Orangensaft, bitte. Ohne Eis.",
+      "audio": "",
+      "word_translations": {
+        "un zumo de naranja": "einen Orangensaft",
+        "sin hielo": "ohne Eis"
+      }
+    },
+    {
+      "id": "s1-10",
+      "spanish": "Un café con leche, por favor.",
+      "german": "Einen Milchkaffee, bitte.",
+      "literal": "",
+      "sentence_es": "Un café con leche, por favor. Y para mi amiga, un té.",
+      "sentence_de": "Einen Milchkaffee, bitte. Und für meine Freundin einen Tee.",
+      "audio": "",
+      "word_translations": {
+        "un café con leche": "einen Milchkaffee",
+        "para mi amiga": "für meine Freundin",
+        "un té": "einen Tee"
+      }
+    },
+    {
+      "id": "s1-11",
+      "spanish": "¿Tienen platos vegetarianos?",
+      "german": "Haben Sie vegetarische Gerichte?",
+      "literal": "",
+      "sentence_es": "¿Tienen platos vegetarianos?",
+      "sentence_de": "Haben Sie vegetarische Gerichte?",
+      "audio": "",
+      "word_translations": {
+        "tienen": "haben Sie",
+        "platos vegetarianos": "vegetarische Gerichte"
+      }
+    },
+    {
+      "id": "s1-12",
+      "spanish": "Soy alérgico a los frutos secos.",
+      "german": "Ich bin allergisch gegen Nüsse.",
+      "literal": "",
+      "note": "Frau: alérgica; LatAm oft: nueces",
+      "sentence_es": "Soy alérgico a los frutos secos. ¿Este plato lleva?",
+      "sentence_de": "Ich bin allergisch gegen Nüsse. Sind in diesem Gericht welche?",
+      "audio": "",
+      "word_translations": {
+        "soy alérgico a": "ich bin allergisch gegen",
+        "los frutos secos": "Nüsse",
+        "este plato": "dieses Gericht",
+        "lleva": "enthält"
+      }
+    },
+    {
+      "id": "s1-13",
+      "spanish": "¿Está todo bien?",
+      "german": "Ist alles in Ordnung?",
+      "literal": "",
+      "note": "hört man vom Personal",
+      "sentence_es": "¿Está todo bien? - Sí, está todo buenísimo, gracias.",
+      "sentence_de": "Ist alles in Ordnung? - Ja, alles ist sehr lecker, danke.",
+      "audio": "",
+      "word_translations": {
+        "está todo bien": "ist alles in Ordnung",
+        "buenísimo": "sehr lecker"
+      }
+    },
+    {
+      "id": "s1-14",
+      "spanish": "¿Desean algo más?",
+      "german": "Möchten Sie noch etwas?",
+      "literal": "",
+      "note": "hört man vom Personal; formell",
+      "sentence_es": "¿Desean algo más? - No, eso es todo, gracias.",
+      "sentence_de": "Möchten Sie noch etwas? - Nein, das ist alles, danke.",
+      "audio": "",
+      "word_translations": {
+        "desean": "möchten Sie",
+        "algo más": "noch etwas",
+        "eso es todo": "das ist alles"
+      }
+    },
+    {
+      "id": "s1-15",
+      "spanish": "¿Me trae un poco más de pan?",
+      "german": "Bringen Sie mir bitte noch etwas Brot?",
+      "literal": "",
+      "sentence_es": "¿Me trae un poco más de pan?",
+      "sentence_de": "Bringen Sie mir bitte noch etwas Brot?",
+      "audio": "",
+      "word_translations": {
+        "me trae": "bringen Sie mir",
+        "un poco más de": "noch etwas",
+        "pan": "Brot"
+      }
+    },
+    {
+      "id": "s1-16",
+      "spanish": "¿Nos trae otra botella de agua?",
+      "german": "Bringen Sie uns noch eine Flasche Wasser?",
+      "literal": "",
+      "sentence_es": "¿Nos trae otra botella de agua?",
+      "sentence_de": "Bringen Sie uns noch eine Flasche Wasser?",
+      "audio": "",
+      "word_translations": {
+        "nos trae": "bringen Sie uns",
+        "otra botella": "noch eine Flasche",
+        "de agua": "Wasser"
+      }
+    },
+    {
+      "id": "s1-17",
+      "spanish": "Nos gustaría pagar.",
+      "german": "Wir würden gern bezahlen.",
+      "literal": "",
+      "note": "höflich",
+      "sentence_es": "Perdone, nos gustaría pagar.",
+      "sentence_de": "Entschuldigung, wir würden gern bezahlen.",
+      "audio": "",
+      "word_translations": {
+        "perdone": "Entschuldigung",
+        "nos gustaría": "wir würden gern",
+        "pagar": "bezahlen"
+      }
+    },
+    {
+      "id": "s1-18",
+      "spanish": "¿Juntos o por separado?",
+      "german": "Zusammen oder getrennt?",
+      "literal": "",
+      "note": "hört man vom Personal beim Bezahlen",
+      "sentence_es": "¿Juntos o por separado? - Juntos, por favor.",
+      "sentence_de": "Zusammen oder getrennt? - Zusammen, bitte.",
+      "audio": "",
+      "word_translations": {
+        "juntos": "zusammen",
+        "por separado": "getrennt"
+      }
+    },
+    {
+      "id": "s1-19",
+      "spanish": "¿Está incluido el servicio?",
+      "german": "Ist die Bedienung inbegriffen?",
+      "literal": "",
+      "note": "in einigen Ländern Lateinamerikas stehen 10 % Service schon auf der Rechnung",
+      "sentence_es": "¿Está incluido el servicio en la cuenta?",
+      "sentence_de": "Ist die Bedienung in der Rechnung inbegriffen?",
+      "audio": "",
+      "word_translations": {
+        "está incluido": "ist inbegriffen",
+        "el servicio": "die Bedienung",
+        "en la cuenta": "in der Rechnung"
+      }
+    },
+    {
+      "id": "s1-20",
+      "spanish": "Quédese con el cambio.",
+      "german": "Stimmt so.",
+      "literal": "",
+      "note": "wörtl. Behalten Sie das Wechselgeld; Spanien oft: Quédese con la vuelta; Lateinamerika: el vuelto (Kolumbien: las vueltas)",
+      "sentence_es": "Aquí tiene. Quédese con el cambio.",
+      "sentence_de": "Bitte schön. Stimmt so.",
+      "audio": "",
+      "word_translations": {
+        "aquí tiene": "bitte schön (beim Geben)",
+        "quédese con": "behalten Sie",
+        "el cambio": "das Wechselgeld"
+      }
+    },
+    {
+      "id": "s1-21",
+      "spanish": "¿Es para tomar aquí o para llevar?",
+      "german": "Zum Hieressen oder zum Mitnehmen?",
+      "literal": "",
+      "note": "hört man im Café",
+      "sentence_es": "¿Es para tomar aquí o para llevar? - Para llevar, por favor.",
+      "sentence_de": "Zum Hieressen oder zum Mitnehmen? - Zum Mitnehmen, bitte.",
+      "audio": "",
+      "word_translations": {
+        "para tomar aquí": "zum Hieressen",
+        "para llevar": "zum Mitnehmen"
+      }
+    },
+    {
+      "id": "s1-22",
+      "spanish": "¿Me trae otro tenedor, por favor?",
+      "german": "Bringen Sie mir bitte noch eine Gabel?",
+      "literal": "",
+      "sentence_es": "¿Me trae otro tenedor, por favor?",
+      "sentence_de": "Bringen Sie mir bitte noch eine Gabel?",
+      "audio": "",
+      "word_translations": {
+        "me trae": "bringen Sie mir",
+        "otro tenedor": "noch eine Gabel"
+      }
+    },
+    {
+      "id": "s1-23",
+      "spanish": "Esto no es lo que pedí.",
+      "german": "Das habe ich nicht bestellt.",
+      "literal": "",
+      "note": "freundlich bleiben: mit Disculpe beginnen",
+      "sentence_es": "Disculpe, esto no es lo que pedí.",
+      "sentence_de": "Entschuldigung, das habe ich nicht bestellt.",
+      "audio": "",
+      "word_translations": {
+        "disculpe": "Entschuldigung",
+        "esto no es": "das ist nicht",
+        "lo que pedí": "was ich bestellt habe"
+      }
+    },
+    {
+      "id": "s1-24",
+      "spanish": "La comida estaba riquísima.",
+      "german": "Das Essen war köstlich.",
+      "literal": "",
+      "sentence_es": "Gracias, la comida estaba riquísima.",
+      "sentence_de": "Danke, das Essen war köstlich.",
+      "audio": "",
+      "word_translations": {
+        "la comida": "das Essen",
+        "estaba": "war",
+        "riquísima": "köstlich"
+      }
+    },
+    {
+      "id": "s1-25",
+      "spanish": "¿Tienen menú del día?",
+      "german": "Haben Sie ein Tagesmenü?",
+      "literal": "",
+      "note": "Spanien: menú del día; LatAm auch: menú ejecutivo, Mexiko: comida corrida",
+      "sentence_es": "¿Tienen menú del día? - Sí, son doce euros con bebida y postre.",
+      "sentence_de": "Haben Sie ein Tagesmenü? - Ja, zwölf Euro mit Getränk und Nachtisch.",
+      "audio": "",
+      "word_translations": {
+        "menú del día": "Tagesmenü",
+        "con bebida": "mit Getränk",
+        "postre": "Nachtisch"
+      }
+    }
+  ]
+}

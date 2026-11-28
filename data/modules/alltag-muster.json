@@ -1,0 +1,341 @@
+{
+  "id": "alltag-muster",
+  "name": "Baukasten-Muster",
+  "description": "Satzmuster zum Abwandeln: tomaría, ahora mismo, apetece, ha sido, se presenta",
+  "icon": "🧩",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s9-01",
+      "spanish": "Ella tomaría lo mismo.",
+      "german": "Sie würde dasselbe nehmen.",
+      "literal": "",
+      "note": "Muster: tomaría = würde nehmen (Konditional, höflich)",
+      "sentence_es": "¿Y para la señora? - Ella tomaría lo mismo.",
+      "sentence_de": "Und für die Dame? - Sie würde dasselbe nehmen.",
+      "audio": "",
+      "word_translations": {
+        "para la señora": "für die Dame",
+        "ella tomaría": "sie würde nehmen",
+        "lo mismo": "dasselbe"
+      }
+    },
+    {
+      "id": "s9-02",
+      "spanish": "Yo tomaría lo mismo que ella.",
+      "german": "Ich würde dasselbe nehmen wie sie.",
+      "literal": "",
+      "note": "Muster: lo mismo que … = dasselbe wie …",
+      "sentence_es": "Yo tomaría lo mismo que ella.",
+      "sentence_de": "Ich würde dasselbe nehmen wie sie.",
+      "audio": "",
+      "word_translations": {
+        "yo tomaría": "ich würde nehmen",
+        "lo mismo que ella": "dasselbe wie sie"
+      }
+    },
+    {
+      "id": "s9-03",
+      "spanish": "Ya hemos pedido.",
+      "german": "Wir haben schon bestellt.",
+      "literal": "",
+      "note": "Lateinamerika eher: Ya pedimos.",
+      "sentence_es": "¿Les tomo nota? - Gracias, ya hemos pedido.",
+      "sentence_de": "Darf ich Ihre Bestellung aufnehmen? - Danke, wir haben schon bestellt.",
+      "audio": "",
+      "word_translations": {
+        "les tomo nota": "darf ich Ihre Bestellung aufnehmen",
+        "ya hemos pedido": "wir haben schon bestellt"
+      }
+    },
+    {
+      "id": "s9-04",
+      "spanish": "¿Podemos cargar las bebidas a la habitación?",
+      "german": "Können wir die Getränke aufs Zimmer schreiben lassen?",
+      "literal": "",
+      "note": "Muster: cargar a la habitación = aufs Zimmer schreiben",
+      "sentence_es": "¿Podemos cargar las bebidas a la habitación?",
+      "sentence_de": "Können wir die Getränke aufs Zimmer schreiben lassen?",
+      "audio": "",
+      "word_translations": {
+        "podemos cargar": "können wir schreiben lassen",
+        "las bebidas": "die Getränke",
+        "a la habitación": "aufs Zimmer"
+      }
+    },
+    {
+      "id": "s9-05",
+      "spanish": "¿Cómo se pronuncia esto?",
+      "german": "Wie spricht man das aus?",
+      "literal": "",
+      "note": "Muster: ¿Cómo se + Verb? = Wie … man?",
+      "sentence_es": "Perdone, ¿cómo se pronuncia esto?",
+      "sentence_de": "Entschuldigung, wie spricht man das aus?",
+      "audio": "",
+      "word_translations": {
+        "cómo se pronuncia": "wie spricht man aus",
+        "esto": "das"
+      }
+    },
+    {
+      "id": "s9-06",
+      "spanish": "¿En qué trabajas?",
+      "german": "Was arbeitest du?",
+      "literal": "",
+      "note": "du-Form; vgl. ¿A qué te dedicas?",
+      "sentence_es": "¿En qué trabajas? - Soy enfermera.",
+      "sentence_de": "Was arbeitest du? - Ich bin Krankenschwester.",
+      "audio": "",
+      "word_translations": {
+        "en qué trabajas": "was arbeitest du",
+        "soy enfermera": "ich bin Krankenschwester"
+      }
+    },
+    {
+      "id": "s9-07",
+      "spanish": "¿En qué trabaja?",
+      "german": "Was arbeiten Sie?",
+      "literal": "",
+      "note": "Sie-Form (formell)",
+      "sentence_es": "¿En qué trabaja? - Soy ingeniero.",
+      "sentence_de": "Was arbeiten Sie? - Ich bin Ingenieur.",
+      "audio": "",
+      "word_translations": {
+        "en qué trabaja": "was arbeiten Sie",
+        "soy ingeniero": "ich bin Ingenieur"
+      }
+    },
+    {
+      "id": "s9-08",
+      "spanish": "¿Me das tu número de teléfono?",
+      "german": "Kannst du mir deine Telefonnummer geben?",
+      "literal": "",
+      "note": "du-Form; vgl. ¿Me das tu número?",
+      "sentence_es": "¿Me das tu número de teléfono?",
+      "sentence_de": "Kannst du mir deine Telefonnummer geben?",
+      "audio": "",
+      "word_translations": {
+        "me das": "gibst du mir",
+        "tu número de teléfono": "deine Telefonnummer"
+      }
+    },
+    {
+      "id": "s9-09",
+      "spanish": "¿Me da su número de teléfono?",
+      "german": "Können Sie mir Ihre Telefonnummer geben?",
+      "literal": "",
+      "note": "Sie-Form (formell)",
+      "sentence_es": "Para la reserva, ¿me da su número de teléfono?",
+      "sentence_de": "Für die Reservierung: Können Sie mir Ihre Telefonnummer geben?",
+      "audio": "",
+      "word_translations": {
+        "para la reserva": "für die Reservierung",
+        "me da": "geben Sie mir",
+        "su número de teléfono": "Ihre Telefonnummer"
+      }
+    },
+    {
+      "id": "s9-10",
+      "spanish": "Ahora mismo estoy en el supermercado.",
+      "german": "Ich bin gerade im Supermarkt.",
+      "literal": "",
+      "note": "Muster: ahora mismo = genau jetzt / sofort",
+      "sentence_es": "Ahora mismo estoy en el supermercado.",
+      "sentence_de": "Ich bin gerade im Supermarkt.",
+      "audio": "",
+      "word_translations": {
+        "ahora mismo": "gerade (jetzt)",
+        "estoy": "ich bin",
+        "en el supermercado": "im Supermarkt"
+      }
+    },
+    {
+      "id": "s9-11",
+      "spanish": "Ahora mismo no puedo hablar.",
+      "german": "Ich kann gerade nicht sprechen.",
+      "literal": "",
+      "note": "Muster: ahora mismo = genau jetzt / sofort",
+      "sentence_es": "Ahora mismo no puedo hablar, te llamo luego.",
+      "sentence_de": "Ich kann gerade nicht sprechen, ich rufe dich später an.",
+      "audio": "",
+      "word_translations": {
+        "ahora mismo": "gerade (jetzt)",
+        "no puedo hablar": "ich kann nicht sprechen",
+        "te llamo luego": "ich rufe dich später an"
+      }
+    },
+    {
+      "id": "s9-12",
+      "spanish": "Ahora mismo voy.",
+      "german": "Ich komme sofort.",
+      "literal": "",
+      "note": "Muster: ahora mismo = genau jetzt / sofort",
+      "sentence_es": "¡La cena está lista! - ¡Ahora mismo voy!",
+      "sentence_de": "Das Abendessen ist fertig! - Ich komme sofort!",
+      "audio": "",
+      "word_translations": {
+        "la cena está lista": "das Abendessen ist fertig",
+        "ahora mismo voy": "ich komme sofort"
+      }
+    },
+    {
+      "id": "s9-13",
+      "spanish": "¿Os apetece un café?",
+      "german": "Habt ihr Lust auf einen Kaffee?",
+      "literal": "",
+      "note": "Muster: apetecer + Substantiv/Infinitiv; v.a. Spanien, in Lateinamerika eher 'quieren'; os = euch (nur Spanien)",
+      "sentence_es": "¿Os apetece un café?",
+      "sentence_de": "Habt ihr Lust auf einen Kaffee?",
+      "audio": "",
+      "word_translations": {
+        "os apetece": "habt ihr Lust auf",
+        "un café": "einen Kaffee"
+      }
+    },
+    {
+      "id": "s9-14",
+      "spanish": "¿Te apetece salir a cenar?",
+      "german": "Hast du Lust, essen zu gehen?",
+      "literal": "",
+      "note": "Muster: apetecer + Substantiv/Infinitiv; v.a. Spanien, in Lateinamerika eher 'quieren'",
+      "sentence_es": "¿Te apetece salir a cenar?",
+      "sentence_de": "Hast du Lust, essen zu gehen?",
+      "audio": "",
+      "word_translations": {
+        "te apetece": "hast du Lust",
+        "salir a cenar": "zum Abendessen ausgehen"
+      }
+    },
+    {
+      "id": "s9-15",
+      "spanish": "¿Os apetece ir a la playa?",
+      "german": "Habt ihr Lust, an den Strand zu gehen?",
+      "literal": "",
+      "note": "Muster: apetecer + Substantiv/Infinitiv; v.a. Spanien, in Lateinamerika eher 'quieren'; os = euch (nur Spanien)",
+      "sentence_es": "¿Os apetece ir a la playa?",
+      "sentence_de": "Habt ihr Lust, an den Strand zu gehen?",
+      "audio": "",
+      "word_translations": {
+        "os apetece": "habt ihr Lust",
+        "ir a la playa": "an den Strand gehen"
+      }
+    },
+    {
+      "id": "s9-16",
+      "spanish": "Ha sido muy bonito estar aquí.",
+      "german": "Es war sehr schön, hier zu sein.",
+      "literal": "",
+      "note": "Muster: ha sido + Adjektiv/Substantiv = es war (abgeschlossen, mit Bezug zu heute); Lateinamerika eher: fue",
+      "sentence_es": "Ha sido muy bonito estar aquí.",
+      "sentence_de": "Es war sehr schön, hier zu sein.",
+      "audio": "",
+      "word_translations": {
+        "ha sido": "es war",
+        "muy bonito": "sehr schön",
+        "estar aquí": "hier zu sein"
+      }
+    },
+    {
+      "id": "s9-17",
+      "spanish": "Ha sido un día muy largo.",
+      "german": "Es war ein sehr langer Tag.",
+      "literal": "",
+      "note": "Muster: ha sido + Adjektiv/Substantiv = es war (abgeschlossen, mit Bezug zu heute); Lateinamerika eher: fue",
+      "sentence_es": "Ha sido un día muy largo.",
+      "sentence_de": "Es war ein sehr langer Tag.",
+      "audio": "",
+      "word_translations": {
+        "ha sido": "es war",
+        "un día muy largo": "ein sehr langer Tag"
+      }
+    },
+    {
+      "id": "s9-18",
+      "spanish": "Ha sido muy divertido.",
+      "german": "Es hat viel Spaß gemacht.",
+      "literal": "",
+      "note": "Muster: ha sido + Adjektiv/Substantiv = es war (abgeschlossen, mit Bezug zu heute); Lateinamerika eher: fue",
+      "sentence_es": "Gracias por la fiesta, ha sido muy divertido.",
+      "sentence_de": "Danke für die Party, es hat viel Spaß gemacht.",
+      "audio": "",
+      "word_translations": {
+        "gracias por la fiesta": "danke für die Party",
+        "ha sido muy divertido": "es hat viel Spaß gemacht"
+      }
+    },
+    {
+      "id": "s9-19",
+      "spanish": "¿Qué tal el viaje?",
+      "german": "Wie war die Reise?",
+      "literal": "",
+      "note": "Muster: ¿Qué tal + Substantiv? = Wie war / ist …?",
+      "sentence_es": "¿Qué tal el viaje? - El viaje ha sido muy bonito.",
+      "sentence_de": "Wie war die Reise? - Die Reise war sehr schön.",
+      "audio": "",
+      "word_translations": {
+        "qué tal": "wie war",
+        "el viaje": "die Reise",
+        "ha sido muy bonito": "war sehr schön"
+      }
+    },
+    {
+      "id": "s9-20",
+      "spanish": "El viaje ha sido muy bonito.",
+      "german": "Die Reise war sehr schön.",
+      "literal": "",
+      "note": "Muster: ha sido + Adjektiv/Substantiv = es war (abgeschlossen, mit Bezug zu heute); Lateinamerika eher: fue",
+      "sentence_es": "El viaje ha sido muy bonito.",
+      "sentence_de": "Die Reise war sehr schön.",
+      "audio": "",
+      "word_translations": {
+        "el viaje": "die Reise",
+        "ha sido": "war",
+        "muy bonito": "sehr schön"
+      }
+    },
+    {
+      "id": "s9-21",
+      "spanish": "¿Qué tal se presenta la semana?",
+      "german": "Wie sieht die Woche aus?",
+      "literal": "",
+      "note": "Muster: ¿Qué tal se presenta …? = Wie sieht … aus? (vorausschauend, nicht rückblickend)",
+      "sentence_es": "¿Qué tal se presenta la semana? - Tranquila, sin muchas reuniones.",
+      "sentence_de": "Wie sieht die Woche aus? - Ruhig, ohne viele Besprechungen.",
+      "audio": "",
+      "word_translations": {
+        "qué tal se presenta": "wie sieht … aus",
+        "la semana": "die Woche",
+        "sin muchas reuniones": "ohne viele Besprechungen"
+      }
+    },
+    {
+      "id": "s9-22",
+      "spanish": "¿Qué tal se presenta el viaje?",
+      "german": "Wie sieht die Reise aus?",
+      "literal": "",
+      "note": "Muster: ¿Qué tal se presenta …? = Wie sieht … aus? (vorausschauend, nicht rückblickend)",
+      "sentence_es": "¿Qué tal se presenta el viaje?",
+      "sentence_de": "Wie sieht die Reise aus?",
+      "audio": "",
+      "word_translations": {
+        "qué tal se presenta": "wie sieht … aus",
+        "el viaje": "die Reise"
+      }
+    },
+    {
+      "id": "s9-23",
+      "spanish": "Se presenta un día muy bonito.",
+      "german": "Es wird ein schöner Tag.",
+      "literal": "",
+      "note": "Muster: se presenta + Substantiv = es wird / es kündigt sich an (Ausblick)",
+      "sentence_es": "Mira el cielo: se presenta un día muy bonito.",
+      "sentence_de": "Schau dir den Himmel an: Es wird ein schöner Tag.",
+      "audio": "",
+      "word_translations": {
+        "mira el cielo": "schau dir den Himmel an",
+        "se presenta": "es kündigt sich an",
+        "un día muy bonito": "ein sehr schöner Tag"
+      }
+    }
+  ]
+}

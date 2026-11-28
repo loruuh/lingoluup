@@ -1,0 +1,359 @@
+{
+  "id": "alltag-weg",
+  "name": "Weg, Verkehr & Taxi",
+  "description": "Nach dem Weg fragen, Bus, U-Bahn, Taxi",
+  "icon": "🚕",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s4-01",
+      "spanish": "Perdone, ¿cómo llego a la estación?",
+      "german": "Entschuldigung, wie komme ich zum Bahnhof?",
+      "literal": "",
+      "note": "LatAm auch: Disculpe",
+      "sentence_es": "Perdone, ¿cómo llego a la estación?",
+      "sentence_de": "Entschuldigung, wie komme ich zum Bahnhof?",
+      "audio": "",
+      "word_translations": {
+        "perdone": "Entschuldigung",
+        "cómo llego a": "wie komme ich zu",
+        "la estación": "dem Bahnhof"
+      }
+    },
+    {
+      "id": "s4-02",
+      "spanish": "¿Está lejos de aquí?",
+      "german": "Ist es weit von hier?",
+      "literal": "",
+      "sentence_es": "¿Está lejos de aquí? - No, está a unos diez minutos a pie.",
+      "sentence_de": "Ist es weit von hier? - Nein, etwa zehn Minuten zu Fuß.",
+      "audio": "",
+      "word_translations": {
+        "está lejos": "ist es weit",
+        "a unos diez minutos": "etwa zehn Minuten",
+        "a pie": "zu Fuß"
+      }
+    },
+    {
+      "id": "s4-03",
+      "spanish": "Siga recto.",
+      "german": "Gehen Sie geradeaus.",
+      "literal": "",
+      "note": "Spanien: todo recto; LatAm: derecho, todo derecho",
+      "sentence_es": "Siga recto hasta el semáforo.",
+      "sentence_de": "Gehen Sie geradeaus bis zur Ampel.",
+      "audio": "",
+      "word_translations": {
+        "siga recto": "gehen Sie geradeaus",
+        "hasta el semáforo": "bis zur Ampel"
+      }
+    },
+    {
+      "id": "s4-04",
+      "spanish": "Gire a la izquierda.",
+      "german": "Biegen Sie links ab.",
+      "literal": "",
+      "note": "LatAm auch: Doble a la izquierda.",
+      "sentence_es": "Gire a la izquierda en la segunda calle.",
+      "sentence_de": "Biegen Sie an der zweiten Straße links ab.",
+      "audio": "",
+      "word_translations": {
+        "gire": "biegen Sie ab",
+        "a la izquierda": "links",
+        "en la segunda calle": "an der zweiten Straße"
+      }
+    },
+    {
+      "id": "s4-05",
+      "spanish": "Está a la vuelta de la esquina.",
+      "german": "Das ist gleich um die Ecke.",
+      "literal": "",
+      "sentence_es": "Está a la vuelta de la esquina.",
+      "sentence_de": "Das ist gleich um die Ecke.",
+      "audio": "",
+      "word_translations": {
+        "está": "es ist",
+        "a la vuelta de la esquina": "gleich um die Ecke"
+      }
+    },
+    {
+      "id": "s4-06",
+      "spanish": "¿Me lo puede mostrar en el mapa?",
+      "german": "Können Sie es mir auf der Karte zeigen?",
+      "literal": "",
+      "sentence_es": "¿Me lo puede mostrar en el mapa?",
+      "sentence_de": "Können Sie es mir auf der Karte zeigen?",
+      "audio": "",
+      "word_translations": {
+        "me lo puede mostrar": "können Sie es mir zeigen",
+        "en el mapa": "auf der Karte"
+      }
+    },
+    {
+      "id": "s4-07",
+      "spanish": "¿Dónde está la parada de autobús más cercana?",
+      "german": "Wo ist die nächste Bushaltestelle?",
+      "literal": "",
+      "note": "Bus: Mexiko camión, Argentinien colectivo, Karibik guagua",
+      "sentence_es": "¿Dónde está la parada de autobús más cercana?",
+      "sentence_de": "Wo ist die nächste Bushaltestelle?",
+      "audio": "",
+      "word_translations": {
+        "la parada de autobús": "die Bushaltestelle",
+        "más cercana": "nächste"
+      }
+    },
+    {
+      "id": "s4-08",
+      "spanish": "¿Qué autobús va al centro?",
+      "german": "Welcher Bus fährt ins Zentrum?",
+      "literal": "",
+      "note": "Bus: Mexiko camión, Argentinien colectivo",
+      "sentence_es": "¿Qué autobús va al centro?",
+      "sentence_de": "Welcher Bus fährt ins Zentrum?",
+      "audio": "",
+      "word_translations": {
+        "qué autobús": "welcher Bus",
+        "va al centro": "fährt ins Zentrum"
+      }
+    },
+    {
+      "id": "s4-09",
+      "spanish": "¿Dónde se compran los billetes?",
+      "german": "Wo kauft man die Fahrkarten?",
+      "literal": "",
+      "note": "Spanien: billete; LatAm: boleto (Bus, Bahn), pasaje (Fernreise)",
+      "sentence_es": "¿Dónde se compran los billetes?",
+      "sentence_de": "Wo kauft man die Fahrkarten?",
+      "audio": "",
+      "word_translations": {
+        "dónde se compran": "wo kauft man",
+        "los billetes": "die Fahrkarten"
+      }
+    },
+    {
+      "id": "s4-10",
+      "spanish": "Tomamos el metro.",
+      "german": "Wir nehmen die U-Bahn.",
+      "literal": "",
+      "note": "tomar statt coger: coger ist in Teilen Lateinamerikas vulgär",
+      "sentence_es": "Es más rápido si tomamos el metro.",
+      "sentence_de": "Es geht schneller, wenn wir die U-Bahn nehmen.",
+      "audio": "",
+      "word_translations": {
+        "es más rápido": "es geht schneller",
+        "tomamos": "wir nehmen",
+        "el metro": "die U-Bahn"
+      }
+    },
+    {
+      "id": "s4-11",
+      "spanish": "¿En qué parada me tengo que bajar?",
+      "german": "An welcher Haltestelle muss ich aussteigen?",
+      "literal": "",
+      "sentence_es": "¿En qué parada me tengo que bajar?",
+      "sentence_de": "An welcher Haltestelle muss ich aussteigen?",
+      "audio": "",
+      "word_translations": {
+        "en qué parada": "an welcher Haltestelle",
+        "me tengo que bajar": "muss ich aussteigen"
+      }
+    },
+    {
+      "id": "s4-12",
+      "spanish": "¿Este autobús pasa por el centro?",
+      "german": "Fährt dieser Bus durchs Zentrum?",
+      "literal": "",
+      "sentence_es": "¿Este autobús pasa por el centro?",
+      "sentence_de": "Fährt dieser Bus durchs Zentrum?",
+      "audio": "",
+      "word_translations": {
+        "este autobús": "dieser Bus",
+        "pasa por": "fährt durch",
+        "el centro": "das Zentrum"
+      }
+    },
+    {
+      "id": "s4-13",
+      "spanish": "¿Me puede llevar a esta dirección?",
+      "german": "Können Sie mich zu dieser Adresse bringen?",
+      "literal": "",
+      "note": "im Taxi",
+      "sentence_es": "¿Me puede llevar a esta dirección?",
+      "sentence_de": "Können Sie mich zu dieser Adresse bringen?",
+      "audio": "",
+      "word_translations": {
+        "me puede llevar": "können Sie mich bringen",
+        "a esta dirección": "zu dieser Adresse"
+      }
+    },
+    {
+      "id": "s4-14",
+      "spanish": "¿Cuánto cuesta ir al aeropuerto?",
+      "german": "Was kostet die Fahrt zum Flughafen?",
+      "literal": "",
+      "note": "im Taxi vorher fragen",
+      "sentence_es": "¿Cuánto cuesta ir al aeropuerto?",
+      "sentence_de": "Was kostet die Fahrt zum Flughafen?",
+      "audio": "",
+      "word_translations": {
+        "cuánto cuesta": "was kostet",
+        "ir al aeropuerto": "die Fahrt zum Flughafen"
+      }
+    },
+    {
+      "id": "s4-15",
+      "spanish": "¿A dónde lo llevo?",
+      "german": "Wohin möchten Sie?",
+      "literal": "",
+      "note": "so v.a. in Lateinamerika; Spanien eher: ¿Adónde va?",
+      "sentence_es": "¿A dónde lo llevo? - Al aeropuerto, por favor.",
+      "sentence_de": "Wohin möchten Sie? - Zum Flughafen, bitte.",
+      "audio": "",
+      "word_translations": {
+        "a dónde": "wohin",
+        "lo llevo": "bringe ich Sie",
+        "al aeropuerto": "zum Flughafen"
+      }
+    },
+    {
+      "id": "s4-16",
+      "spanish": "Pare aquí, por favor.",
+      "german": "Halten Sie bitte hier.",
+      "literal": "",
+      "sentence_es": "Pare aquí, por favor, en la esquina.",
+      "sentence_de": "Halten Sie bitte hier an der Ecke.",
+      "audio": "",
+      "word_translations": {
+        "pare": "halten Sie",
+        "aquí": "hier",
+        "en la esquina": "an der Ecke"
+      }
+    },
+    {
+      "id": "s4-17",
+      "spanish": "¿Puede poner el taxímetro?",
+      "german": "Können Sie das Taxameter einschalten?",
+      "literal": "",
+      "sentence_es": "¿Puede poner el taxímetro?",
+      "sentence_de": "Können Sie das Taxameter einschalten?",
+      "audio": "",
+      "word_translations": {
+        "puede poner": "können Sie einschalten",
+        "el taxímetro": "das Taxameter"
+      }
+    },
+    {
+      "id": "s4-18",
+      "spanish": "Vamos con prisa.",
+      "german": "Wir haben es eilig.",
+      "literal": "",
+      "note": "LatAm auch: Estamos apurados.",
+      "sentence_es": "Vamos con prisa, el tren sale a las diez.",
+      "sentence_de": "Wir haben es eilig, der Zug fährt um zehn.",
+      "audio": "",
+      "word_translations": {
+        "vamos con prisa": "wir haben es eilig",
+        "el tren sale": "der Zug fährt ab"
+      }
+    },
+    {
+      "id": "s4-19",
+      "spanish": "¿Hay mucho tráfico a esta hora?",
+      "german": "Ist um diese Uhrzeit viel Verkehr?",
+      "literal": "",
+      "sentence_es": "¿Hay mucho tráfico a esta hora?",
+      "sentence_de": "Ist um diese Uhrzeit viel Verkehr?",
+      "audio": "",
+      "word_translations": {
+        "mucho tráfico": "viel Verkehr",
+        "a esta hora": "um diese Uhrzeit"
+      }
+    },
+    {
+      "id": "s4-20",
+      "spanish": "Me he perdido.",
+      "german": "Ich habe mich verirrt.",
+      "literal": "",
+      "note": "LatAm eher: Me perdí.; vgl. Estoy perdido",
+      "sentence_es": "Perdone, me he perdido. ¿Dónde estamos?",
+      "sentence_de": "Entschuldigung, ich habe mich verirrt. Wo sind wir?",
+      "audio": "",
+      "word_translations": {
+        "me he perdido": "ich habe mich verirrt",
+        "dónde estamos": "wo sind wir"
+      }
+    },
+    {
+      "id": "s4-21",
+      "spanish": "Está justo enfrente del museo.",
+      "german": "Es ist direkt gegenüber vom Museum.",
+      "literal": "",
+      "sentence_es": "Está justo enfrente del museo.",
+      "sentence_de": "Es ist direkt gegenüber vom Museum.",
+      "audio": "",
+      "word_translations": {
+        "justo": "direkt",
+        "enfrente del museo": "gegenüber vom Museum"
+      }
+    },
+    {
+      "id": "s4-22",
+      "spanish": "Cruce la calle.",
+      "german": "Überqueren Sie die Straße.",
+      "literal": "",
+      "sentence_es": "Cruce la calle y siga hasta la plaza.",
+      "sentence_de": "Überqueren Sie die Straße und gehen Sie weiter bis zum Platz.",
+      "audio": "",
+      "word_translations": {
+        "cruce": "überqueren Sie",
+        "la calle": "die Straße",
+        "hasta la plaza": "bis zum Platz"
+      }
+    },
+    {
+      "id": "s4-23",
+      "spanish": "¿Dónde puedo alquilar una bicicleta?",
+      "german": "Wo kann ich ein Fahrrad mieten?",
+      "literal": "",
+      "note": "Mexiko auch: rentar",
+      "sentence_es": "¿Dónde puedo alquilar una bicicleta?",
+      "sentence_de": "Wo kann ich ein Fahrrad mieten?",
+      "audio": "",
+      "word_translations": {
+        "dónde puedo": "wo kann ich",
+        "alquilar": "mieten",
+        "una bicicleta": "ein Fahrrad"
+      }
+    },
+    {
+      "id": "s4-24",
+      "spanish": "¿Dónde puedo aparcar?",
+      "german": "Wo kann ich parken?",
+      "literal": "",
+      "note": "Spanien: aparcar; LatAm: estacionar",
+      "sentence_es": "¿Dónde puedo aparcar?",
+      "sentence_de": "Wo kann ich parken?",
+      "audio": "",
+      "word_translations": {
+        "dónde puedo": "wo kann ich",
+        "aparcar": "parken"
+      }
+    },
+    {
+      "id": "s4-25",
+      "spanish": "¿Cuánto se tarda andando?",
+      "german": "Wie lange braucht man zu Fuß?",
+      "literal": "",
+      "note": "LatAm eher: caminando",
+      "sentence_es": "¿Cuánto se tarda andando? - Unos veinte minutos.",
+      "sentence_de": "Wie lange braucht man zu Fuß? - Ungefähr zwanzig Minuten.",
+      "audio": "",
+      "word_translations": {
+        "cuánto se tarda": "wie lange braucht man",
+        "andando": "zu Fuß",
+        "unos veinte minutos": "ungefähr zwanzig Minuten"
+      }
+    }
+  ]
+}

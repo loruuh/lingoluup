@@ -1,100 +1,104 @@
 import type { NextConfig } from "next";
-const withPWA = require('next-pwa')({
-  dest: 'public',
-  disable: process.env.NODE_ENV === 'development',
-  register: true,
-  skipWaiting: true,
-  runtimeCaching: [
-    // Audio files - Cache first strategy
-    {
-      urlPattern: /^\/audio\/.*\.mp3$/,
-      handler: 'CacheFirst',
-      options: {
-        cacheName: 'audio-cache',
-        expiration: {
-          maxEntries: 1100,
-          maxAgeSeconds: 365 * 24 * 60 * 60, // 1 year
-        },
-      },
-    },
-    // API routes - Network first, fallback to cache
-    {
-      urlPattern: /^\/api\/.*/,
-      handler: 'NetworkFirst',
-      options: {
-        cacheName: 'api-cache',
-        expiration: {
-          maxEntries: 50,
-          maxAgeSeconds: 24 * 60 * 60, // 1 day
-        },
-      },
-    },
-    // Static assets - Cache first
-    {
-      urlPattern: /\.(?:jpg|jpeg|png|svg|gif|webp|ico)$/,
-      handler: 'CacheFirst',
-      options: {
-        cacheName: 'image-cache',
-        expiration: {
-          maxEntries: 100,
-          maxAgeSeconds: 30 * 24 * 60 * 60, // 30 days
-        },
-      },
-    },
-    // Google Cloud TTS - Network first
-    {
-      urlPattern: /^https:\/\/texttospeech\.googleapis\.com\/.*/,
-      handler: 'NetworkFirst',
-      options: {
-        cacheName: 'google-tts-cache',
-        expiration: {
-          maxEntries: 50,
-          maxAgeSeconds: 7 * 24 * 60 * 60, // 7 days
-        },
-      },
-    },
-    // All other requests - Network first
-    {
-      urlPattern: /^https?.*/,
-      handler: 'NetworkFirst',
-      options: {
-        cacheName: 'offline-cache',
-        expiration: {
-          maxEntries: 200,
-          maxAgeSeconds: 24 * 60 * 60, // 1 day
-        },
-      },
-    },
+import { execSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import fs from "node:fs";
+import path from "node:path";
+import withSerwistInit from "@serwist/next";
+
+// Build-Kennung: Vercel-Commit → lokaler Git-SHA → Zeitstempel.
+// NEXT_PUBLIC_BUILD_ID kann von außen gesetzt werden (lokaler Update-Test).
+function resolveBuildId(): string {
+  if (process.env.NEXT_PUBLIC_BUILD_ID) return process.env.NEXT_PUBLIC_BUILD_ID;
+  if (process.env.VERCEL_GIT_COMMIT_SHA) return process.env.VERCEL_GIT_COMMIT_SHA.slice(0, 12);
+  try {
+    return execSync("git rev-parse --short=12 HEAD", { stdio: ["ignore", "pipe", "ignore"] }).toString().trim();
+  } catch {
+    return String(Date.now());
+  }
+}
+
+const BUILD_ID = resolveBuildId();
+const BUILD_TIME = Date.now().toString(36);
+
+// Statisch vorgerenderte Seiten, die offline als HTML verfügbar sein sollen.
+// "/" ist ein 307-Redirect und wird im Service Worker auf "/modules" abgebildet.
+const PRECACHED_PAGES = [
+  "/modules",
+  "/vokabelheft",
+  "/statistik",
+  "/lernstrategie",
+  "/account",
+  "/impressum",
+  "/datenschutz",
+  "/nutzungsbedingungen",
+  "/offline",
+];
+
+// Kleine Dateien aus public/ (Icons, Manifest …) — KEIN Audio (≈ 60 MB, wird zur Laufzeit gecacht).
+// Hinweis: Sobald additionalPrecacheEntries gesetzt ist, ignoriert Serwist globPublicPatterns,
+// deshalb werden die public-Dateien hier selbst mit Inhalts-Hash als Revision aufgelistet.
+function publicPrecacheEntries(): { url: string; revision: string }[] {
+  const dirs = ["", "icons"];
+  const out: { url: string; revision: string }[] = [];
+  for (const dir of dirs) {
+    const abs = path.join(process.cwd(), "public", dir);
+    if (!fs.existsSync(abs)) continue;
+    for (const name of fs.readdirSync(abs)) {
+      if (!/\.(svg|png|ico|json|txt|webmanifest)$/i.test(name)) continue;
+      const file = path.join(abs, name);
+      if (!fs.statSync(file).isFile()) continue;
+      const revision = createHash("md5").update(fs.readFileSync(file)).digest("hex");
+      out.push({ url: "/" + (dir ? `${dir}/${name}` : name), revision });
+    }
+  }
+  return out;
+}
+
+const withSerwist = withSerwistInit({
+  swSrc: "app/sw.ts",
+  swDest: "public/sw.js",
+  register: false, // Registrierung übernimmt components/ServiceWorkerRegister.tsx
+  cacheOnNavigation: false,
+  reloadOnOnline: false,
+  disable: process.env.NODE_ENV === "development",
+  additionalPrecacheEntries: [
+    // Revision mit Build-Zeitpunkt: auch bei gleichem Commit (lokal, Redeploy) neues HTML,
+    // sonst zeigt precachtes HTML auf JS-Chunks, die es nicht mehr gibt.
+    ...PRECACHED_PAGES.map((url) => ({ url, revision: `${BUILD_ID}-${BUILD_TIME}` })),
+    ...publicPrecacheEntries(),
   ],
 });
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  env: {
+    NEXT_PUBLIC_BUILD_ID: BUILD_ID,
+  },
   async headers() {
     return [
       {
-        source: '/:path*',
+        source: "/:path*",
         headers: [
-          {
-            key: 'X-Frame-Options',
-            value: 'DENY',
-          },
-          {
-            key: 'X-Content-Type-Options',
-            value: 'nosniff',
-          },
-          {
-            key: 'X-XSS-Protection',
-            value: '1; mode=block',
-          },
-          {
-            key: 'Referrer-Policy',
-            value: 'strict-origin-when-cross-origin',
-          },
+          { key: "X-Frame-Options", value: "DENY" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-XSS-Protection", value: "1; mode=block" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
         ],
+      },
+      {
+        // Service Worker nie aus dem HTTP-Cache laden, sonst kommen Updates verspätet
+        source: "/sw.js",
+        headers: [
+          { key: "Cache-Control", value: "no-cache, no-store, must-revalidate" },
+          { key: "Service-Worker-Allowed", value: "/" },
+        ],
+      },
+      {
+        source: "/version.json",
+        headers: [{ key: "Cache-Control", value: "no-store" }],
       },
     ];
   },
 };
 
-export default withPWA(nextConfig);
+export default withSerwist(nextConfig);

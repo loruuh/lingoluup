@@ -22,10 +22,20 @@ import vokabeln14 from "@/data/modules/vokabeln-14.json";
 import vokabeln15 from "@/data/modules/vokabeln-15.json";
 import vokabeln16 from "@/data/modules/vokabeln-16.json";
 import vokabeln17 from "@/data/modules/vokabeln-17.json";
+import vokabelnNew from "@/data/modules/vokabeln-new.json";
 import phrasenModule from "@/data/modules/phrasen.json";
 import zahlenModule from "@/data/modules/zahlen.json";
 import ausspracheTipps from "@/data/modules/aussprache-tipps.json";
 import redewendungen from "@/data/modules/redewendungen.json";
+import alltagRestaurant from "@/data/modules/alltag-restaurant.json";
+import alltagHotel from "@/data/modules/alltag-hotel.json";
+import alltagEinkaufen from "@/data/modules/alltag-einkaufen.json";
+import alltagWeg from "@/data/modules/alltag-weg.json";
+import alltagSmalltalk from "@/data/modules/alltag-smalltalk.json";
+import alltagArzt from "@/data/modules/alltag-arzt.json";
+import alltagReisen from "@/data/modules/alltag-reisen.json";
+import alltagTelefon from "@/data/modules/alltag-telefon.json";
+import alltagMuster from "@/data/modules/alltag-muster.json";
 import lektionen from "@/data/modules/lektionen.json";
 import lerntipps from "@/data/modules/lerntipps.json";
 import latam from "@/data/modules/latam.json";
@@ -180,10 +190,20 @@ export const moduleDataMap: Record<string, Module> = {
   "vokabeln-15": vokabeln15 as unknown as VocabModule,
   "vokabeln-16": vokabeln16 as unknown as VocabModule,
   "vokabeln-17": vokabeln17 as unknown as VocabModule,
+  "vokabeln-new": vokabelnNew as unknown as VocabModule,
   "phrasen": phrasenModule as unknown as PhrasesModule,
   "zahlen": zahlenModule as unknown as NumbersModule,
   "aussprache-tipps": ausspracheTipps as unknown as TipsModule,
   "redewendungen": redewendungen as unknown as PhrasesModule,
+  "alltag-restaurant": alltagRestaurant as unknown as PhrasesModule,
+  "alltag-hotel": alltagHotel as unknown as PhrasesModule,
+  "alltag-einkaufen": alltagEinkaufen as unknown as PhrasesModule,
+  "alltag-weg": alltagWeg as unknown as PhrasesModule,
+  "alltag-smalltalk": alltagSmalltalk as unknown as PhrasesModule,
+  "alltag-arzt": alltagArzt as unknown as PhrasesModule,
+  "alltag-reisen": alltagReisen as unknown as PhrasesModule,
+  "alltag-telefon": alltagTelefon as unknown as PhrasesModule,
+  "alltag-muster": alltagMuster as unknown as PhrasesModule,
   "lektionen": lektionen as unknown as LessonsModule,
   "lerntipps": lerntipps as unknown as TipsModule,
   "latam": latam as unknown as VocabModule,
@@ -238,9 +258,11 @@ export function ModuleProvider({ children }: { children: ReactNode }) {
     if (!moduleData) return [];
 
     if (moduleData.type === "vocabulary") {
-      const allVocab = getAllVocabulary();
-      const idSet = new Set((moduleData as VocabModule).vocabIds);
-      return allVocab.filter((v) => idSet.has(v.id));
+      // Keep the module's curated vocabIds order (deduped, unknown ids skipped)
+      const byId = new Map(getAllVocabulary().map((v) => [v.id, v]));
+      return Array.from(new Set((moduleData as VocabModule).vocabIds))
+        .map((id) => byId.get(id))
+        .filter((v): v is Vocabulary => v !== undefined);
     }
 
     // For numbers module, convert items to Vocabulary-like format

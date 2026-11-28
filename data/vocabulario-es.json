@@ -6272,7 +6272,8 @@
       "coger": "nehmen/fahren mit",
       "autobús": "Bus",
       "ocho": "acht"
-    }
+    },
+    "note": "v.a. Spanien. Achtung: in Mexiko/Argentinien vulgär – dort tomar/agarrar (tomar el autobús)"
   },
   {
     "id": "358",
@@ -12848,7 +12849,7 @@
   {
     "id": "731",
     "spanish": "cargar",
-    "german": "laden",
+    "german": "laden / beladen / aufladen",
     "type": "verb",
     "sentence_es": "Necesito cargar mi teléfono móvil urgentemente.",
     "sentence_de": "Ich muss mein Handy dringend aufladen.",
@@ -12860,7 +12861,8 @@
       "teléfono": "Telefon",
       "móvil": "Handy/mobil",
       "urgentemente": "dringend"
-    }
+    },
+    "note": "auch: La página está cargando. = Die Seite lädt.; móvil = Spanien, LatAm: celular"
   },
   {
     "id": "732",
@@ -37630,7 +37632,7 @@
   {
     "id": "2276",
     "spanish": "la cotización",
-    "german": "die Notierung",
+    "german": "die Notierung / der Börsenkurs",
     "type": "noun",
     "sentence_es": "La cotización del euro subió esta semana.",
     "sentence_de": "Der Kurs des Euro stieg diese Woche.",
@@ -45354,7 +45356,8 @@
     "category": "Substantive",
     "sentence_es": "Hay mucho polvo en la mesa.",
     "sentence_de": "Auf dem Tisch liegt viel Staub.",
-    "audio": ""
+    "audio": "",
+    "note": "ugs. auch vulgär: Sex"
   },
   {
     "id": "2760",
@@ -53921,7 +53924,7 @@
   {
     "id": "3493",
     "spanish": "comprensible",
-    "german": "verständlich",
+    "german": "verständlich / nachvollziehbar",
     "pronunciation": "kom-pren-SI-ble",
     "category": "Adjektive",
     "sentence_es": "Su reacción fue completamente comprensible.",
@@ -58796,7 +58799,8 @@
       "sobrevivientes": "Überlebende",
       "entre los escombros": "zwischen den Trümmern",
       "del edificio": "des Gebäudes"
-    }
+    },
+    "note": "meist im Plural"
   },
   {
     "id": "3793",
@@ -59215,15 +59219,15 @@
   {
     "id": "3821",
     "spanish": "la consigna",
-    "german": "die Parole / die Losung",
+    "german": "die Parole / die Losung / die Gepäckaufbewahrung",
     "type": "noun",
-    "sentence_es": "Los manifestantes gritan consignas.",
-    "sentence_de": "Die Demonstranten rufen Parolen.",
+    "sentence_es": "Dejé la maleta en la consigna.",
+    "sentence_de": "Ich habe den Koffer bei der Gepäckaufbewahrung gelassen.",
     "audio": "",
     "word_translations": {
-      "los manifestantes": "die Demonstranten",
-      "gritan": "rufen",
-      "consignas": "Parolen"
+      "dejé": "ich habe gelassen",
+      "la maleta": "den Koffer",
+      "en la consigna": "bei der Gepäckaufbewahrung"
     },
     "note": "Oft im Plural: las consignas"
   },
@@ -61213,14 +61217,13 @@
   {
     "id": "3972",
     "spanish": "picar",
-    "german": "beißen / scharf-bitter sein / jucken",
+    "german": "beißen / scharf-bitter sein / jucken / eine Kleinigkeit essen / naschen",
     "type": "verb",
-    "sentence_es": "Esta salsa pica mucho, ten cuidado.",
-    "sentence_de": "Diese Soße ist sehr scharf, sei vorsichtig.",
+    "sentence_es": "¿Picamos algo?",
+    "sentence_de": "Essen wir eine Kleinigkeit?",
     "audio": "",
     "word_translations": {
-      "esta salsa pica mucho": "diese Soße ist sehr scharf",
-      "ten cuidado": "sei vorsichtig"
+      "¿picamos algo?": "essen wir eine Kleinigkeit?"
     }
   },
   {
@@ -63680,6 +63683,836 @@
     "word_translations": {
       "ella domina": "sie beherrscht",
       "tres idiomas": "drei Sprachen"
+    }
+  },
+  {
+    "id": "4153",
+    "spanish": "la cancillería",
+    "german": "das Außenministerium / die Kanzlei",
+    "type": "noun",
+    "sentence_es": "Trabaja en la cancillería.",
+    "sentence_de": "Sie arbeitet im Außenministerium.",
+    "audio": "",
+    "word_translations": {
+      "trabaja": "sie arbeitet",
+      "en la cancillería": "im Außenministerium"
+    }
+  },
+  {
+    "id": "4154",
+    "spanish": "la fricción",
+    "german": "die Reibung",
+    "type": "noun",
+    "sentence_es": "Hay fricción entre los dos equipos.",
+    "sentence_de": "Es gibt Reibung zwischen den beiden Teams.",
+    "audio": "",
+    "word_translations": {
+      "hay": "es gibt",
+      "fricción": "Reibung",
+      "entre los dos equipos": "zwischen den beiden Teams"
+    }
+  },
+  {
+    "id": "4155",
+    "spanish": "el repaso",
+    "german": "die Wiederholung",
+    "type": "noun",
+    "sentence_es": "Mañana hacemos un repaso del tema.",
+    "sentence_de": "Morgen machen wir eine Wiederholung des Themas.",
+    "audio": "",
+    "word_translations": {
+      "mañana": "morgen",
+      "hacemos": "wir machen",
+      "un repaso": "eine Wiederholung",
+      "del tema": "des Themas"
+    }
+  },
+  {
+    "id": "4156",
+    "spanish": "el sobrecalentamiento",
+    "german": "die Überhitzung",
+    "type": "noun",
+    "sentence_es": "El motor se apagó por sobrecalentamiento.",
+    "sentence_de": "Der Motor ging wegen Überhitzung aus.",
+    "audio": "",
+    "word_translations": {
+      "el motor": "der Motor",
+      "se apagó": "ging aus",
+      "por": "wegen",
+      "sobrecalentamiento": "Überhitzung"
+    }
+  },
+  {
+    "id": "4157",
+    "spanish": "el circuito",
+    "german": "der Stromkreis / die Rennstrecke",
+    "type": "noun",
+    "sentence_es": "Los pilotos dan vueltas al circuito.",
+    "sentence_de": "Die Fahrer drehen Runden auf der Rennstrecke.",
+    "audio": "",
+    "word_translations": {
+      "los pilotos": "die Fahrer",
+      "dan vueltas": "drehen Runden",
+      "al circuito": "auf der Rennstrecke"
+    }
+  },
+  {
+    "id": "4158",
+    "spanish": "el peritaje",
+    "german": "das Gutachten",
+    "type": "noun",
+    "sentence_es": "El seguro pide un peritaje de los daños.",
+    "sentence_de": "Die Versicherung verlangt ein Gutachten über die Schäden.",
+    "audio": "",
+    "word_translations": {
+      "el seguro": "die Versicherung",
+      "pide": "verlangt",
+      "un peritaje": "ein Gutachten",
+      "de los daños": "über die Schäden"
+    }
+  },
+  {
+    "id": "4159",
+    "spanish": "vial",
+    "german": "Straßen- / Verkehrs-",
+    "type": "adjective",
+    "sentence_es": "La seguridad vial es muy importante.",
+    "sentence_de": "Die Verkehrssicherheit ist sehr wichtig.",
+    "audio": "",
+    "word_translations": {
+      "la seguridad": "die Sicherheit",
+      "vial": "Verkehrs-",
+      "es muy importante": "ist sehr wichtig"
+    },
+    "note": "vgl. el vial (das Fläschchen)"
+  },
+  {
+    "id": "4160",
+    "spanish": "el vial",
+    "german": "das Fläschchen",
+    "type": "noun",
+    "sentence_es": "La enfermera abre un vial de medicina.",
+    "sentence_de": "Die Krankenschwester öffnet ein Fläschchen Medizin.",
+    "audio": "",
+    "word_translations": {
+      "la enfermera": "die Krankenschwester",
+      "abre": "öffnet",
+      "un vial": "ein Fläschchen",
+      "de medicina": "Medizin"
+    },
+    "note": "vgl. vial (Straßen- / Verkehrs-)"
+  },
+  {
+    "id": "4161",
+    "spanish": "el festejo",
+    "german": "die Feier",
+    "type": "noun",
+    "sentence_es": "El festejo duró toda la noche.",
+    "sentence_de": "Die Feier dauerte die ganze Nacht.",
+    "audio": "",
+    "word_translations": {
+      "el festejo": "die Feier",
+      "duró": "dauerte",
+      "toda la noche": "die ganze Nacht"
+    },
+    "note": "vgl. festejar (feiern)"
+  },
+  {
+    "id": "4162",
+    "spanish": "el Cono Sur",
+    "german": "der Südkegel",
+    "type": "noun",
+    "sentence_es": "Chile y Argentina están en el Cono Sur.",
+    "sentence_de": "Chile und Argentinien liegen im Südkegel.",
+    "audio": "",
+    "word_translations": {
+      "Chile y Argentina": "Chile und Argentinien",
+      "están": "liegen",
+      "en el Cono Sur": "im Südkegel"
+    },
+    "note": "Südamerikas Süden: Chile, Argentinien, Uruguay"
+  },
+  {
+    "id": "4163",
+    "spanish": "afelpado",
+    "german": "plüschig / flauschig",
+    "type": "adjective",
+    "sentence_es": "Tengo una manta afelpada.",
+    "sentence_de": "Ich habe eine flauschige Decke.",
+    "audio": "",
+    "word_translations": {
+      "tengo": "ich habe",
+      "una manta": "eine Decke",
+      "afelpada": "flauschig"
+    }
+  },
+  {
+    "id": "4164",
+    "spanish": "el maniquí",
+    "german": "die Schaufensterpuppe",
+    "type": "noun",
+    "sentence_es": "El maniquí lleva un vestido rojo.",
+    "sentence_de": "Die Schaufensterpuppe trägt ein rotes Kleid.",
+    "audio": "",
+    "word_translations": {
+      "el maniquí": "die Schaufensterpuppe",
+      "lleva": "trägt",
+      "un vestido rojo": "ein rotes Kleid"
+    }
+  },
+  {
+    "id": "4165",
+    "spanish": "el cierre",
+    "german": "der Reißverschluss / die Schließung",
+    "type": "noun",
+    "sentence_es": "El cierre de mi chaqueta está roto.",
+    "sentence_de": "Der Reißverschluss meiner Jacke ist kaputt.",
+    "audio": "",
+    "word_translations": {
+      "el cierre": "der Reißverschluss",
+      "de mi chaqueta": "meiner Jacke",
+      "está roto": "ist kaputt"
+    },
+    "note": "Reißverschluss v.a. LatAm; Spanien: la cremallera"
+  },
+  {
+    "id": "4166",
+    "spanish": "el umbral",
+    "german": "die Schwelle",
+    "type": "noun",
+    "sentence_es": "Se paró en el umbral de la puerta.",
+    "sentence_de": "Er blieb auf der Türschwelle stehen.",
+    "audio": "",
+    "word_translations": {
+      "se paró": "er blieb stehen",
+      "en el umbral": "auf der Schwelle",
+      "de la puerta": "der Tür"
+    }
+  },
+  {
+    "id": "4167",
+    "spanish": "la cadena de suministro",
+    "german": "die Lieferkette",
+    "type": "noun",
+    "sentence_es": "La cadena de suministro tiene problemas.",
+    "sentence_de": "Die Lieferkette hat Probleme.",
+    "audio": "",
+    "word_translations": {
+      "la cadena de suministro": "die Lieferkette",
+      "tiene problemas": "hat Probleme"
+    }
+  },
+  {
+    "id": "4168",
+    "spanish": "superar",
+    "german": "überwinden / übertreffen",
+    "type": "verb",
+    "sentence_es": "Ella superó el miedo.",
+    "sentence_de": "Sie hat die Angst überwunden.",
+    "audio": "",
+    "word_translations": {
+      "ella superó": "sie hat überwunden",
+      "el miedo": "die Angst"
+    }
+  },
+  {
+    "id": "4169",
+    "spanish": "reanudar",
+    "german": "wieder aufnehmen / fortsetzen",
+    "type": "verb",
+    "sentence_es": "Reanudamos la reunión después de comer.",
+    "sentence_de": "Wir setzen das Treffen nach dem Essen fort.",
+    "audio": "",
+    "word_translations": {
+      "reanudamos": "wir setzen fort",
+      "la reunión": "das Treffen",
+      "después de comer": "nach dem Essen"
+    }
+  },
+  {
+    "id": "4170",
+    "spanish": "adscrito",
+    "german": "zugeordnet / zugehörig",
+    "type": "adjective",
+    "sentence_es": "Está adscrito al departamento de ventas.",
+    "sentence_de": "Er ist der Verkaufsabteilung zugeordnet.",
+    "audio": "",
+    "word_translations": {
+      "está adscrito": "er ist zugeordnet",
+      "al departamento de ventas": "der Verkaufsabteilung"
+    }
+  },
+  {
+    "id": "4171",
+    "spanish": "el hada",
+    "german": "die Fee",
+    "type": "noun",
+    "sentence_es": "El hada tiene alas.",
+    "sentence_de": "Die Fee hat Flügel.",
+    "audio": "",
+    "word_translations": {
+      "el hada": "die Fee",
+      "tiene": "hat",
+      "alas": "Flügel"
+    },
+    "note": "weiblich, aber \"el hada\" (betontes a-); Plural \"las hadas\""
+  },
+  {
+    "id": "4172",
+    "spanish": "punitivo",
+    "german": "strafend / Straf-",
+    "type": "adjective",
+    "sentence_es": "El gobierno tomó medidas punitivas.",
+    "sentence_de": "Die Regierung ergriff Strafmaßnahmen.",
+    "audio": "",
+    "word_translations": {
+      "el gobierno": "die Regierung",
+      "tomó": "ergriff",
+      "medidas punitivas": "Strafmaßnahmen"
+    }
+  },
+  {
+    "id": "4173",
+    "spanish": "la ferretería",
+    "german": "die Eisenwarenhandlung",
+    "type": "noun",
+    "sentence_es": "Compro clavos en la ferretería.",
+    "sentence_de": "Ich kaufe Nägel in der Eisenwarenhandlung.",
+    "audio": "",
+    "word_translations": {
+      "compro": "ich kaufe",
+      "clavos": "Nägel",
+      "en la ferretería": "in der Eisenwarenhandlung"
+    }
+  },
+  {
+    "id": "4174",
+    "spanish": "el taco",
+    "german": "der Dübel",
+    "type": "noun",
+    "sentence_es": "Necesito un taco para la pared.",
+    "sentence_de": "Ich brauche einen Dübel für die Wand.",
+    "audio": "",
+    "word_translations": {
+      "necesito": "ich brauche",
+      "un taco": "einen Dübel",
+      "para la pared": "für die Wand"
+    },
+    "note": "Spanien; in Mexiko = Taco (Essen)"
+  },
+  {
+    "id": "4175",
+    "spanish": "el tornillo",
+    "german": "die Schraube",
+    "type": "noun",
+    "sentence_es": "Falta un tornillo en la silla.",
+    "sentence_de": "An dem Stuhl fehlt eine Schraube.",
+    "audio": "",
+    "word_translations": {
+      "falta": "es fehlt",
+      "un tornillo": "eine Schraube",
+      "en la silla": "an dem Stuhl"
+    }
+  },
+  {
+    "id": "4176",
+    "spanish": "el recado",
+    "german": "die Besorgung / die Botschaft",
+    "type": "noun",
+    "sentence_es": "Tengo que hacer un recado.",
+    "sentence_de": "Ich muss eine Besorgung machen.",
+    "audio": "",
+    "word_translations": {
+      "tengo que": "ich muss",
+      "hacer": "machen",
+      "un recado": "eine Besorgung"
+    }
+  },
+  {
+    "id": "4177",
+    "spanish": "la cinta aislante",
+    "german": "das Isolierband",
+    "type": "noun",
+    "sentence_es": "Arreglé el cable con cinta aislante.",
+    "sentence_de": "Ich habe das Kabel mit Isolierband repariert.",
+    "audio": "",
+    "word_translations": {
+      "arreglé": "ich habe repariert",
+      "el cable": "das Kabel",
+      "con cinta aislante": "mit Isolierband"
+    }
+  },
+  {
+    "id": "4178",
+    "spanish": "el destornillador",
+    "german": "der Schraubenzieher",
+    "type": "noun",
+    "sentence_es": "¿Me pasas el destornillador?",
+    "sentence_de": "Gibst du mir den Schraubenzieher?",
+    "audio": "",
+    "word_translations": {
+      "¿me pasas": "gibst du mir",
+      "el destornillador?": "den Schraubenzieher?"
+    }
+  },
+  {
+    "id": "4179",
+    "spanish": "el toldo",
+    "german": "die Markise / das Sonnensegel",
+    "type": "noun",
+    "sentence_es": "Abrimos el toldo porque hace sol.",
+    "sentence_de": "Wir machen die Markise auf, weil die Sonne scheint.",
+    "audio": "",
+    "word_translations": {
+      "abrimos": "wir machen auf",
+      "el toldo": "die Markise",
+      "porque hace sol": "weil die Sonne scheint"
+    }
+  },
+  {
+    "id": "4180",
+    "spanish": "el chaparrón",
+    "german": "der Platzregen",
+    "type": "noun",
+    "sentence_es": "Nos pilló un chaparrón en la calle.",
+    "sentence_de": "Ein Platzregen hat uns auf der Straße erwischt.",
+    "audio": "",
+    "word_translations": {
+      "nos pilló": "hat uns erwischt",
+      "un chaparrón": "ein Platzregen",
+      "en la calle": "auf der Straße"
+    }
+  },
+  {
+    "id": "4181",
+    "spanish": "la pescadería",
+    "german": "das Fischgeschäft",
+    "type": "noun",
+    "sentence_es": "Compro pescado fresco en la pescadería.",
+    "sentence_de": "Ich kaufe frischen Fisch im Fischgeschäft.",
+    "audio": "",
+    "word_translations": {
+      "compro": "ich kaufe",
+      "pescado fresco": "frischen Fisch",
+      "en la pescadería": "im Fischgeschäft"
+    }
+  },
+  {
+    "id": "4182",
+    "spanish": "el rasguño",
+    "german": "der Kratzer",
+    "type": "noun",
+    "sentence_es": "El gato me hizo un rasguño.",
+    "sentence_de": "Die Katze hat mir einen Kratzer gemacht.",
+    "audio": "",
+    "word_translations": {
+      "el gato": "die Katze",
+      "me hizo": "hat mir gemacht",
+      "un rasguño": "einen Kratzer"
+    },
+    "note": "vgl. el arañazo (gleiche Bedeutung)"
+  },
+  {
+    "id": "4183",
+    "spanish": "el timbre",
+    "german": "die Türklingel",
+    "type": "noun",
+    "sentence_es": "Alguien toca el timbre.",
+    "sentence_de": "Jemand klingelt an der Tür.",
+    "audio": "",
+    "word_translations": {
+      "alguien": "jemand",
+      "toca el timbre": "klingelt an der Tür"
+    }
+  },
+  {
+    "id": "4184",
+    "spanish": "la cincha",
+    "german": "der Gurt",
+    "type": "noun",
+    "sentence_es": "Aprieta bien la cincha del caballo.",
+    "sentence_de": "Zieh den Gurt des Pferdes gut fest.",
+    "audio": "",
+    "word_translations": {
+      "aprieta bien": "zieh gut fest",
+      "la cincha": "den Gurt",
+      "del caballo": "des Pferdes"
+    }
+  },
+  {
+    "id": "4185",
+    "spanish": "el hueco",
+    "german": "die Lücke / der Hohlraum",
+    "type": "noun",
+    "sentence_es": "Queda un hueco libre en la estantería.",
+    "sentence_de": "Im Regal ist noch eine Lücke frei.",
+    "audio": "",
+    "word_translations": {
+      "queda": "es bleibt",
+      "un hueco libre": "eine freie Lücke",
+      "en la estantería": "im Regal"
+    }
+  },
+  {
+    "id": "4186",
+    "spanish": "el chorro",
+    "german": "der Strahl",
+    "type": "noun",
+    "sentence_es": "Sale un chorro de agua del grifo.",
+    "sentence_de": "Ein Wasserstrahl kommt aus dem Wasserhahn.",
+    "audio": "",
+    "word_translations": {
+      "sale": "kommt heraus",
+      "un chorro de agua": "ein Wasserstrahl",
+      "del grifo": "aus dem Wasserhahn"
+    }
+  },
+  {
+    "id": "4187",
+    "spanish": "el chorrito",
+    "german": "das Schlückchen / der kleine Schuss",
+    "type": "noun",
+    "sentence_es": "Ponle un chorrito de leche al café.",
+    "sentence_de": "Gib einen kleinen Schuss Milch in den Kaffee.",
+    "audio": "",
+    "word_translations": {
+      "ponle": "gib",
+      "un chorrito de leche": "einen kleinen Schuss Milch",
+      "al café": "in den Kaffee"
+    }
+  },
+  {
+    "id": "4188",
+    "spanish": "la mera verdad",
+    "german": "die reine Wahrheit / wirklich",
+    "type": "phrase",
+    "sentence_es": "Te digo la mera verdad.",
+    "sentence_de": "Ich sage dir die reine Wahrheit.",
+    "audio": "",
+    "word_translations": {
+      "te digo": "ich sage dir",
+      "la mera verdad": "die reine Wahrheit"
+    },
+    "note": "Mexiko"
+  },
+  {
+    "id": "4189",
+    "spanish": "la prensa rosa",
+    "german": "die Klatschpresse",
+    "type": "noun",
+    "sentence_es": "A mi abuela le encanta leer la prensa rosa.",
+    "sentence_de": "Meine Oma liest total gern die Klatschpresse.",
+    "audio": "",
+    "word_translations": {
+      "a mi abuela le encanta": "meine Oma liebt es",
+      "leer": "zu lesen",
+      "la prensa rosa": "die Klatschpresse"
+    },
+    "note": "Promi-Themen"
+  },
+  {
+    "id": "4190",
+    "spanish": "la angustia",
+    "german": "die Beklemmung / die seelische Not",
+    "type": "noun",
+    "sentence_es": "Sentía mucha angustia antes del examen.",
+    "sentence_de": "Vor der Prüfung fühlte er große Beklemmung.",
+    "audio": "",
+    "word_translations": {
+      "sentía": "er fühlte",
+      "mucha angustia": "große Beklemmung",
+      "antes del examen": "vor der Prüfung"
+    }
+  },
+  {
+    "id": "4191",
+    "spanish": "mitigar",
+    "german": "mindern / abmildern",
+    "type": "verb",
+    "sentence_es": "Estas medidas mitigan los efectos de la crisis.",
+    "sentence_de": "Diese Maßnahmen mildern die Folgen der Krise ab.",
+    "audio": "",
+    "word_translations": {
+      "estas medidas": "diese Maßnahmen",
+      "mitigan": "mildern ab",
+      "los efectos": "die Folgen",
+      "de la crisis": "der Krise"
+    }
+  },
+  {
+    "id": "4192",
+    "spanish": "el semiconductor",
+    "german": "der Halbleiter",
+    "type": "noun",
+    "sentence_es": "Todos los aparatos electrónicos usan semiconductores.",
+    "sentence_de": "Alle elektronischen Geräte verwenden Halbleiter.",
+    "audio": "",
+    "word_translations": {
+      "todos los aparatos electrónicos": "alle elektronischen Geräte",
+      "usan": "verwenden",
+      "semiconductores": "Halbleiter"
+    }
+  },
+  {
+    "id": "4193",
+    "spanish": "subrayar",
+    "german": "unterstreichen / betonen",
+    "type": "verb",
+    "sentence_es": "Subraya las palabras nuevas en el texto.",
+    "sentence_de": "Unterstreich die neuen Wörter im Text.",
+    "audio": "",
+    "word_translations": {
+      "subraya": "unterstreich",
+      "las palabras nuevas": "die neuen Wörter",
+      "en el texto": "im Text"
+    }
+  },
+  {
+    "id": "4194",
+    "spanish": "el consejero / la consejera",
+    "german": "der Berater / die Beraterin",
+    "type": "noun",
+    "sentence_es": "El consejero nos ayudó con el contrato.",
+    "sentence_de": "Der Berater hat uns beim Vertrag geholfen.",
+    "audio": "",
+    "word_translations": {
+      "el consejero": "der Berater",
+      "nos ayudó": "hat uns geholfen",
+      "con el contrato": "beim Vertrag"
+    }
+  },
+  {
+    "id": "4195",
+    "spanish": "el descenso",
+    "german": "der Abstieg / der Rückgang",
+    "type": "noun",
+    "sentence_es": "El descenso de la montaña fue difícil.",
+    "sentence_de": "Der Abstieg vom Berg war schwierig.",
+    "audio": "",
+    "word_translations": {
+      "el descenso": "der Abstieg",
+      "de la montaña": "vom Berg",
+      "fue difícil": "war schwierig"
+    }
+  },
+  {
+    "id": "4196",
+    "spanish": "la palanca",
+    "german": "der Hebel",
+    "type": "noun",
+    "sentence_es": "Tira de la palanca para abrir la puerta.",
+    "sentence_de": "Zieh am Hebel, um die Tür zu öffnen.",
+    "audio": "",
+    "word_translations": {
+      "tira de": "zieh an",
+      "la palanca": "der Hebel",
+      "para abrir la puerta": "um die Tür zu öffnen"
+    }
+  },
+  {
+    "id": "4197",
+    "spanish": "la docena",
+    "german": "das Dutzend",
+    "type": "noun",
+    "sentence_es": "Compré una docena de huevos.",
+    "sentence_de": "Ich habe ein Dutzend Eier gekauft.",
+    "audio": "",
+    "word_translations": {
+      "compré": "ich habe gekauft",
+      "una docena de": "ein Dutzend",
+      "huevos": "Eier"
+    }
+  },
+  {
+    "id": "4198",
+    "spanish": "el cruasán",
+    "german": "das Croissant",
+    "type": "noun",
+    "sentence_es": "Para desayunar tomo un cruasán y un café.",
+    "sentence_de": "Zum Frühstück esse ich ein Croissant und trinke einen Kaffee.",
+    "audio": "",
+    "word_translations": {
+      "para desayunar": "zum Frühstück",
+      "tomo": "ich nehme/esse",
+      "un cruasán": "ein Croissant",
+      "un café": "einen Kaffee"
+    },
+    "note": "Plural: cruasanes"
+  },
+  {
+    "id": "4199",
+    "spanish": "la bisagra",
+    "german": "das Scharnier",
+    "type": "noun",
+    "sentence_es": "La bisagra de la puerta hace ruido.",
+    "sentence_de": "Das Scharnier der Tür quietscht.",
+    "audio": "",
+    "word_translations": {
+      "la bisagra": "das Scharnier",
+      "de la puerta": "der Tür",
+      "hace ruido": "macht Geräusche/quietscht"
+    }
+  },
+  {
+    "id": "4200",
+    "spanish": "soltarse",
+    "german": "sich lösen / lockerer werden",
+    "type": "verb",
+    "sentence_es": "Con el tiempo te sueltas al hablar.",
+    "sentence_de": "Mit der Zeit wirst du beim Sprechen lockerer.",
+    "audio": "",
+    "word_translations": {
+      "con el tiempo": "mit der Zeit",
+      "te sueltas": "wirst du lockerer",
+      "al hablar": "beim Sprechen"
+    },
+    "note": "vgl. soltar (loslassen)"
+  },
+  {
+    "id": "4201",
+    "spanish": "el adaptador",
+    "german": "der Adapter",
+    "type": "noun",
+    "sentence_es": "Necesito un adaptador para el enchufe.",
+    "sentence_de": "Ich brauche einen Adapter für die Steckdose.",
+    "audio": "",
+    "word_translations": {
+      "necesito": "ich brauche",
+      "un adaptador": "einen Adapter",
+      "para el enchufe": "für die Steckdose"
+    }
+  },
+  {
+    "id": "4202",
+    "spanish": "el adaptador de corriente",
+    "german": "der Netzadapter",
+    "type": "noun",
+    "sentence_es": "Se me olvidó el adaptador de corriente del portátil.",
+    "sentence_de": "Ich habe den Netzadapter vom Laptop vergessen.",
+    "audio": "",
+    "word_translations": {
+      "se me olvidó": "ich habe vergessen",
+      "el adaptador de corriente": "den Netzadapter",
+      "del portátil": "vom Laptop"
+    },
+    "note": "LatAm: la computadora portátil / la laptop"
+  },
+  {
+    "id": "4203",
+    "spanish": "trenzar",
+    "german": "flechten",
+    "type": "verb",
+    "sentence_es": "Mi hermana me trenza el pelo.",
+    "sentence_de": "Meine Schwester flicht mir die Haare.",
+    "audio": "",
+    "word_translations": {
+      "mi hermana": "meine Schwester",
+      "me trenza": "flicht mir",
+      "el pelo": "die Haare"
+    }
+  },
+  {
+    "id": "4204",
+    "spanish": "la trenza",
+    "german": "der Zopf / das Geflecht",
+    "type": "noun",
+    "sentence_es": "La niña lleva una trenza larga.",
+    "sentence_de": "Das Mädchen trägt einen langen Zopf.",
+    "audio": "",
+    "word_translations": {
+      "la niña": "das Mädchen",
+      "lleva": "trägt",
+      "una trenza larga": "einen langen Zopf"
+    }
+  },
+  {
+    "id": "4205",
+    "spanish": "el vatio",
+    "german": "das Watt",
+    "type": "noun",
+    "sentence_es": "Esta bombilla tiene sesenta vatios.",
+    "sentence_de": "Diese Glühbirne hat sechzig Watt.",
+    "audio": "",
+    "word_translations": {
+      "esta bombilla": "diese Glühbirne",
+      "tiene": "hat",
+      "sesenta vatios": "sechzig Watt"
+    },
+    "note": "LatAm auch: el foco (Glühbirne)"
+  },
+  {
+    "id": "4206",
+    "spanish": "el doblez",
+    "german": "der Knick / die Falte",
+    "type": "noun",
+    "sentence_es": "La carta tiene un doblez en el centro.",
+    "sentence_de": "Der Brief hat einen Knick in der Mitte.",
+    "audio": "",
+    "word_translations": {
+      "la carta": "der Brief",
+      "tiene": "hat",
+      "un doblez": "einen Knick",
+      "en el centro": "in der Mitte"
+    },
+    "note": "als weibliches Wort (la doblez): Falschheit"
+  },
+  {
+    "id": "4207",
+    "spanish": "comprensivo",
+    "german": "verständnisvoll",
+    "type": "adjective",
+    "sentence_es": "Mi jefe es muy comprensivo.",
+    "sentence_de": "Mein Chef ist sehr verständnisvoll.",
+    "audio": "",
+    "word_translations": {
+      "mi jefe": "mein Chef",
+      "es muy": "ist sehr",
+      "comprensivo": "verständnisvoll"
+    },
+    "note": "vgl. comprensible (verständlich)"
+  },
+  {
+    "id": "4208",
+    "spanish": "el empujón",
+    "german": "der Stoß / der Schubs; auch: der Anstoß",
+    "type": "noun",
+    "sentence_es": "Alguien me dio un empujón en el metro.",
+    "sentence_de": "Jemand hat mich in der U-Bahn geschubst.",
+    "audio": "",
+    "word_translations": {
+      "alguien": "jemand",
+      "me dio un empujón": "hat mich geschubst",
+      "en el metro": "in der U-Bahn"
+    }
+  },
+  {
+    "id": "4209",
+    "spanish": "el saco de prueba",
+    "german": "der Testsack",
+    "type": "noun",
+    "sentence_es": "Pusimos un saco de prueba de diez kilos en la mochila.",
+    "sentence_de": "Wir haben einen Testsack mit zehn Kilo in den Rucksack gelegt.",
+    "audio": "",
+    "word_translations": {
+      "pusimos": "wir haben gelegt",
+      "un saco de prueba": "einen Testsack",
+      "de diez kilos": "mit zehn Kilo",
+      "en la mochila": "in den Rucksack"
+    },
+    "note": "z. B. Gewichtssack zum Testen der Tragkraft eines Rucksacks"
+  },
+  {
+    "id": "4210",
+    "spanish": "el espionaje",
+    "german": "die Spionage",
+    "type": "noun",
+    "sentence_es": "La película trata de espionaje.",
+    "sentence_de": "Der Film handelt von Spionage.",
+    "audio": "",
+    "word_translations": {
+      "la película": "der Film",
+      "trata de": "handelt von",
+      "espionaje": "Spionage"
     }
   }
 ]

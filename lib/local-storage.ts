@@ -96,6 +96,22 @@ export function addFavorite(vocabId: string): void {
   }
 }
 
+// Fügt mehrere IDs auf einmal hinzu (nur neue, Reihenfolge bleibt, nie doppelt).
+// Gibt die tatsächlich neu hinzugefügten IDs zurück.
+export function addFavorites(ids: string[]): string[] {
+  const favorites = getFavorites();
+  const known = new Set(favorites);
+  const added: string[] = [];
+  for (const raw of ids) {
+    const id = String(raw);
+    if (known.has(id)) continue;
+    known.add(id);
+    added.push(id);
+  }
+  if (added.length) setToStorage(KEYS.FAVORITES, [...favorites, ...added]);
+  return added;
+}
+
 export function removeFavorite(vocabId: string): void {
   const favorites = getFavorites();
   const filtered = favorites.filter((id) => id !== vocabId);

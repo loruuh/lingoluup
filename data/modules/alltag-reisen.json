@@ -1,0 +1,362 @@
+{
+  "id": "alltag-reisen",
+  "name": "Flughafen, Bahn & Reisen",
+  "description": "Check-in, Kontrolle, Verspätung, Zug",
+  "icon": "✈️",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s7-01",
+      "spanish": "¿Dónde se factura el equipaje?",
+      "german": "Wo gibt man das Gepäck auf?",
+      "literal": "",
+      "note": "Spanien: facturar; Mexiko: documentar",
+      "sentence_es": "¿Dónde se factura el equipaje?",
+      "sentence_de": "Wo gibt man das Gepäck auf?",
+      "audio": "",
+      "word_translations": {
+        "dónde se factura": "wo gibt man auf",
+        "el equipaje": "das Gepäck"
+      }
+    },
+    {
+      "id": "s7-02",
+      "spanish": "Su pasaporte y la tarjeta de embarque, por favor.",
+      "german": "Ihren Reisepass und die Bordkarte, bitte.",
+      "literal": "",
+      "note": "hört man am Flughafen; vgl. No olvide su pasaporte.",
+      "sentence_es": "Su pasaporte y la tarjeta de embarque, por favor.",
+      "sentence_de": "Ihren Reisepass und die Bordkarte, bitte.",
+      "audio": "",
+      "word_translations": {
+        "su pasaporte": "Ihren Reisepass",
+        "la tarjeta de embarque": "die Bordkarte"
+      }
+    },
+    {
+      "id": "s7-03",
+      "spanish": "¿Ventanilla o pasillo?",
+      "german": "Fenster oder Gang?",
+      "literal": "",
+      "note": "hört man beim Check-in",
+      "sentence_es": "¿Ventanilla o pasillo? - Ventanilla, por favor.",
+      "sentence_de": "Fenster oder Gang? - Fenster, bitte.",
+      "audio": "",
+      "word_translations": {
+        "ventanilla": "Fenster(platz)",
+        "pasillo": "Gang"
+      }
+    },
+    {
+      "id": "s7-04",
+      "spanish": "¿Lleva líquidos en el equipaje de mano?",
+      "german": "Haben Sie Flüssigkeiten im Handgepäck?",
+      "literal": "",
+      "note": "hört man bei der Sicherheitskontrolle",
+      "sentence_es": "¿Lleva líquidos en el equipaje de mano?",
+      "sentence_de": "Haben Sie Flüssigkeiten im Handgepäck?",
+      "audio": "",
+      "word_translations": {
+        "lleva": "haben Sie dabei",
+        "líquidos": "Flüssigkeiten",
+        "el equipaje de mano": "das Handgepäck"
+      }
+    },
+    {
+      "id": "s7-05",
+      "spanish": "¿Cuál es la puerta de embarque?",
+      "german": "Welches Gate ist es?",
+      "literal": "",
+      "sentence_es": "¿Cuál es la puerta de embarque del vuelo a Madrid?",
+      "sentence_de": "Welches Gate hat der Flug nach Madrid?",
+      "audio": "",
+      "word_translations": {
+        "la puerta de embarque": "das Gate",
+        "del vuelo a": "des Flugs nach"
+      }
+    },
+    {
+      "id": "s7-06",
+      "spanish": "El vuelo tiene retraso.",
+      "german": "Der Flug hat Verspätung.",
+      "literal": "",
+      "note": "LatAm auch: El vuelo está demorado / retrasado.",
+      "sentence_es": "El vuelo tiene retraso. Sale una hora más tarde.",
+      "sentence_de": "Der Flug hat Verspätung. Er startet eine Stunde später.",
+      "audio": "",
+      "word_translations": {
+        "el vuelo": "der Flug",
+        "tiene retraso": "hat Verspätung",
+        "una hora más tarde": "eine Stunde später"
+      }
+    },
+    {
+      "id": "s7-07",
+      "spanish": "¿El vuelo sale a su hora?",
+      "german": "Startet der Flug pünktlich?",
+      "literal": "",
+      "sentence_es": "¿El vuelo sale a su hora?",
+      "sentence_de": "Startet der Flug pünktlich?",
+      "audio": "",
+      "word_translations": {
+        "el vuelo": "der Flug",
+        "sale": "startet",
+        "a su hora": "pünktlich"
+      }
+    },
+    {
+      "id": "s7-08",
+      "spanish": "He perdido el vuelo de conexión.",
+      "german": "Ich habe meinen Anschlussflug verpasst.",
+      "literal": "",
+      "note": "LatAm eher: Perdí la conexión.",
+      "sentence_es": "He perdido el vuelo de conexión.",
+      "sentence_de": "Ich habe meinen Anschlussflug verpasst.",
+      "audio": "",
+      "word_translations": {
+        "he perdido": "ich habe verpasst",
+        "el vuelo de conexión": "den Anschlussflug"
+      }
+    },
+    {
+      "id": "s7-09",
+      "spanish": "Mi maleta no ha llegado.",
+      "german": "Mein Koffer ist nicht angekommen.",
+      "literal": "",
+      "note": "LatAm eher: Mi maleta no llegó.; Argentinien: la valija",
+      "sentence_es": "Mi maleta no ha llegado.",
+      "sentence_de": "Mein Koffer ist nicht angekommen.",
+      "audio": "",
+      "word_translations": {
+        "mi maleta": "mein Koffer",
+        "no ha llegado": "ist nicht angekommen"
+      }
+    },
+    {
+      "id": "s7-10",
+      "spanish": "¿Algo que declarar?",
+      "german": "Haben Sie etwas zu verzollen?",
+      "literal": "",
+      "note": "hört man beim Zoll",
+      "sentence_es": "¿Algo que declarar? - No, nada.",
+      "sentence_de": "Haben Sie etwas zu verzollen? - Nein, nichts.",
+      "audio": "",
+      "word_translations": {
+        "algo que declarar": "etwas zu verzollen",
+        "nada": "nichts"
+      }
+    },
+    {
+      "id": "s7-11",
+      "spanish": "Un billete de ida y vuelta a Sevilla, por favor.",
+      "german": "Eine Hin- und Rückfahrkarte nach Sevilla, bitte.",
+      "literal": "",
+      "note": "Spanien: billete; LatAm: boleto (Bus, Bahn), pasaje (Flug, Fernbus)",
+      "sentence_es": "Un billete de ida y vuelta a Sevilla, por favor.",
+      "sentence_de": "Eine Hin- und Rückfahrkarte nach Sevilla, bitte.",
+      "audio": "",
+      "word_translations": {
+        "un billete": "eine Fahrkarte",
+        "de ida y vuelta": "hin und zurück",
+        "a Sevilla": "nach Sevilla"
+      }
+    },
+    {
+      "id": "s7-12",
+      "spanish": "¿De qué andén sale el tren?",
+      "german": "Von welchem Gleis fährt der Zug ab?",
+      "literal": "",
+      "note": "Spanien: andén, vía; LatAm auch: plataforma",
+      "sentence_es": "¿De qué andén sale el tren?",
+      "sentence_de": "Von welchem Gleis fährt der Zug ab?",
+      "audio": "",
+      "word_translations": {
+        "de qué andén": "von welchem Gleis",
+        "sale el tren": "fährt der Zug ab"
+      }
+    },
+    {
+      "id": "s7-13",
+      "spanish": "¿Tengo que hacer transbordo?",
+      "german": "Muss ich umsteigen?",
+      "literal": "",
+      "sentence_es": "¿Tengo que hacer transbordo?",
+      "sentence_de": "Muss ich umsteigen?",
+      "audio": "",
+      "word_translations": {
+        "tengo que": "muss ich",
+        "hacer transbordo": "umsteigen"
+      }
+    },
+    {
+      "id": "s7-14",
+      "spanish": "¿Este asiento está libre?",
+      "german": "Ist dieser Platz frei?",
+      "literal": "",
+      "note": "vgl. ¿Está cogido este sitio? (Spanien)",
+      "sentence_es": "¿Este asiento está libre?",
+      "sentence_de": "Ist dieser Platz frei?",
+      "audio": "",
+      "word_translations": {
+        "este asiento": "dieser Platz",
+        "está libre": "ist frei"
+      }
+    },
+    {
+      "id": "s7-15",
+      "spanish": "¿Cuánto dura el viaje?",
+      "german": "Wie lange dauert die Fahrt?",
+      "literal": "",
+      "sentence_es": "¿Cuánto dura el viaje?",
+      "sentence_de": "Wie lange dauert die Fahrt?",
+      "audio": "",
+      "word_translations": {
+        "cuánto dura": "wie lange dauert",
+        "el viaje": "die Fahrt / die Reise"
+      }
+    },
+    {
+      "id": "s7-16",
+      "spanish": "¿A qué hora sale el próximo tren?",
+      "german": "Wann fährt der nächste Zug?",
+      "literal": "",
+      "note": "vgl. ¿A qué hora...?",
+      "sentence_es": "¿A qué hora sale el próximo tren a Valencia?",
+      "sentence_de": "Wann fährt der nächste Zug nach Valencia?",
+      "audio": "",
+      "word_translations": {
+        "a qué hora sale": "um wie viel Uhr fährt",
+        "el próximo tren": "der nächste Zug"
+      }
+    },
+    {
+      "id": "s7-17",
+      "spanish": "Perdone, creo que está en mi asiento.",
+      "german": "Entschuldigung, ich glaube, Sie sitzen auf meinem Platz.",
+      "literal": "",
+      "note": "höflich",
+      "sentence_es": "Perdone, creo que está en mi asiento.",
+      "sentence_de": "Entschuldigung, ich glaube, Sie sitzen auf meinem Platz.",
+      "audio": "",
+      "word_translations": {
+        "perdone": "Entschuldigung",
+        "creo que": "ich glaube",
+        "está en mi asiento": "Sie sitzen auf meinem Platz"
+      }
+    },
+    {
+      "id": "s7-18",
+      "spanish": "¿Dónde está la consigna?",
+      "german": "Wo ist die Gepäckaufbewahrung?",
+      "literal": "",
+      "note": "LatAm auch: el guardaequipaje",
+      "sentence_es": "¿Dónde está la consigna?",
+      "sentence_de": "Wo ist die Gepäckaufbewahrung?",
+      "audio": "",
+      "word_translations": {
+        "la consigna": "die Gepäckaufbewahrung"
+      }
+    },
+    {
+      "id": "s7-19",
+      "spanish": "¿Este tren va a Barcelona?",
+      "german": "Fährt dieser Zug nach Barcelona?",
+      "literal": "",
+      "sentence_es": "¿Este tren va a Barcelona?",
+      "sentence_de": "Fährt dieser Zug nach Barcelona?",
+      "audio": "",
+      "word_translations": {
+        "este tren": "dieser Zug",
+        "va a": "fährt nach"
+      }
+    },
+    {
+      "id": "s7-20",
+      "spanish": "Quisiera cambiar el billete para mañana.",
+      "german": "Ich möchte das Ticket auf morgen umbuchen.",
+      "literal": "",
+      "note": "LatAm: el boleto, el pasaje",
+      "sentence_es": "Quisiera cambiar el billete para mañana.",
+      "sentence_de": "Ich möchte das Ticket auf morgen umbuchen.",
+      "audio": "",
+      "word_translations": {
+        "quisiera": "ich möchte",
+        "cambiar el billete": "das Ticket umbuchen",
+        "para mañana": "auf morgen"
+      }
+    },
+    {
+      "id": "s7-21",
+      "spanish": "¿Cuál es el motivo de su viaje?",
+      "german": "Was ist der Zweck Ihrer Reise?",
+      "literal": "",
+      "note": "hört man bei der Passkontrolle",
+      "sentence_es": "¿Cuál es el motivo de su viaje? - Turismo.",
+      "sentence_de": "Was ist der Zweck Ihrer Reise? - Urlaub.",
+      "audio": "",
+      "word_translations": {
+        "el motivo": "der Zweck",
+        "de su viaje": "Ihrer Reise",
+        "turismo": "Urlaub / Tourismus"
+      }
+    },
+    {
+      "id": "s7-22",
+      "spanish": "¿Cuántos días se va a quedar?",
+      "german": "Wie viele Tage bleiben Sie?",
+      "literal": "",
+      "note": "hört man bei der Passkontrolle",
+      "sentence_es": "¿Cuántos días se va a quedar? - Dos semanas.",
+      "sentence_de": "Wie viele Tage bleiben Sie? - Zwei Wochen.",
+      "audio": "",
+      "word_translations": {
+        "cuántos días": "wie viele Tage",
+        "se va a quedar": "bleiben Sie",
+        "dos semanas": "zwei Wochen"
+      }
+    },
+    {
+      "id": "s7-23",
+      "spanish": "Abróchense los cinturones, por favor.",
+      "german": "Bitte schnallen Sie sich an.",
+      "literal": "",
+      "note": "Durchsage im Flugzeug",
+      "sentence_es": "Abróchense los cinturones, por favor.",
+      "sentence_de": "Bitte schnallen Sie sich an.",
+      "audio": "",
+      "word_translations": {
+        "abróchense": "schnallen Sie (zu)",
+        "los cinturones": "die Gurte"
+      }
+    },
+    {
+      "id": "s7-24",
+      "spanish": "¿Me ayuda con la maleta?",
+      "german": "Helfen Sie mir mit dem Koffer?",
+      "literal": "",
+      "note": "Argentinien: la valija",
+      "sentence_es": "¿Me ayuda con la maleta?",
+      "sentence_de": "Helfen Sie mir mit dem Koffer?",
+      "audio": "",
+      "word_translations": {
+        "me ayuda": "helfen Sie mir",
+        "con la maleta": "mit dem Koffer"
+      }
+    },
+    {
+      "id": "s7-25",
+      "spanish": "Último aviso para los pasajeros del vuelo 245.",
+      "german": "Letzter Aufruf für die Passagiere des Flugs 245.",
+      "literal": "",
+      "note": "Durchsage am Flughafen; auch: última llamada",
+      "sentence_es": "Último aviso para los pasajeros del vuelo 245.",
+      "sentence_de": "Letzter Aufruf für die Passagiere des Flugs 245.",
+      "audio": "",
+      "word_translations": {
+        "último aviso": "letzter Aufruf",
+        "los pasajeros": "die Passagiere",
+        "del vuelo": "des Flugs"
+      }
+    }
+  ]
+}

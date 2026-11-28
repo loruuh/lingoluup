@@ -1,0 +1,358 @@
+{
+  "id": "alltag-einkaufen",
+  "name": "Einkaufen & Bezahlen",
+  "description": "Im Geschäft, auf dem Markt, an der Kasse",
+  "icon": "🛍️",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s3-01",
+      "spanish": "Solo estoy mirando, gracias.",
+      "german": "Ich schaue mich nur um, danke.",
+      "literal": "",
+      "sentence_es": "Solo estoy mirando, gracias.",
+      "sentence_de": "Ich schaue mich nur um, danke.",
+      "audio": "",
+      "word_translations": {
+        "solo": "nur",
+        "estoy mirando": "ich schaue (mich um)"
+      }
+    },
+    {
+      "id": "s3-02",
+      "spanish": "¿Le puedo ayudar en algo?",
+      "german": "Kann ich Ihnen helfen?",
+      "literal": "",
+      "note": "hört man vom Personal im Geschäft",
+      "sentence_es": "¿Le puedo ayudar en algo? - Sí, busco unos zapatos.",
+      "sentence_de": "Kann ich Ihnen helfen? - Ja, ich suche Schuhe.",
+      "audio": "",
+      "word_translations": {
+        "le puedo ayudar": "kann ich Ihnen helfen",
+        "busco": "ich suche",
+        "unos zapatos": "Schuhe"
+      }
+    },
+    {
+      "id": "s3-03",
+      "spanish": "¿Cuánto es?",
+      "german": "Wie viel macht das?",
+      "literal": "",
+      "note": "beim Bezahlen; vgl. ¿Cuánto cuesta?",
+      "sentence_es": "¿Cuánto es? - Son quince euros con cincuenta.",
+      "sentence_de": "Wie viel macht das? - Das macht fünfzehn Euro fünfzig.",
+      "audio": "",
+      "word_translations": {
+        "cuánto es": "wie viel macht das",
+        "son quince euros": "das macht fünfzehn Euro"
+      }
+    },
+    {
+      "id": "s3-04",
+      "spanish": "¿Lo tiene en otra talla?",
+      "german": "Haben Sie das in einer anderen Größe?",
+      "literal": "",
+      "sentence_es": "¿Lo tiene en otra talla? Esta me queda pequeña.",
+      "sentence_de": "Haben Sie das in einer anderen Größe? Diese ist mir zu klein.",
+      "audio": "",
+      "word_translations": {
+        "lo tiene": "haben Sie es",
+        "en otra talla": "in einer anderen Größe",
+        "me queda pequeña": "ist mir zu klein"
+      }
+    },
+    {
+      "id": "s3-05",
+      "spanish": "¿Qué talla usa?",
+      "german": "Welche Größe haben Sie?",
+      "literal": "",
+      "note": "hört man vom Personal; Spanien auch: ¿Qué talla tiene?",
+      "sentence_es": "¿Qué talla usa? - La mediana.",
+      "sentence_de": "Welche Größe haben Sie? - Größe M.",
+      "audio": "",
+      "word_translations": {
+        "qué talla": "welche Größe",
+        "usa": "tragen Sie",
+        "la mediana": "Größe M"
+      }
+    },
+    {
+      "id": "s3-06",
+      "spanish": "¿Me lo puedo probar?",
+      "german": "Kann ich das anprobieren?",
+      "literal": "",
+      "sentence_es": "¿Me lo puedo probar? - Claro, los probadores están al fondo.",
+      "sentence_de": "Kann ich das anprobieren? - Natürlich, die Umkleiden sind hinten.",
+      "audio": "",
+      "word_translations": {
+        "me lo puedo probar": "kann ich es anprobieren",
+        "los probadores": "die Umkleiden",
+        "al fondo": "hinten"
+      }
+    },
+    {
+      "id": "s3-07",
+      "spanish": "¿Lo tiene en otro color?",
+      "german": "Haben Sie das in einer anderen Farbe?",
+      "literal": "",
+      "sentence_es": "¿Lo tiene en otro color?",
+      "sentence_de": "Haben Sie das in einer anderen Farbe?",
+      "audio": "",
+      "word_translations": {
+        "lo tiene": "haben Sie es",
+        "en otro color": "in einer anderen Farbe"
+      }
+    },
+    {
+      "id": "s3-08",
+      "spanish": "Me lo llevo.",
+      "german": "Ich nehme es.",
+      "literal": "",
+      "sentence_es": "Me queda bien. Me lo llevo.",
+      "sentence_de": "Es passt mir gut. Ich nehme es.",
+      "audio": "",
+      "word_translations": {
+        "me queda bien": "es passt mir gut",
+        "me lo llevo": "ich nehme es"
+      }
+    },
+    {
+      "id": "s3-09",
+      "spanish": "Es un poco caro.",
+      "german": "Das ist ein bisschen teuer.",
+      "literal": "",
+      "sentence_es": "Es un poco caro para mí. ¿Tiene algo más barato?",
+      "sentence_de": "Das ist mir ein bisschen zu teuer. Haben Sie etwas Günstigeres?",
+      "audio": "",
+      "word_translations": {
+        "un poco caro": "ein bisschen teuer",
+        "algo más barato": "etwas Günstigeres"
+      }
+    },
+    {
+      "id": "s3-10",
+      "spanish": "¿Hay descuento?",
+      "german": "Gibt es einen Rabatt?",
+      "literal": "",
+      "note": "auf Märkten in LatAm ist Handeln üblich, in Geschäften in Spanien kaum",
+      "sentence_es": "¿Hay descuento si compro dos?",
+      "sentence_de": "Gibt es einen Rabatt, wenn ich zwei kaufe?",
+      "audio": "",
+      "word_translations": {
+        "hay descuento": "gibt es einen Rabatt",
+        "si compro dos": "wenn ich zwei kaufe"
+      }
+    },
+    {
+      "id": "s3-11",
+      "spanish": "¿Efectivo o tarjeta?",
+      "german": "Bar oder mit Karte?",
+      "literal": "",
+      "note": "hört man an der Kasse; vgl. ¿Puedo pagar con tarjeta?",
+      "sentence_es": "¿Efectivo o tarjeta? - Con tarjeta, por favor.",
+      "sentence_de": "Bar oder mit Karte? - Mit Karte, bitte.",
+      "audio": "",
+      "word_translations": {
+        "efectivo": "bar",
+        "tarjeta": "Karte"
+      }
+    },
+    {
+      "id": "s3-12",
+      "spanish": "¿Necesita bolsa?",
+      "german": "Brauchen Sie eine Tüte?",
+      "literal": "",
+      "note": "hört man an der Kasse",
+      "sentence_es": "¿Necesita bolsa? - No, gracias, traigo la mía.",
+      "sentence_de": "Brauchen Sie eine Tüte? - Nein danke, ich habe meine eigene dabei.",
+      "audio": "",
+      "word_translations": {
+        "necesita": "brauchen Sie",
+        "bolsa": "Tüte",
+        "traigo la mía": "ich habe meine dabei"
+      }
+    },
+    {
+      "id": "s3-13",
+      "spanish": "Eso es todo.",
+      "german": "Das ist alles.",
+      "literal": "",
+      "note": "Antwort auf: ¿Algo más?",
+      "sentence_es": "¿Algo más? - No, eso es todo.",
+      "sentence_de": "Sonst noch etwas? - Nein, das ist alles.",
+      "audio": "",
+      "word_translations": {
+        "algo más": "sonst noch etwas",
+        "eso es todo": "das ist alles"
+      }
+    },
+    {
+      "id": "s3-14",
+      "spanish": "¿Algo más?",
+      "german": "Sonst noch etwas?",
+      "literal": "",
+      "note": "hört man an der Kasse oder auf dem Markt",
+      "sentence_es": "¿Algo más? - Nada más, gracias.",
+      "sentence_de": "Sonst noch etwas? - Nein danke, das war's.",
+      "audio": "",
+      "word_translations": {
+        "algo más": "sonst noch etwas",
+        "nada más": "nichts weiter"
+      }
+    },
+    {
+      "id": "s3-15",
+      "spanish": "¿Me da el ticket, por favor?",
+      "german": "Geben Sie mir bitte den Kassenbon?",
+      "literal": "",
+      "note": "Spanien: el ticket; LatAm: el recibo, el comprobante, Chile/Peru: la boleta",
+      "sentence_es": "¿Me da el ticket, por favor?",
+      "sentence_de": "Geben Sie mir bitte den Kassenbon?",
+      "audio": "",
+      "word_translations": {
+        "me da": "geben Sie mir",
+        "el ticket": "den Kassenbon"
+      }
+    },
+    {
+      "id": "s3-16",
+      "spanish": "¿Puedo devolverlo si no me queda bien?",
+      "german": "Kann ich es zurückgeben, wenn es nicht passt?",
+      "literal": "",
+      "sentence_es": "¿Puedo devolverlo si no me queda bien?",
+      "sentence_de": "Kann ich es zurückgeben, wenn es nicht passt?",
+      "audio": "",
+      "word_translations": {
+        "puedo devolverlo": "kann ich es zurückgeben",
+        "si no me queda bien": "wenn es mir nicht passt"
+      }
+    },
+    {
+      "id": "s3-17",
+      "spanish": "Quisiera cambiar esto.",
+      "german": "Ich möchte das umtauschen.",
+      "literal": "",
+      "note": "höflich",
+      "sentence_es": "Quisiera cambiar esto. Aquí tiene el ticket.",
+      "sentence_de": "Ich möchte das umtauschen. Hier ist der Kassenbon.",
+      "audio": "",
+      "word_translations": {
+        "quisiera": "ich möchte",
+        "cambiar esto": "das umtauschen",
+        "el ticket": "den Kassenbon"
+      }
+    },
+    {
+      "id": "s3-18",
+      "spanish": "¿A qué hora cierran?",
+      "german": "Wann schließen Sie?",
+      "literal": "",
+      "sentence_es": "¿A qué hora cierran? - A las nueve de la noche.",
+      "sentence_de": "Wann schließen Sie? - Um neun Uhr abends.",
+      "audio": "",
+      "word_translations": {
+        "a qué hora": "um wie viel Uhr",
+        "cierran": "schließen Sie",
+        "de la noche": "abends"
+      }
+    },
+    {
+      "id": "s3-19",
+      "spanish": "Medio kilo de tomates, por favor.",
+      "german": "Ein halbes Kilo Tomaten, bitte.",
+      "literal": "",
+      "note": "auf dem Markt",
+      "sentence_es": "Medio kilo de tomates, por favor. Y una lechuga.",
+      "sentence_de": "Ein halbes Kilo Tomaten, bitte. Und einen Salatkopf.",
+      "audio": "",
+      "word_translations": {
+        "medio kilo": "ein halbes Kilo",
+        "de tomates": "Tomaten",
+        "una lechuga": "einen Salatkopf"
+      }
+    },
+    {
+      "id": "s3-20",
+      "spanish": "No me queda bien.",
+      "german": "Es passt mir nicht.",
+      "literal": "",
+      "sentence_es": "Esta chaqueta no me queda bien, es demasiado grande.",
+      "sentence_de": "Diese Jacke passt mir nicht, sie ist zu groß.",
+      "audio": "",
+      "word_translations": {
+        "esta chaqueta": "diese Jacke",
+        "no me queda bien": "passt mir nicht",
+        "demasiado grande": "zu groß"
+      }
+    },
+    {
+      "id": "s3-21",
+      "spanish": "¿Dónde está la caja?",
+      "german": "Wo ist die Kasse?",
+      "literal": "",
+      "sentence_es": "¿Dónde está la caja?",
+      "sentence_de": "Wo ist die Kasse?",
+      "audio": "",
+      "word_translations": {
+        "la caja": "die Kasse"
+      }
+    },
+    {
+      "id": "s3-22",
+      "spanish": "No tengo cambio.",
+      "german": "Ich habe kein Kleingeld.",
+      "literal": "",
+      "note": "Spanien auch: No tengo suelto.",
+      "sentence_es": "Lo siento, no tengo cambio. ¿Le doy un billete de cincuenta?",
+      "sentence_de": "Tut mir leid, ich habe kein Kleingeld. Kann ich Ihnen einen Fünfziger geben?",
+      "audio": "",
+      "word_translations": {
+        "no tengo cambio": "ich habe kein Kleingeld",
+        "le doy": "kann ich Ihnen geben",
+        "un billete de cincuenta": "einen Fünfziger"
+      }
+    },
+    {
+      "id": "s3-23",
+      "spanish": "Creo que me ha dado mal el cambio.",
+      "german": "Ich glaube, Sie haben mir falsch herausgegeben.",
+      "literal": "",
+      "note": "LatAm eher: me dio mal el cambio; Spanien auch: la vuelta",
+      "sentence_es": "Creo que me ha dado mal el cambio.",
+      "sentence_de": "Ich glaube, Sie haben mir falsch herausgegeben.",
+      "audio": "",
+      "word_translations": {
+        "creo que": "ich glaube",
+        "me ha dado mal": "Sie haben mir falsch gegeben",
+        "el cambio": "das Wechselgeld"
+      }
+    },
+    {
+      "id": "s3-24",
+      "spanish": "Está de oferta.",
+      "german": "Das ist im Angebot.",
+      "literal": "",
+      "sentence_es": "Esta camisa está de oferta, cuesta la mitad.",
+      "sentence_de": "Dieses Hemd ist im Angebot, es kostet die Hälfte.",
+      "audio": "",
+      "word_translations": {
+        "esta camisa": "dieses Hemd",
+        "está de oferta": "ist im Angebot",
+        "la mitad": "die Hälfte"
+      }
+    },
+    {
+      "id": "s3-25",
+      "spanish": "¿Me lo puede envolver para regalo?",
+      "german": "Können Sie es mir als Geschenk einpacken?",
+      "literal": "",
+      "sentence_es": "¿Me lo puede envolver para regalo?",
+      "sentence_de": "Können Sie es mir als Geschenk einpacken?",
+      "audio": "",
+      "word_translations": {
+        "me lo puede envolver": "können Sie es mir einpacken",
+        "para regalo": "als Geschenk"
+      }
+    }
+  ]
+}

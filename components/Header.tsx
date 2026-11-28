@@ -5,6 +5,7 @@ import HistoryButton from "./HistoryButton";
 import { NavIcon } from "./NavIcon";
 import VokabelheftBadge from "./VokabelheftBadge";
 import { useModule } from "@/lib/ModuleContext";
+import SearchButton from "./SearchButton";
 
 interface HeaderProps {
   voiceModus?: boolean;
@@ -16,11 +17,11 @@ export default function Header({ voiceModus, onToggleModus }: HeaderProps = {}) 
 
   return (
     <header className="w-full bg-background/80 backdrop-blur-lg border-b border-primary/20 sticky top-0 z-40">
-      <div className="max-w-4xl mx-auto px-3 sm:px-4 py-3 flex flex-wrap gap-y-2 justify-between items-center">
+      <div className="max-w-4xl mx-auto px-3 max-[399px]:px-2 sm:px-4 py-3 flex flex-wrap gap-y-2 justify-between items-center">
 
         {/* Logo */}
         <Link href="/modules" onClick={clearModule} className="group relative flex items-center gap-1.5">
-          <span className="text-lg sm:text-xl font-bold bg-gradient-to-r from-primary via-primary-light to-primary bg-clip-text text-transparent transition-all duration-300">
+          <span className="text-lg max-[399px]:text-base sm:text-xl font-bold bg-gradient-to-r from-primary via-primary-light to-primary bg-clip-text text-transparent transition-all duration-300">
             HablaPalabra
           </span>
           <span className="text-xl transition-transform duration-300 group-hover:rotate-12 group-hover:scale-110 hidden sm:inline-block">
@@ -87,7 +88,8 @@ export default function Header({ voiceModus, onToggleModus }: HeaderProps = {}) 
         )}
 
         {/* Navigation */}
-        <div className="flex items-center gap-1 sm:gap-2">
+        <div className="flex items-center gap-1 max-[399px]:gap-0 sm:gap-2">
+          <SearchButton />
           <HistoryButton />
 
           <NavIcon href="/vokabelheft" label="Vokabelheft" badge={<VokabelheftBadge />}>

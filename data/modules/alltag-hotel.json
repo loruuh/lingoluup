@@ -1,0 +1,364 @@
+{
+  "id": "alltag-hotel",
+  "name": "Hotel & Unterkunft",
+  "description": "Einchecken, Wünsche, Probleme, Abreise",
+  "icon": "🏨",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s2-01",
+      "spanish": "Hemos reservado una habitación.",
+      "german": "Wir haben ein Zimmer reserviert.",
+      "literal": "",
+      "note": "LatAm eher: Reservamos una habitación.",
+      "sentence_es": "Buenas tardes, hemos reservado una habitación a nombre de Müller.",
+      "sentence_de": "Guten Tag, wir haben ein Zimmer auf den Namen Müller reserviert.",
+      "audio": "",
+      "word_translations": {
+        "hemos reservado": "wir haben reserviert",
+        "una habitación": "ein Zimmer",
+        "a nombre de": "auf den Namen"
+      }
+    },
+    {
+      "id": "s2-02",
+      "spanish": "¿A nombre de quién está la reserva?",
+      "german": "Auf welchen Namen läuft die Reservierung?",
+      "literal": "",
+      "note": "hört man an der Rezeption; LatAm auch: la reservación",
+      "sentence_es": "¿A nombre de quién está la reserva? - A nombre de Schmidt.",
+      "sentence_de": "Auf welchen Namen läuft die Reservierung? - Auf den Namen Schmidt.",
+      "audio": "",
+      "word_translations": {
+        "a nombre de quién": "auf welchen Namen",
+        "la reserva": "die Reservierung"
+      }
+    },
+    {
+      "id": "s2-03",
+      "spanish": "¿Me permite su pasaporte, por favor?",
+      "german": "Darf ich bitte Ihren Reisepass sehen?",
+      "literal": "",
+      "note": "hört man an der Rezeption",
+      "sentence_es": "¿Me permite su pasaporte, por favor? - Sí, aquí tiene.",
+      "sentence_de": "Darf ich bitte Ihren Reisepass sehen? - Ja, bitte schön.",
+      "audio": "",
+      "word_translations": {
+        "me permite": "darf ich (sehen)",
+        "su pasaporte": "Ihren Reisepass",
+        "aquí tiene": "bitte schön"
+      }
+    },
+    {
+      "id": "s2-04",
+      "spanish": "¿Tienen habitaciones libres para esta noche?",
+      "german": "Haben Sie für heute Nacht freie Zimmer?",
+      "literal": "",
+      "sentence_es": "¿Tienen habitaciones libres para esta noche?",
+      "sentence_de": "Haben Sie für heute Nacht freie Zimmer?",
+      "audio": "",
+      "word_translations": {
+        "habitaciones libres": "freie Zimmer",
+        "para esta noche": "für heute Nacht"
+      }
+    },
+    {
+      "id": "s2-05",
+      "spanish": "Quisiera una habitación doble.",
+      "german": "Ich hätte gern ein Doppelzimmer.",
+      "literal": "",
+      "note": "höflich",
+      "sentence_es": "Quisiera una habitación doble para tres noches.",
+      "sentence_de": "Ich hätte gern ein Doppelzimmer für drei Nächte.",
+      "audio": "",
+      "word_translations": {
+        "quisiera": "ich hätte gern",
+        "una habitación doble": "ein Doppelzimmer",
+        "para tres noches": "für drei Nächte"
+      }
+    },
+    {
+      "id": "s2-06",
+      "spanish": "¿Cuánto cuesta la noche?",
+      "german": "Was kostet die Nacht?",
+      "literal": "",
+      "sentence_es": "¿Cuánto cuesta la noche con desayuno?",
+      "sentence_de": "Was kostet die Nacht mit Frühstück?",
+      "audio": "",
+      "word_translations": {
+        "cuánto cuesta": "was kostet",
+        "la noche": "die Nacht",
+        "con desayuno": "mit Frühstück"
+      }
+    },
+    {
+      "id": "s2-07",
+      "spanish": "¿El desayuno está incluido?",
+      "german": "Ist das Frühstück inbegriffen?",
+      "literal": "",
+      "sentence_es": "¿El desayuno está incluido?",
+      "sentence_de": "Ist das Frühstück inbegriffen?",
+      "audio": "",
+      "word_translations": {
+        "el desayuno": "das Frühstück",
+        "está incluido": "ist inbegriffen"
+      }
+    },
+    {
+      "id": "s2-08",
+      "spanish": "¿A qué hora es el desayuno?",
+      "german": "Wann gibt es Frühstück?",
+      "literal": "",
+      "sentence_es": "¿A qué hora es el desayuno? - De siete a diez y media.",
+      "sentence_de": "Wann gibt es Frühstück? - Von sieben bis halb elf.",
+      "audio": "",
+      "word_translations": {
+        "a qué hora": "um wie viel Uhr",
+        "el desayuno": "das Frühstück",
+        "de siete a diez y media": "von sieben bis halb elf"
+      }
+    },
+    {
+      "id": "s2-09",
+      "spanish": "¿A qué hora hay que dejar la habitación?",
+      "german": "Bis wann muss man das Zimmer räumen?",
+      "literal": "",
+      "note": "auch: ¿A qué hora es el check-out?",
+      "sentence_es": "¿A qué hora hay que dejar la habitación? - Antes de las doce.",
+      "sentence_de": "Bis wann muss man das Zimmer räumen? - Vor zwölf Uhr.",
+      "audio": "",
+      "word_translations": {
+        "hay que": "man muss",
+        "dejar la habitación": "das Zimmer räumen",
+        "antes de las doce": "vor zwölf Uhr"
+      }
+    },
+    {
+      "id": "s2-10",
+      "spanish": "Aquí tiene la llave.",
+      "german": "Hier ist Ihr Schlüssel.",
+      "literal": "",
+      "note": "hört man an der Rezeption; oft eine Karte: la tarjeta",
+      "sentence_es": "Aquí tiene la llave. Su habitación es la 305, en el tercer piso.",
+      "sentence_de": "Hier ist Ihr Schlüssel. Ihr Zimmer ist die 305 im dritten Stock.",
+      "audio": "",
+      "word_translations": {
+        "aquí tiene": "hier ist",
+        "la llave": "der Schlüssel",
+        "en el tercer piso": "im dritten Stock"
+      }
+    },
+    {
+      "id": "s2-11",
+      "spanish": "¿Dónde está el ascensor?",
+      "german": "Wo ist der Aufzug?",
+      "literal": "",
+      "note": "Mexiko auch: el elevador",
+      "sentence_es": "¿Dónde está el ascensor? - Al fondo, a la derecha.",
+      "sentence_de": "Wo ist der Aufzug? - Hinten rechts.",
+      "audio": "",
+      "word_translations": {
+        "el ascensor": "der Aufzug",
+        "al fondo": "hinten",
+        "a la derecha": "rechts"
+      }
+    },
+    {
+      "id": "s2-12",
+      "spanish": "¿Cuál es la contraseña del wifi?",
+      "german": "Wie lautet das WLAN-Passwort?",
+      "literal": "",
+      "note": "vgl. ¿Hay wifi?",
+      "sentence_es": "Perdone, ¿cuál es la contraseña del wifi?",
+      "sentence_de": "Entschuldigung, wie lautet das WLAN-Passwort?",
+      "audio": "",
+      "word_translations": {
+        "perdone": "Entschuldigung",
+        "la contraseña": "das Passwort",
+        "del wifi": "des WLANs"
+      }
+    },
+    {
+      "id": "s2-13",
+      "spanish": "El aire acondicionado no funciona.",
+      "german": "Die Klimaanlage funktioniert nicht.",
+      "literal": "",
+      "sentence_es": "Disculpe, el aire acondicionado no funciona.",
+      "sentence_de": "Entschuldigung, die Klimaanlage funktioniert nicht.",
+      "audio": "",
+      "word_translations": {
+        "el aire acondicionado": "die Klimaanlage",
+        "no funciona": "funktioniert nicht"
+      }
+    },
+    {
+      "id": "s2-14",
+      "spanish": "No sale agua caliente en la ducha.",
+      "german": "In der Dusche kommt kein warmes Wasser.",
+      "literal": "",
+      "note": "Mexiko: la regadera",
+      "sentence_es": "No sale agua caliente en la ducha.",
+      "sentence_de": "In der Dusche kommt kein warmes Wasser.",
+      "audio": "",
+      "word_translations": {
+        "no sale": "es kommt kein",
+        "agua caliente": "warmes Wasser",
+        "en la ducha": "in der Dusche"
+      }
+    },
+    {
+      "id": "s2-15",
+      "spanish": "¿Nos podría traer otra toalla?",
+      "german": "Könnten Sie uns noch ein Handtuch bringen?",
+      "literal": "",
+      "note": "höflich (Konditional); vgl. Nos falta una toalla.",
+      "sentence_es": "¿Nos podría traer otra toalla?",
+      "sentence_de": "Könnten Sie uns noch ein Handtuch bringen?",
+      "audio": "",
+      "word_translations": {
+        "nos podría traer": "könnten Sie uns bringen",
+        "otra toalla": "noch ein Handtuch"
+      }
+    },
+    {
+      "id": "s2-16",
+      "spanish": "¿Me puede despertar a las siete?",
+      "german": "Können Sie mich um sieben Uhr wecken?",
+      "literal": "",
+      "sentence_es": "¿Me puede despertar a las siete?",
+      "sentence_de": "Können Sie mich um sieben Uhr wecken?",
+      "audio": "",
+      "word_translations": {
+        "me puede despertar": "können Sie mich wecken",
+        "a las siete": "um sieben Uhr"
+      }
+    },
+    {
+      "id": "s2-17",
+      "spanish": "¿Puedo dejar el equipaje aquí?",
+      "german": "Kann ich das Gepäck hier lassen?",
+      "literal": "",
+      "sentence_es": "¿Puedo dejar el equipaje aquí hasta la tarde?",
+      "sentence_de": "Kann ich das Gepäck bis zum Nachmittag hier lassen?",
+      "audio": "",
+      "word_translations": {
+        "puedo dejar": "kann ich lassen",
+        "el equipaje": "das Gepäck",
+        "hasta la tarde": "bis zum Nachmittag"
+      }
+    },
+    {
+      "id": "s2-18",
+      "spanish": "¿Hay aparcamiento en el hotel?",
+      "german": "Gibt es beim Hotel einen Parkplatz?",
+      "literal": "",
+      "note": "Spanien: aparcamiento, LatAm: estacionamiento",
+      "sentence_es": "¿Hay aparcamiento en el hotel?",
+      "sentence_de": "Gibt es beim Hotel einen Parkplatz?",
+      "audio": "",
+      "word_translations": {
+        "hay": "gibt es",
+        "aparcamiento": "Parkplatz"
+      }
+    },
+    {
+      "id": "s2-19",
+      "spanish": "¿Me puede pedir un taxi?",
+      "german": "Können Sie mir ein Taxi rufen?",
+      "literal": "",
+      "sentence_es": "¿Me puede pedir un taxi para las ocho?",
+      "sentence_de": "Können Sie mir ein Taxi für acht Uhr rufen?",
+      "audio": "",
+      "word_translations": {
+        "me puede pedir": "können Sie mir rufen",
+        "un taxi": "ein Taxi",
+        "para las ocho": "für acht Uhr"
+      }
+    },
+    {
+      "id": "s2-20",
+      "spanish": "La habitación es muy ruidosa.",
+      "german": "Das Zimmer ist sehr laut.",
+      "literal": "",
+      "sentence_es": "La habitación es muy ruidosa. ¿Sería posible cambiarla?",
+      "sentence_de": "Das Zimmer ist sehr laut. Wäre es möglich, es zu wechseln?",
+      "audio": "",
+      "word_translations": {
+        "ruidosa": "laut",
+        "sería posible": "wäre es möglich",
+        "cambiarla": "es zu wechseln"
+      }
+    },
+    {
+      "id": "s2-21",
+      "spanish": "¿Cuántas noches se van a quedar?",
+      "german": "Wie viele Nächte bleiben Sie?",
+      "literal": "",
+      "note": "hört man an der Rezeption",
+      "sentence_es": "¿Cuántas noches se van a quedar? - Tres noches.",
+      "sentence_de": "Wie viele Nächte bleiben Sie? - Drei Nächte.",
+      "audio": "",
+      "word_translations": {
+        "cuántas noches": "wie viele Nächte",
+        "se van a quedar": "bleiben Sie"
+      }
+    },
+    {
+      "id": "s2-22",
+      "spanish": "¿Me firma aquí, por favor?",
+      "german": "Unterschreiben Sie bitte hier?",
+      "literal": "",
+      "note": "hört man an der Rezeption",
+      "sentence_es": "¿Me firma aquí, por favor?",
+      "sentence_de": "Unterschreiben Sie bitte hier?",
+      "audio": "",
+      "word_translations": {
+        "me firma": "unterschreiben Sie (mir)",
+        "aquí": "hier"
+      }
+    },
+    {
+      "id": "s2-23",
+      "spanish": "Vengo a dejar la habitación.",
+      "german": "Ich möchte auschecken.",
+      "literal": "",
+      "note": "wörtl. Ich komme, um das Zimmer abzugeben",
+      "sentence_es": "Buenos días, vengo a dejar la habitación. Es la 305.",
+      "sentence_de": "Guten Morgen, ich möchte auschecken. Es ist Zimmer 305.",
+      "audio": "",
+      "word_translations": {
+        "vengo a": "ich komme, um",
+        "dejar la habitación": "das Zimmer abzugeben"
+      }
+    },
+    {
+      "id": "s2-24",
+      "spanish": "¿Ha tomado algo del minibar?",
+      "german": "Haben Sie etwas aus der Minibar genommen?",
+      "literal": "",
+      "note": "hört man an der Rezeption; LatAm eher: ¿Tomó algo...?",
+      "sentence_es": "¿Ha tomado algo del minibar? - No, nada.",
+      "sentence_de": "Haben Sie etwas aus der Minibar genommen? - Nein, nichts.",
+      "audio": "",
+      "word_translations": {
+        "ha tomado": "haben Sie genommen",
+        "algo": "etwas",
+        "del minibar": "aus der Minibar"
+      }
+    },
+    {
+      "id": "s2-25",
+      "spanish": "Hemos estado muy a gusto.",
+      "german": "Wir haben uns sehr wohlgefühlt.",
+      "literal": "",
+      "note": "LatAm eher: Estuvimos muy a gusto.",
+      "sentence_es": "Muchas gracias, hemos estado muy a gusto aquí.",
+      "sentence_de": "Vielen Dank, wir haben uns hier sehr wohlgefühlt.",
+      "audio": "",
+      "word_translations": {
+        "hemos estado": "wir waren",
+        "muy a gusto": "sehr wohl"
+      }
+    }
+  ]
+}

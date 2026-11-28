@@ -127,7 +127,7 @@ export default function VokabelheftList({
                   {!hideGerman ? (
                     <span className="min-w-0 break-words text-[var(--notebook-text)] text-sm font-medium leading-snug">
                       {vocab.german}
-                      {vocab.source === "phrase" && vocab.note && (
+                      {vocab.source !== "vocab" && vocab.note && (
                         <span className="block text-[var(--notebook-text-muted)] text-xs font-normal mt-0.5">{vocab.note}</span>
                       )}
                     </span>

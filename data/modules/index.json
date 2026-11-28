@@ -136,12 +136,92 @@
     "file": "vokabeln-17.json"
   },
   {
+    "id": "vokabeln-new",
+    "name": "New",
+    "description": "Neue Wörter — frisch gesammelt",
+    "icon": "🆕",
+    "type": "vocabulary",
+    "file": "vokabeln-new.json"
+  },
+  {
     "id": "phrasen",
     "name": "Phrasen",
     "description": "Meine eigene Sammlung nützlicher Sätze & Wendungen",
     "icon": "✨",
     "type": "phrases",
     "file": "phrasen.json"
+  },
+  {
+    "id": "alltag-restaurant",
+    "name": "Restaurant & Café",
+    "description": "Reservieren, bestellen, bezahlen",
+    "icon": "🍽️",
+    "type": "phrases",
+    "file": "alltag-restaurant.json"
+  },
+  {
+    "id": "alltag-hotel",
+    "name": "Hotel & Unterkunft",
+    "description": "Einchecken, Wünsche, Probleme, Abreise",
+    "icon": "🏨",
+    "type": "phrases",
+    "file": "alltag-hotel.json"
+  },
+  {
+    "id": "alltag-einkaufen",
+    "name": "Einkaufen & Bezahlen",
+    "description": "Im Geschäft, auf dem Markt, an der Kasse",
+    "icon": "🛍️",
+    "type": "phrases",
+    "file": "alltag-einkaufen.json"
+  },
+  {
+    "id": "alltag-weg",
+    "name": "Weg, Verkehr & Taxi",
+    "description": "Nach dem Weg fragen, Bus, U-Bahn, Taxi",
+    "icon": "🚕",
+    "type": "phrases",
+    "file": "alltag-weg.json"
+  },
+  {
+    "id": "alltag-smalltalk",
+    "name": "Small Talk & Kennenlernen",
+    "description": "Locker ins Gespräch kommen (du-Form)",
+    "icon": "👋",
+    "type": "phrases",
+    "file": "alltag-smalltalk.json"
+  },
+  {
+    "id": "alltag-arzt",
+    "name": "Arzt, Apotheke & Notfall",
+    "description": "Beschwerden schildern, Apotheke, Hilfe holen",
+    "icon": "🏥",
+    "type": "phrases",
+    "file": "alltag-arzt.json"
+  },
+  {
+    "id": "alltag-reisen",
+    "name": "Flughafen, Bahn & Reisen",
+    "description": "Check-in, Kontrolle, Verspätung, Zug",
+    "icon": "✈️",
+    "type": "phrases",
+    "file": "alltag-reisen.json"
+  },
+  {
+    "id": "alltag-telefon",
+    "name": "Telefon, Termine & Höflichkeit",
+    "description": "Anrufen, Termine machen, höfliche Wendungen",
+    "icon": "📞",
+    "type": "phrases",
+    "file": "alltag-telefon.json"
+  },
+  {
+    "id": "alltag-muster",
+    "name": "Baukasten-Muster",
+    "description": "Satzmuster zum Abwandeln: tomaría, ahora mismo, apetece, ha sido, se presenta",
+    "icon": "🧩",
+    "type": "phrases",
+    "file": "alltag-muster.json"
   },
   {
     "id": "redewendungen",

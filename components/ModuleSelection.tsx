@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { useModule } from "@/lib/ModuleContext";
 import moduleIndex from "@/data/modules/index.json";
 import HistoryButton from "./HistoryButton";
+import SearchButton from "./SearchButton";
 import { NavIcon } from "./NavIcon";
 import Link from "next/link";
 import { getModulePlayCounts, calcModuleAverage } from "@/lib/round-robin";
@@ -48,7 +49,7 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
     sublabel: "Eigene Wörter · Filme & Serien",
     emoji: "🆕",
     color: { accent: "#f472b6", bg: "rgba(244,114,182,0.07)", border: "rgba(244,114,182,0.22)", glow: "rgba(244,114,182,0.14)", badge: "rgba(244,114,182,0.12)" },
-    moduleIds: ["vokabeln-16", "vokabeln-17"],
+    moduleIds: ["vokabeln-16", "vokabeln-17", "vokabeln-new"],
   },
   {
     id: "phrasen",
@@ -57,6 +58,14 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
     emoji: "✨",
     color: { accent: "#2dd4bf", bg: "rgba(45,212,191,0.07)", border: "rgba(45,212,191,0.22)", glow: "rgba(45,212,191,0.14)", badge: "rgba(45,212,191,0.12)" },
     moduleIds: ["phrasen"],
+  },
+  {
+    id: "alltagssaetze",
+    label: "Alltagssätze",
+    sublabel: "Standardsätze für echte Situationen",
+    emoji: "🗣️",
+    color: { accent: "#38bdf8", bg: "rgba(56,189,248,0.07)", border: "rgba(56,189,248,0.22)", glow: "rgba(56,189,248,0.14)", badge: "rgba(56,189,248,0.12)" },
+    moduleIds: ["alltag-restaurant", "alltag-hotel", "alltag-einkaufen", "alltag-weg", "alltag-smalltalk", "alltag-arzt", "alltag-reisen", "alltag-telefon", "alltag-muster"],
   },
   {
     id: "thematisch",
@@ -128,6 +137,7 @@ export default function ModuleSelection() {
             <span className="font-bold text-base tracking-tight text-lime-400">HablaPalabra</span>
           </Link>
           <div className="flex items-center gap-1">
+            <SearchButton />
             <HistoryButton />
             <NavIcon href="/vokabelheft" label="Vokabelheft">
               <svg xmlns="http://www.w3.org/2000/svg" className="w-6 h-6 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">

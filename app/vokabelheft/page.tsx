@@ -24,6 +24,9 @@ export default function VokabelheftPage() {
 
   useEffect(() => {
     loadFavorites();
+    // z. B. Herz in der globalen Suche oder neues eigenes Wort
+    window.addEventListener("favoritesChanged", loadFavorites);
+    return () => window.removeEventListener("favoritesChanged", loadFavorites);
   }, []);
 
   const { resolved, unresolvedIds } = useMemo(() => splitFavorites(favorites), [favorites]);

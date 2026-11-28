@@ -1,0 +1,353 @@
+{
+  "id": "alltag-smalltalk",
+  "name": "Small Talk & Kennenlernen",
+  "description": "Locker ins Gespräch kommen (du-Form)",
+  "icon": "👋",
+  "type": "phrases",
+  "phrases": [
+    {
+      "id": "s5-01",
+      "spanish": "¿De dónde eres?",
+      "german": "Woher kommst du?",
+      "literal": "",
+      "sentence_es": "¿De dónde eres? - Soy de Alemania, de Hamburgo.",
+      "sentence_de": "Woher kommst du? - Ich komme aus Deutschland, aus Hamburg.",
+      "audio": "",
+      "word_translations": {
+        "de dónde eres": "woher kommst du",
+        "soy de": "ich komme aus"
+      }
+    },
+    {
+      "id": "s5-02",
+      "spanish": "¿Cómo te llamas?",
+      "german": "Wie heißt du?",
+      "literal": "",
+      "sentence_es": "¿Cómo te llamas? - Me llamo Lena, ¿y tú?",
+      "sentence_de": "Wie heißt du? - Ich heiße Lena, und du?",
+      "audio": "",
+      "word_translations": {
+        "cómo te llamas": "wie heißt du",
+        "me llamo": "ich heiße",
+        "y tú": "und du"
+      }
+    },
+    {
+      "id": "s5-03",
+      "spanish": "Encantado de conocerte.",
+      "german": "Freut mich, dich kennenzulernen.",
+      "literal": "",
+      "note": "Frau sagt: encantada; vgl. mucho gusto",
+      "sentence_es": "Encantado de conocerte.",
+      "sentence_de": "Freut mich, dich kennenzulernen.",
+      "audio": "",
+      "word_translations": {
+        "encantado": "erfreut",
+        "de conocerte": "dich kennenzulernen"
+      }
+    },
+    {
+      "id": "s5-04",
+      "spanish": "¿A qué te dedicas?",
+      "german": "Was machst du beruflich?",
+      "literal": "",
+      "sentence_es": "¿A qué te dedicas? - Soy profesora de inglés.",
+      "sentence_de": "Was machst du beruflich? - Ich bin Englischlehrerin.",
+      "audio": "",
+      "word_translations": {
+        "a qué te dedicas": "was machst du beruflich",
+        "profesora de inglés": "Englischlehrerin"
+      }
+    },
+    {
+      "id": "s5-05",
+      "spanish": "¿Cuánto tiempo llevas aquí?",
+      "german": "Wie lange bist du schon hier?",
+      "literal": "",
+      "sentence_es": "¿Cuánto tiempo llevas aquí? - Una semana.",
+      "sentence_de": "Wie lange bist du schon hier? - Seit einer Woche.",
+      "audio": "",
+      "word_translations": {
+        "cuánto tiempo": "wie lange",
+        "llevas aquí": "bist du schon hier"
+      }
+    },
+    {
+      "id": "s5-06",
+      "spanish": "¿Es tu primera vez aquí?",
+      "german": "Bist du zum ersten Mal hier?",
+      "literal": "",
+      "sentence_es": "¿Es tu primera vez aquí?",
+      "sentence_de": "Bist du zum ersten Mal hier?",
+      "audio": "",
+      "word_translations": {
+        "es tu primera vez": "ist es dein erstes Mal",
+        "aquí": "hier"
+      }
+    },
+    {
+      "id": "s5-07",
+      "spanish": "Estoy aprendiendo español.",
+      "german": "Ich lerne gerade Spanisch.",
+      "literal": "",
+      "sentence_es": "Estoy aprendiendo español, así que habla despacio, por favor.",
+      "sentence_de": "Ich lerne gerade Spanisch, also sprich bitte langsam.",
+      "audio": "",
+      "word_translations": {
+        "estoy aprendiendo": "ich lerne gerade",
+        "así que": "also",
+        "habla despacio": "sprich langsam"
+      }
+    },
+    {
+      "id": "s5-08",
+      "spanish": "Hablas muy bien español.",
+      "german": "Du sprichst sehr gut Spanisch.",
+      "literal": "",
+      "note": "Kompliment, das man oft hört",
+      "sentence_es": "Hablas muy bien español. - ¡Gracias! Todavía me falta mucho.",
+      "sentence_de": "Du sprichst sehr gut Spanisch. - Danke! Ich muss noch viel lernen.",
+      "audio": "",
+      "word_translations": {
+        "hablas muy bien": "du sprichst sehr gut",
+        "todavía me falta mucho": "mir fehlt noch viel"
+      }
+    },
+    {
+      "id": "s5-09",
+      "spanish": "¿Qué me recomiendas visitar?",
+      "german": "Was sollte ich mir unbedingt ansehen?",
+      "literal": "",
+      "note": "vgl. ¿Qué recomiendas?",
+      "sentence_es": "¿Qué me recomiendas visitar?",
+      "sentence_de": "Was sollte ich mir unbedingt ansehen?",
+      "audio": "",
+      "word_translations": {
+        "qué me recomiendas": "was empfiehlst du mir",
+        "visitar": "zu besichtigen"
+      }
+    },
+    {
+      "id": "s5-10",
+      "spanish": "¿Quieres tomar algo?",
+      "german": "Möchtest du etwas trinken?",
+      "literal": "",
+      "note": "Spanien auch: ¿Te apetece tomar algo?",
+      "sentence_es": "¿Quieres tomar algo?",
+      "sentence_de": "Möchtest du etwas trinken?",
+      "audio": "",
+      "word_translations": {
+        "quieres": "möchtest du",
+        "tomar algo": "etwas trinken"
+      }
+    },
+    {
+      "id": "s5-11",
+      "spanish": "¿Qué tal el fin de semana?",
+      "german": "Wie war dein Wochenende?",
+      "literal": "",
+      "note": "vgl. ¿Qué tal?",
+      "sentence_es": "¿Qué tal el fin de semana? - Muy bien, fui a la playa.",
+      "sentence_de": "Wie war dein Wochenende? - Sehr gut, ich war am Strand.",
+      "audio": "",
+      "word_translations": {
+        "qué tal": "wie war",
+        "el fin de semana": "das Wochenende",
+        "fui a la playa": "ich war am Strand"
+      }
+    },
+    {
+      "id": "s5-12",
+      "spanish": "Hace un día precioso.",
+      "german": "Heute ist herrliches Wetter.",
+      "literal": "",
+      "note": "wörtl. Es ist ein wunderschöner Tag",
+      "sentence_es": "Hace un día precioso, ¿vamos a dar un paseo?",
+      "sentence_de": "Heute ist herrliches Wetter, gehen wir spazieren?",
+      "audio": "",
+      "word_translations": {
+        "hace un día precioso": "heute ist herrliches Wetter",
+        "dar un paseo": "spazieren gehen"
+      }
+    },
+    {
+      "id": "s5-13",
+      "spanish": "¿Tienes planes para esta noche?",
+      "german": "Hast du heute Abend schon etwas vor?",
+      "literal": "",
+      "sentence_es": "¿Tienes planes para esta noche?",
+      "sentence_de": "Hast du heute Abend schon etwas vor?",
+      "audio": "",
+      "word_translations": {
+        "tienes planes": "hast du Pläne",
+        "para esta noche": "für heute Abend"
+      }
+    },
+    {
+      "id": "s5-14",
+      "spanish": "Me encanta esta ciudad.",
+      "german": "Ich liebe diese Stadt.",
+      "literal": "",
+      "sentence_es": "Me encanta esta ciudad.",
+      "sentence_de": "Ich liebe diese Stadt.",
+      "audio": "",
+      "word_translations": {
+        "me encanta": "ich liebe",
+        "esta ciudad": "diese Stadt"
+      }
+    },
+    {
+      "id": "s5-15",
+      "spanish": "¿Me das tu número?",
+      "german": "Gibst du mir deine Nummer?",
+      "literal": "",
+      "note": "Spanien: el móvil; LatAm: el celular; vgl. ¿Me das tu número de teléfono?",
+      "sentence_es": "¿Me das tu número? Así seguimos en contacto.",
+      "sentence_de": "Gibst du mir deine Nummer? Dann bleiben wir in Kontakt.",
+      "audio": "",
+      "word_translations": {
+        "me das": "gibst du mir",
+        "tu número": "deine Nummer",
+        "seguimos en contacto": "bleiben wir in Kontakt"
+      }
+    },
+    {
+      "id": "s5-16",
+      "spanish": "¿Vives aquí?",
+      "german": "Wohnst du hier?",
+      "literal": "",
+      "sentence_es": "¿Vives aquí? - Sí, desde hace cinco años.",
+      "sentence_de": "Wohnst du hier? - Ja, seit fünf Jahren.",
+      "audio": "",
+      "word_translations": {
+        "vives aquí": "wohnst du hier",
+        "desde hace cinco años": "seit fünf Jahren"
+      }
+    },
+    {
+      "id": "s5-17",
+      "spanish": "¿Tienes hermanos?",
+      "german": "Hast du Geschwister?",
+      "literal": "",
+      "note": "hermanos = Brüder oder Geschwister",
+      "sentence_es": "¿Tienes hermanos? - Sí, una hermana mayor.",
+      "sentence_de": "Hast du Geschwister? - Ja, eine ältere Schwester.",
+      "audio": "",
+      "word_translations": {
+        "tienes hermanos": "hast du Geschwister",
+        "una hermana mayor": "eine ältere Schwester"
+      }
+    },
+    {
+      "id": "s5-18",
+      "spanish": "¿Qué haces en tu tiempo libre?",
+      "german": "Was machst du in deiner Freizeit?",
+      "literal": "",
+      "sentence_es": "¿Qué haces en tu tiempo libre?",
+      "sentence_de": "Was machst du in deiner Freizeit?",
+      "audio": "",
+      "word_translations": {
+        "qué haces": "was machst du",
+        "en tu tiempo libre": "in deiner Freizeit"
+      }
+    },
+    {
+      "id": "s5-19",
+      "spanish": "Me lo he pasado muy bien.",
+      "german": "Ich hatte viel Spaß.",
+      "literal": "",
+      "note": "LatAm: La pasé muy bien.",
+      "sentence_es": "Gracias por todo, me lo he pasado muy bien.",
+      "sentence_de": "Danke für alles, ich hatte viel Spaß.",
+      "audio": "",
+      "word_translations": {
+        "gracias por todo": "danke für alles",
+        "me lo he pasado muy bien": "ich hatte viel Spaß"
+      }
+    },
+    {
+      "id": "s5-20",
+      "spanish": "Me alegro de verte.",
+      "german": "Schön, dich zu sehen.",
+      "literal": "",
+      "sentence_es": "Me alegro de verte.",
+      "sentence_de": "Schön, dich zu sehen.",
+      "audio": "",
+      "word_translations": {
+        "me alegro": "ich freue mich",
+        "de verte": "dich zu sehen"
+      }
+    },
+    {
+      "id": "s5-21",
+      "spanish": "¿Cómo te va?",
+      "german": "Wie läuft's bei dir?",
+      "literal": "",
+      "note": "locker; vgl. ¿cómo estás?",
+      "sentence_es": "¿Cómo te va? - Bien, mucho trabajo, pero bien.",
+      "sentence_de": "Wie läuft's bei dir? - Gut, viel Arbeit, aber gut.",
+      "audio": "",
+      "word_translations": {
+        "cómo te va": "wie läuft's bei dir",
+        "mucho trabajo": "viel Arbeit"
+      }
+    },
+    {
+      "id": "s5-22",
+      "spanish": "¡Qué casualidad!",
+      "german": "Was für ein Zufall!",
+      "literal": "",
+      "sentence_es": "¡Qué casualidad! Yo también soy de allí.",
+      "sentence_de": "Was für ein Zufall! Ich komme auch von dort.",
+      "audio": "",
+      "word_translations": {
+        "qué casualidad": "was für ein Zufall",
+        "yo también": "ich auch",
+        "de allí": "von dort"
+      }
+    },
+    {
+      "id": "s5-23",
+      "spanish": "Tengo que irme ya.",
+      "german": "Ich muss jetzt los.",
+      "literal": "",
+      "sentence_es": "Lo siento, tengo que irme ya. ¡Hablamos!",
+      "sentence_de": "Tut mir leid, ich muss jetzt los. Wir hören voneinander!",
+      "audio": "",
+      "word_translations": {
+        "tengo que irme": "ich muss gehen",
+        "ya": "jetzt",
+        "hablamos": "wir hören voneinander"
+      }
+    },
+    {
+      "id": "s5-24",
+      "spanish": "¡Que lo pases bien!",
+      "german": "Viel Spaß!",
+      "literal": "",
+      "note": "LatAm: ¡Que la pases bien!; vgl. ¡Que tengas un buen día!",
+      "sentence_es": "¡Que lo pases bien en la fiesta!",
+      "sentence_de": "Viel Spaß auf der Party!",
+      "audio": "",
+      "word_translations": {
+        "que lo pases bien": "viel Spaß",
+        "en la fiesta": "auf der Party"
+      }
+    },
+    {
+      "id": "s5-25",
+      "spanish": "¿Has estado alguna vez en Alemania?",
+      "german": "Warst du schon mal in Deutschland?",
+      "literal": "",
+      "note": "LatAm eher: ¿Alguna vez fuiste a Alemania?",
+      "sentence_es": "¿Has estado alguna vez en Alemania?",
+      "sentence_de": "Warst du schon mal in Deutschland?",
+      "audio": "",
+      "word_translations": {
+        "has estado": "warst du",
+        "alguna vez": "schon mal",
+        "en Alemania": "in Deutschland"
+      }
+    }
+  ]
+}

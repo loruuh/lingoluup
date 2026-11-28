@@ -1,9 +1,12 @@
 "use client";
 
-import { useState, useMemo, useEffect } from "react";
+import { useState, useMemo, useEffect, useRef } from "react";
 import { createPortal } from "react-dom";
 import { useModule } from "@/lib/ModuleContext";
-import { getFavorites, addFavorite, removeFavorite } from "@/lib/local-storage";
+import { getFavorites, addFavorite, addFavorites, removeFavorite } from "@/lib/local-storage";
+
+const TOOLBAR_BTN =
+  "min-h-12 px-3 py-1.5 text-xs font-semibold rounded-lg border border-primary/30 text-primary hover:bg-primary/10 transition-colors whitespace-nowrap";
 
 interface VocabListModalProps {
   isOpen: boolean;
@@ -19,6 +22,8 @@ export default function VocabListModal({ isOpen, onClose, seenIds, playCounts }:
   const [showAllEs, setShowAllEs] = useState(true);
   const [search, setSearch] = useState("");
   const [favoritedIds, setFavoritedIds] = useState<Set<string>>(new Set());
+  const [confirmBulk, setConfirmBulk] = useState(false);
+  const [toast, setToast] = useState<string | null>(null);
 
   useEffect(() => {
     if (!isOpen) {
@@ -26,10 +31,37 @@ export default function VocabListModal({ isOpen, onClose, seenIds, playCounts }:
       setShowAllDe(false);
       setShowAllEs(true);
       setSearch("");
+      setConfirmBulk(false);
+      setToast(null);
     } else {
       setFavoritedIds(new Set(getFavorites()));
     }
   }, [isOpen]);
+
+  // Favoriten können auch anderswo geändert werden (Suche, Vokabelheft) → Herzen synchron halten
+  useEffect(() => {
+    if (!isOpen) return;
+    const sync = () => setFavoritedIds(new Set(getFavorites()));
+    window.addEventListener("favoritesChanged", sync);
+    return () => window.removeEventListener("favoritesChanged", sync);
+  }, [isOpen]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      if (confirmBulk) closeConfirm();
+      else onClose();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [isOpen, confirmBulk, onClose]);
+
+  useEffect(() => {
+    if (!toast) return;
+    const t = setTimeout(() => setToast(null), 2500);
+    return () => clearTimeout(t);
+  }, [toast]);
 
   const toggleFavorite = (e: React.MouseEvent, vocabId: string) => {
     e.stopPropagation();
@@ -51,6 +83,28 @@ export default function VocabListModal({ isOpen, onClose, seenIds, playCounts }:
     if (!selectedModule || (selectedModule.type !== "vocabulary" && selectedModule.type !== "phrases")) return [];
     return getModuleVocab(selectedModule.id);
   }, [selectedModule, getModuleVocab]);
+
+  // Ganzes Modul (unabhängig von der Suche): welche Einträge fehlen noch im Vokabelheft?
+  const missingIds = useMemo(
+    () => Array.from(new Set(vocab.map((v) => String(v.id)))).filter((id) => !favoritedIds.has(id)),
+    [vocab, favoritedIds]
+  );
+  const allInHeft = vocab.length > 0 && missingIds.length === 0;
+  const alreadyCount = new Set(vocab.map((v) => String(v.id))).size - missingIds.length;
+
+  const bulkBtnRef = useRef<HTMLButtonElement>(null);
+  const closeConfirm = () => {
+    setConfirmBulk(false);
+    bulkBtnRef.current?.focus();
+  };
+
+  const handleAddAll = () => {
+    const added = addFavorites(missingIds);
+    setFavoritedIds(new Set(getFavorites()));
+    setConfirmBulk(false);
+    setToast(added.length === 1 ? "1 hinzugefügt" : `${added.length} hinzugefügt`);
+    window.dispatchEvent(new CustomEvent("favoritesChanged"));
+  };
 
   const filtered = useMemo(() => {
     if (!search.trim()) return vocab;
@@ -93,38 +147,42 @@ export default function VocabListModal({ isOpen, onClose, seenIds, playCounts }:
       onClick={onClose}
     >
       <div
-        className="bg-[var(--background)] w-full sm:max-w-2xl sm:rounded-2xl rounded-t-2xl border border-white/10 flex flex-col max-h-[92vh] sm:max-h-[85vh] pb-[env(safe-area-inset-bottom)]"
+        className="relative bg-[var(--background)] w-full sm:max-w-2xl sm:rounded-2xl rounded-t-2xl border border-white/10 flex flex-col max-h-[92vh] sm:max-h-[85vh] pb-[env(safe-area-inset-bottom)]"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="flex items-center justify-between px-5 py-4 border-b border-white/10 shrink-0">
-          <div>
+        <div className="flex items-center justify-between gap-3 px-5 pt-3 pb-1 shrink-0">
+          <div className="min-w-0">
             <h2 className="text-white font-bold text-lg leading-tight">{selectedModule.name}</h2>
-            <p className="text-gray-500 text-xs mt-0.5">{vocab.length} Vokabeln</p>
+            <p className="text-gray-500 text-xs mt-0.5">{vocab.length} {selectedModule.type === "phrases" ? "Einträge" : "Vokabeln"}</p>
           </div>
-          <div className="flex items-center gap-2">
-            <button
-              onClick={handleToggleAllDe}
-              className="px-3 py-1.5 text-xs font-semibold rounded-lg border border-primary/30 text-primary hover:bg-primary/10 transition-colors whitespace-nowrap"
-            >
-              {showAllDe ? "DE verbergen" : "Alle DE anzeigen"}
-            </button>
-            <button
-              onClick={handleToggleAllEs}
-              className="px-3 py-1.5 text-xs font-semibold rounded-lg border border-primary/30 text-primary hover:bg-primary/10 transition-colors whitespace-nowrap"
-            >
-              {showAllEs ? "Ocultar ES" : "Mostrar todo ES"}
-            </button>
-            <button
-              onClick={onClose}
-              className="p-2 text-gray-400 hover:text-white hover:bg-white/10 rounded-lg transition-colors"
-              aria-label="Schließen"
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-              </svg>
-            </button>
-          </div>
+          <button
+            onClick={onClose}
+            className="w-12 h-12 -mr-2 flex items-center justify-center text-gray-400 hover:text-white hover:bg-white/10 rounded-lg transition-colors shrink-0"
+            aria-label="Schließen"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        {/* Toolbar: gleiche Button-Optik, bricht auf schmalen Handys sauber um */}
+        <div className="flex flex-wrap gap-2 px-5 py-2 border-b border-white/10 shrink-0">
+          <button onClick={handleToggleAllDe} className={TOOLBAR_BTN}>
+            {showAllDe ? "DE verbergen" : "Alle DE anzeigen"}
+          </button>
+          <button onClick={handleToggleAllEs} className={TOOLBAR_BTN}>
+            {showAllEs ? "Ocultar ES" : "Mostrar todo ES"}
+          </button>
+          <button
+            ref={bulkBtnRef}
+            onClick={() => setConfirmBulk(true)}
+            disabled={allInHeft || vocab.length === 0}
+            className={`${TOOLBAR_BTN} disabled:opacity-60 disabled:cursor-default disabled:hover:bg-transparent`}
+          >
+            {allInHeft ? "Alle schon im Vokabelheft ✓" : "Alle ins Vokabelheft"}
+          </button>
         </div>
 
         {/* Search */}
@@ -237,7 +295,46 @@ export default function VocabListModal({ isOpen, onClose, seenIds, playCounts }:
         {/* Footer: result count when searching */}
         {search && filtered.length > 0 && (
           <div className="px-5 py-2.5 border-t border-white/10 shrink-0 text-center text-xs text-gray-500">
-            {filtered.length} von {vocab.length} Vokabeln
+            {filtered.length} von {vocab.length} {selectedModule.type === "phrases" ? "Einträgen" : "Vokabeln"}
+          </div>
+        )}
+
+        {/* Bestätigung */}
+        {confirmBulk && (
+          <div
+            className="absolute inset-0 z-10 flex items-center justify-center bg-black/60 p-5 sm:rounded-2xl rounded-t-2xl"
+            onClick={closeConfirm}
+          >
+            <div
+              role="alertdialog"
+              aria-modal="true"
+              aria-labelledby="bulk-fav-title"
+              className="w-full max-w-sm rounded-2xl border border-white/10 bg-[var(--background)] p-5 shadow-xl"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <p id="bulk-fav-title" className="text-white text-sm leading-relaxed">
+                {missingIds.length === 1 ? "1 neuer Eintrag" : `${missingIds.length} neue Einträge`} ins Vokabelheft legen?{" "}
+                <span className="text-gray-400">({alreadyCount} {alreadyCount === 1 ? "ist" : "sind"} schon drin)</span>
+              </p>
+              <div className="mt-4 flex flex-wrap justify-end gap-2">
+                <button onClick={closeConfirm} className={`${TOOLBAR_BTN} border-white/15 text-gray-300 hover:bg-white/10`}>
+                  Abbrechen
+                </button>
+                <button onClick={handleAddAll} autoFocus className={`${TOOLBAR_BTN} bg-primary/15`}>
+                  Hinzufügen
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Toast */}
+        {toast && (
+          <div
+            role="status"
+            className="pointer-events-none absolute left-1/2 -translate-x-1/2 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-20 rounded-full bg-primary px-4 py-2 text-sm font-semibold text-black shadow-lg"
+          >
+            {toast}
           </div>
         )}
       </div>

@@ -711,6 +711,310 @@
         "se infligía": "er fügte sich zu",
         "cortes": "Schnitte"
       }
+    },
+    {
+      "id": "p56",
+      "spanish": "¡Qué buena pinta!",
+      "german": "Das sieht lecker aus!",
+      "literal": "",
+      "sentence_es": "¡Qué buena pinta tiene esa paella!",
+      "sentence_de": "Die Paella sieht richtig lecker aus!",
+      "audio": "",
+      "word_translations": {
+        "¡qué buena pinta": "wie gut sieht aus",
+        "tiene esa paella!": "hat diese Paella"
+      }
+    },
+    {
+      "id": "p57",
+      "spanish": "Sin prisa ninguna.",
+      "german": "Ganz ohne Eile.",
+      "literal": "",
+      "sentence_es": "Sin prisa ninguna.",
+      "sentence_de": "Ganz ohne Eile.",
+      "audio": "",
+      "word_translations": {
+        "sin prisa": "ohne Eile",
+        "ninguna": "keine/gar keine"
+      }
+    },
+    {
+      "id": "p58",
+      "spanish": "cambiar de tercio",
+      "german": "das Thema wechseln",
+      "literal": "",
+      "note": "ursprünglich Stierkampf; v.a. Spanien (auch ¿vale?)",
+      "sentence_es": "Vamos a cambiar de tercio, ¿vale?",
+      "sentence_de": "Lass uns das Thema wechseln, okay?",
+      "audio": "",
+      "word_translations": {
+        "vamos a": "lass uns",
+        "cambiar de tercio": "das Thema wechseln",
+        "¿vale?": "okay?"
+      }
+    },
+    {
+      "id": "p59",
+      "spanish": "echar el cierre",
+      "german": "den Laden dichtmachen / Feierabend machen",
+      "literal": "",
+      "sentence_es": "A las ocho echamos el cierre.",
+      "sentence_de": "Um acht machen wir den Laden dicht.",
+      "audio": "",
+      "word_translations": {
+        "a las ocho": "um acht",
+        "echamos el cierre": "machen wir den Laden dicht"
+      }
+    },
+    {
+      "id": "p60",
+      "spanish": "andar liado",
+      "german": "viel um die Ohren haben",
+      "literal": "",
+      "sentence_es": "Esta semana ando muy liado.",
+      "sentence_de": "Diese Woche habe ich viel um die Ohren.",
+      "audio": "",
+      "word_translations": {
+        "esta semana": "diese Woche",
+        "ando muy liado": "habe ich viel um die Ohren"
+      }
+    },
+    {
+      "id": "p61",
+      "spanish": "andar justo de tiempo",
+      "german": "knapp mit der Zeit sein",
+      "literal": "",
+      "sentence_es": "Hoy ando justo de tiempo.",
+      "sentence_de": "Heute bin ich knapp mit der Zeit.",
+      "audio": "",
+      "word_translations": {
+        "hoy": "heute",
+        "ando justo de tiempo": "bin ich knapp mit der Zeit"
+      }
+    },
+    {
+      "id": "p62",
+      "spanish": "hacer falta",
+      "german": "nötig sein / fehlen",
+      "literal": "",
+      "note": "vgl. faltar (fehlen)",
+      "sentence_es": "No hace falta traer nada.",
+      "sentence_de": "Man muss nichts mitbringen.",
+      "audio": "",
+      "word_translations": {
+        "no hace falta": "es ist nicht nötig",
+        "traer nada": "etwas mitzubringen"
+      }
+    },
+    {
+      "id": "p63",
+      "spanish": "estar de escándalo",
+      "german": "der Hammer sein",
+      "literal": "",
+      "sentence_es": "Esta tarta está de escándalo.",
+      "sentence_de": "Dieser Kuchen ist der Hammer.",
+      "audio": "",
+      "word_translations": {
+        "esta tarta": "dieser Kuchen",
+        "está de escándalo": "ist der Hammer"
+      }
+    },
+    {
+      "id": "p64",
+      "spanish": "picar algo",
+      "german": "eine Kleinigkeit essen",
+      "literal": "",
+      "sentence_es": "¿Vamos a picar algo?",
+      "sentence_de": "Gehen wir eine Kleinigkeit essen?",
+      "audio": "",
+      "word_translations": {
+        "¿vamos a": "gehen wir",
+        "picar algo?": "eine Kleinigkeit essen?"
+      }
+    },
+    {
+      "id": "p65",
+      "spanish": "Por aquí, tirando.",
+      "german": "Hier läuft's so lala.",
+      "literal": "",
+      "sentence_es": "Por aquí, tirando.",
+      "sentence_de": "Hier läuft's so lala.",
+      "audio": "",
+      "word_translations": {
+        "por aquí": "hier",
+        "tirando": "so lala / es geht so"
+      }
+    },
+    {
+      "id": "p66",
+      "spanish": "Encaja el precio.",
+      "german": "Der Preis passt.",
+      "literal": "",
+      "sentence_es": "Encaja el precio.",
+      "sentence_de": "Der Preis passt.",
+      "audio": "",
+      "word_translations": {
+        "encaja": "passt",
+        "el precio": "der Preis"
+      }
+    },
+    {
+      "id": "p67",
+      "spanish": "Nos falta una toalla.",
+      "german": "Uns fehlt ein Handtuch.",
+      "literal": "",
+      "note": "vgl. faltar (fehlen)",
+      "sentence_es": "Nos falta una toalla.",
+      "sentence_de": "Uns fehlt ein Handtuch.",
+      "audio": "",
+      "word_translations": {
+        "nos falta": "uns fehlt",
+        "una toalla": "ein Handtuch"
+      }
+    },
+    {
+      "id": "p68",
+      "spanish": "con un chorrito de aceite",
+      "german": "mit einem kleinen Schuss Öl",
+      "literal": "",
+      "sentence_es": "Sirve el pan con un chorrito de aceite.",
+      "sentence_de": "Servier das Brot mit einem kleinen Schuss Öl.",
+      "audio": "",
+      "word_translations": {
+        "sirve": "servier",
+        "el pan": "das Brot",
+        "con un chorrito de aceite": "mit einem kleinen Schuss Öl"
+      }
+    },
+    {
+      "id": "p69",
+      "spanish": "sin pasarte",
+      "german": "ohne zu übertreiben",
+      "literal": "",
+      "sentence_es": "Pon sal, pero sin pasarte.",
+      "sentence_de": "Gib Salz dazu, aber ohne zu übertreiben.",
+      "audio": "",
+      "word_translations": {
+        "pon sal": "gib Salz dazu",
+        "pero": "aber",
+        "sin pasarte": "ohne zu übertreiben"
+      }
+    },
+    {
+      "id": "p70",
+      "spanish": "tacos y tornillos",
+      "german": "Dübel und Schrauben",
+      "literal": "",
+      "note": "Spanien",
+      "sentence_es": "Compré tacos y tornillos en la ferretería.",
+      "sentence_de": "Ich habe Dübel und Schrauben in der Eisenwarenhandlung gekauft.",
+      "audio": "",
+      "word_translations": {
+        "compré": "ich habe gekauft",
+        "tacos y tornillos": "Dübel und Schrauben",
+        "en la ferretería": "in der Eisenwarenhandlung"
+      }
+    },
+    {
+      "id": "p71",
+      "spanish": "ir que chutas",
+      "german": "bestens laufen / mehr als genug haben",
+      "literal": "",
+      "note": "Spanien, ugs. — Bedeutung bitte prüfen",
+      "sentence_es": "Con diez euros vas que chutas.",
+      "sentence_de": "Mit zehn Euro hast du mehr als genug.",
+      "audio": "",
+      "word_translations": {
+        "con diez euros": "mit zehn Euro",
+        "vas que chutas": "hast du mehr als genug"
+      }
+    },
+    {
+      "id": "p72",
+      "spanish": "un dato rápido",
+      "german": "eine schnelle Info",
+      "literal": "",
+      "sentence_es": "Un dato rápido: el museo cierra a las seis.",
+      "sentence_de": "Eine schnelle Info: Das Museum schließt um sechs.",
+      "audio": "",
+      "word_translations": {
+        "un dato rápido": "eine schnelle Info",
+        "el museo cierra": "das Museum schließt",
+        "a las seis": "um sechs"
+      }
+    },
+    {
+      "id": "p73",
+      "spanish": "Sin presión.",
+      "german": "Ohne Druck.",
+      "literal": "",
+      "sentence_es": "Piénsalo con calma. Sin presión.",
+      "sentence_de": "Denk in Ruhe darüber nach. Ohne Druck.",
+      "audio": "",
+      "word_translations": {
+        "piénsalo": "denk darüber nach",
+        "con calma": "in Ruhe",
+        "sin presión": "ohne Druck"
+      }
+    },
+    {
+      "id": "p74",
+      "spanish": "estar apurado",
+      "german": "knapp dran sein",
+      "literal": "",
+      "note": "Lateinamerika oft: in Eile sein",
+      "sentence_es": "Hoy estoy apurado, hablamos mañana.",
+      "sentence_de": "Heute bin ich knapp dran, wir sprechen morgen.",
+      "audio": "",
+      "word_translations": {
+        "estoy apurado": "ich bin knapp dran",
+        "hablamos mañana": "wir sprechen morgen"
+      }
+    },
+    {
+      "id": "p75",
+      "spanish": "dar un empujón",
+      "german": "einen Anstoß geben / anschieben",
+      "literal": "",
+      "sentence_es": "Tu consejo me dio el empujón que necesitaba.",
+      "sentence_de": "Dein Rat hat mir den Anstoß gegeben, den ich brauchte.",
+      "audio": "",
+      "word_translations": {
+        "tu consejo": "dein Rat",
+        "me dio el empujón": "hat mir den Anstoß gegeben",
+        "que necesitaba": "den ich brauchte"
+      }
+    },
+    {
+      "id": "p76",
+      "spanish": "¿Está cogido este sitio?",
+      "german": "Ist dieser Platz besetzt?",
+      "literal": "",
+      "note": "Spanien; Lateinamerika eher: ocupado. Achtung: coger ist in Mexiko/Argentinien vulgär.",
+      "sentence_es": "Perdona, ¿está cogido este sitio? - No, está libre.",
+      "sentence_de": "Entschuldigung, ist dieser Platz besetzt? - Nein, er ist frei.",
+      "audio": "",
+      "word_translations": {
+        "perdona": "Entschuldigung",
+        "está cogido": "ist besetzt",
+        "este sitio": "dieser Platz",
+        "está libre": "er ist frei"
+      }
+    },
+    {
+      "id": "p77",
+      "spanish": "Tengo la tarde cogida.",
+      "german": "Mein Nachmittag ist schon verplant.",
+      "literal": "",
+      "note": "Spanien; Lateinamerika eher: Tengo la tarde ocupada. vgl. ¿Está cogido este sitio?",
+      "sentence_es": "¿Quedamos hoy? - Lo siento, tengo la tarde cogida.",
+      "sentence_de": "Treffen wir uns heute? - Tut mir leid, mein Nachmittag ist schon verplant.",
+      "audio": "",
+      "word_translations": {
+        "quedamos hoy": "treffen wir uns heute",
+        "lo siento": "tut mir leid",
+        "tengo la tarde cogida": "mein Nachmittag ist verplant"
+      }
     }
   ]
 }
