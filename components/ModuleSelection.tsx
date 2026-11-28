@@ -44,6 +44,14 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
     moduleIds: ["vokabeln-13", "vokabeln-14", "vokabeln-15", "vokabeln-16", "vokabeln-17"],
   },
   {
+    id: "thematisch",
+    label: "Thematisch",
+    sublabel: "Alle Level",
+    emoji: "🌍",
+    color: { accent: "#a78bfa", bg: "rgba(167,139,250,0.07)", border: "rgba(167,139,250,0.22)", glow: "rgba(167,139,250,0.14)", badge: "rgba(167,139,250,0.12)" },
+    moduleIds: ["latam", "essen-und-trinken", "formale-vokabeln"],
+  },
+  {
     id: "phrasen",
     label: "Phrasen",
     sublabel: "Eigene Sätze & Wendungen",
@@ -58,14 +66,6 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
     emoji: "🗣️",
     color: { accent: "#38bdf8", bg: "rgba(56,189,248,0.07)", border: "rgba(56,189,248,0.22)", glow: "rgba(56,189,248,0.14)", badge: "rgba(56,189,248,0.12)" },
     moduleIds: ["alltag-restaurant", "alltag-hotel", "alltag-einkaufen", "alltag-weg", "alltag-smalltalk", "alltag-arzt", "alltag-reisen", "alltag-telefon", "alltag-muster"],
-  },
-  {
-    id: "thematisch",
-    label: "Thematisch",
-    sublabel: "Alle Level",
-    emoji: "🌍",
-    color: { accent: "#a78bfa", bg: "rgba(167,139,250,0.07)", border: "rgba(167,139,250,0.22)", glow: "rgba(167,139,250,0.14)", badge: "rgba(167,139,250,0.12)" },
-    moduleIds: ["latam", "essen-und-trinken", "formale-vokabeln"],
   },
   {
     id: "verben",
