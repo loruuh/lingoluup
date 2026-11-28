@@ -18,7 +18,7 @@ const BookIcon = () => (
 
 type LevelColor = { accent: string; bg: string; border: string; glow: string; badge: string };
 
-const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string; color: LevelColor; moduleIds: string[] }[] = [
+const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string; color: LevelColor; moduleIds: string[]; hidden?: boolean }[] = [
   {
     id: "basis",
     label: "Basis",
@@ -77,6 +77,7 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
   },
   {
     id: "verben",
+    hidden: true, // vorübergehend ausgeblendet – auf false setzen, um wieder anzuzeigen
     label: "Verben",
     sublabel: "Konjugationen · 15 Verben",
     emoji: "⚡",
@@ -102,7 +103,7 @@ export default function ModuleSelection() {
   const moduleMap = Object.fromEntries(moduleIndex.map((m) => [m.id, m]));
 
   useEffect(() => {
-    const ids = LEVEL_GROUPS.flatMap((g) => g.moduleIds);
+    const ids = LEVEL_GROUPS.filter((g) => !g.hidden).flatMap((g) => g.moduleIds);
     const result: Record<string, number> = {};
     for (const id of ids) {
       const m = moduleMap[id];
@@ -185,7 +186,7 @@ export default function ModuleSelection() {
         </div>
 
         {/* ── Level Groups ─────────────────────────────────────── */}
-        {LEVEL_GROUPS.map((group) => {
+        {LEVEL_GROUPS.filter((g) => !g.hidden).map((group) => {
           const modules = group.moduleIds
             .map((id) => moduleMap[id])
             .filter(Boolean);
