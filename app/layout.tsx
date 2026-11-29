@@ -7,6 +7,7 @@ import InstallButton from "@/components/InstallButton";
 import InstallHint from "@/components/InstallHint";
 import { FeedbackWidget } from "@/components/FeedbackWidget";
 import ThemeToggle from "@/components/ThemeToggle";
+import VersionBadge from "@/components/VersionBadge";
 
 export const viewport: Viewport = {
   themeColor: "#DC143C",
@@ -50,6 +51,7 @@ export default function RootLayout({
           <InstallHint />
           <FeedbackWidget />
           <ThemeToggle />
+          <VersionBadge />
         </Providers>
       </body>
     </html>
