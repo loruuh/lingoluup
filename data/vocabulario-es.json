@@ -63106,7 +63106,7 @@
   {
     "id": "4111",
     "spanish": "el párrafo",
-    "german": "der Absatz",
+    "german": "der Absatz (Textabschnitt)",
     "type": "noun",
     "sentence_es": "Lee el primer párrafo.",
     "sentence_de": "Lies den ersten Absatz.",
@@ -63114,7 +63114,8 @@
     "word_translations": {
       "lee": "lies",
       "el primer párrafo": "den ersten Absatz"
-    }
+    },
+    "note": "nicht: Schuhabsatz"
   },
   {
     "id": "4112",
@@ -64514,5 +64515,585 @@
       "trata de": "handelt von",
       "espionaje": "Spionage"
     }
+  },
+  {
+    "id": "4211",
+    "spanish": "los puntos cardinales",
+    "german": "die Himmelsrichtungen",
+    "type": "noun",
+    "sentence_es": "Los cuatro puntos cardinales son norte, sur, este y oeste.",
+    "sentence_de": "Die vier Himmelsrichtungen sind Norden, Süden, Osten und Westen.",
+    "audio": "",
+    "word_translations": {
+      "los cuatro puntos cardinales": "die vier Himmelsrichtungen",
+      "son": "sind",
+      "norte, sur, este y oeste": "Norden, Süden, Osten und Westen"
+    }
+  },
+  {
+    "id": "4212",
+    "spanish": "deletrear",
+    "german": "buchstabieren",
+    "type": "verb",
+    "sentence_es": "¿Me puede deletrear su apellido, por favor?",
+    "sentence_de": "Können Sie mir bitte Ihren Nachnamen buchstabieren?",
+    "audio": "",
+    "word_translations": {
+      "me puede deletrear": "können Sie mir buchstabieren",
+      "su apellido": "Ihren Nachnamen",
+      "por favor": "bitte"
+    }
+  },
+  {
+    "id": "4213",
+    "spanish": "la sequedad",
+    "german": "die Trockenheit",
+    "type": "noun",
+    "sentence_es": "Por la noche noto mucha sequedad en la garganta.",
+    "sentence_de": "Nachts spüre ich eine starke Trockenheit im Hals.",
+    "audio": "",
+    "word_translations": {
+      "por la noche": "nachts",
+      "noto": "ich spüre",
+      "mucha sequedad": "viel Trockenheit",
+      "en la garganta": "im Hals"
+    }
+  },
+  {
+    "id": "4214",
+    "spanish": "la carraspera",
+    "german": "das Kratzen im Hals / die Heiserkeit",
+    "type": "noun",
+    "sentence_es": "Tengo carraspera desde ayer.",
+    "sentence_de": "Ich habe seit gestern ein Kratzen im Hals.",
+    "audio": "",
+    "word_translations": {
+      "tengo carraspera": "ich habe ein Kratzen im Hals",
+      "desde ayer": "seit gestern"
+    }
+  },
+  {
+    "id": "4215",
+    "spanish": "anestesiar",
+    "german": "betäuben",
+    "type": "verb",
+    "sentence_es": "El dentista me va a anestesiar la boca.",
+    "sentence_de": "Der Zahnarzt wird mir den Mund betäuben.",
+    "audio": "",
+    "word_translations": {
+      "el dentista": "der Zahnarzt",
+      "me va a anestesiar": "wird mir betäuben",
+      "la boca": "den Mund"
+    }
+  },
+  {
+    "id": "4216",
+    "spanish": "repartir",
+    "german": "verteilen / austeilen",
+    "type": "verb",
+    "sentence_es": "La profesora reparte los exámenes.",
+    "sentence_de": "Die Lehrerin teilt die Prüfungen aus.",
+    "audio": "",
+    "word_translations": {
+      "la profesora": "die Lehrerin",
+      "reparte": "teilt aus",
+      "los exámenes": "die Prüfungen"
+    }
+  },
+  {
+    "id": "4217",
+    "spanish": "el analgésico",
+    "german": "das Schmerzmittel",
+    "type": "noun",
+    "sentence_es": "Si te duele mucho, tómate un analgésico.",
+    "sentence_de": "Wenn es sehr wehtut, nimm ein Schmerzmittel.",
+    "audio": "",
+    "word_translations": {
+      "si te duele mucho": "wenn es sehr wehtut",
+      "tómate": "nimm",
+      "un analgésico": "ein Schmerzmittel"
+    }
+  },
+  {
+    "id": "4218",
+    "spanish": "raspar",
+    "german": "kratzen",
+    "type": "verb",
+    "sentence_es": "Me raspa la garganta cuando hablo.",
+    "sentence_de": "Mein Hals kratzt, wenn ich spreche.",
+    "audio": "",
+    "word_translations": {
+      "me raspa la garganta": "mein Hals kratzt",
+      "cuando hablo": "wenn ich spreche"
+    },
+    "note": "z. B. im Hals; auch: abschaben, abkratzen"
+  },
+  {
+    "id": "4219",
+    "spanish": "el andén",
+    "german": "der Bahnsteig",
+    "type": "noun",
+    "sentence_es": "El tren sale del andén tres.",
+    "sentence_de": "Der Zug fährt von Bahnsteig drei ab.",
+    "audio": "",
+    "word_translations": {
+      "el tren": "der Zug",
+      "sale": "fährt ab",
+      "del andén tres": "von Bahnsteig drei"
+    }
+  },
+  {
+    "id": "4220",
+    "spanish": "el convoy",
+    "german": "der Konvoi / der Zug",
+    "type": "noun",
+    "sentence_es": "El convoy se detiene unos minutos en la estación.",
+    "sentence_de": "Der Zug hält ein paar Minuten am Bahnhof.",
+    "audio": "",
+    "word_translations": {
+      "el convoy": "der Zug",
+      "se detiene": "hält",
+      "unos minutos": "ein paar Minuten",
+      "en la estación": "am Bahnhof"
+    },
+    "note": "im Bahnkontext (Durchsagen) = der Zug; sonst: Fahrzeugkolonne"
+  },
+  {
+    "id": "4221",
+    "spanish": "la recogida",
+    "german": "die Abholung",
+    "type": "noun",
+    "sentence_es": "La recogida del paquete es mañana por la mañana.",
+    "sentence_de": "Die Abholung des Pakets ist morgen Vormittag.",
+    "audio": "",
+    "word_translations": {
+      "la recogida": "die Abholung",
+      "del paquete": "des Pakets",
+      "mañana por la mañana": "morgen Vormittag"
+    }
+  },
+  {
+    "id": "4222",
+    "spanish": "el pelín",
+    "german": "ein kleines bisschen",
+    "type": "noun",
+    "sentence_es": "El café está un pelín frío.",
+    "sentence_de": "Der Kaffee ist ein kleines bisschen kalt.",
+    "audio": "",
+    "word_translations": {
+      "el café": "der Kaffee",
+      "está": "ist",
+      "un pelín": "ein kleines bisschen",
+      "frío": "kalt"
+    },
+    "note": "fast nur als: un pelín (ugs.)"
+  },
+  {
+    "id": "4223",
+    "spanish": "el agobio",
+    "german": "der Stress / die Beklemmung",
+    "type": "noun",
+    "sentence_es": "Con tanto trabajo siento mucho agobio.",
+    "sentence_de": "Bei so viel Arbeit fühle ich mich sehr gestresst.",
+    "audio": "",
+    "word_translations": {
+      "con tanto trabajo": "bei so viel Arbeit",
+      "siento": "ich fühle",
+      "mucho agobio": "viel Stress"
+    }
+  },
+  {
+    "id": "4224",
+    "spanish": "el patinete",
+    "german": "der Tretroller / der E-Scooter",
+    "type": "noun",
+    "sentence_es": "Voy al trabajo en patinete.",
+    "sentence_de": "Ich fahre mit dem E-Scooter zur Arbeit.",
+    "audio": "",
+    "word_translations": {
+      "voy al trabajo": "ich fahre zur Arbeit",
+      "en patinete": "mit dem E-Scooter"
+    },
+    "note": "E-Scooter genauer: patinete eléctrico"
+  },
+  {
+    "id": "4225",
+    "spanish": "el carril",
+    "german": "die Fahrspur / die Radspur",
+    "type": "noun",
+    "sentence_es": "En esta calle hay un carril para bicis.",
+    "sentence_de": "In dieser Straße gibt es eine Radspur.",
+    "audio": "",
+    "word_translations": {
+      "en esta calle": "in dieser Straße",
+      "hay": "es gibt",
+      "un carril para bicis": "eine Radspur"
+    },
+    "note": "Radweg: carril bici"
+  },
+  {
+    "id": "4226",
+    "spanish": "el cortavientos",
+    "german": "die Windjacke",
+    "type": "noun",
+    "sentence_es": "Llévate el cortavientos, que hace aire.",
+    "sentence_de": "Nimm die Windjacke mit, es ist windig.",
+    "audio": "",
+    "word_translations": {
+      "llévate": "nimm mit",
+      "el cortavientos": "die Windjacke",
+      "que hace aire": "es ist windig"
+    }
+  },
+  {
+    "id": "4227",
+    "spanish": "la llamada",
+    "german": "der Anruf / das Telefongespräch",
+    "type": "noun",
+    "sentence_es": "Tengo una llamada perdida de mi madre.",
+    "sentence_de": "Ich habe einen verpassten Anruf von meiner Mutter.",
+    "audio": "",
+    "word_translations": {
+      "tengo": "ich habe",
+      "una llamada perdida": "einen verpassten Anruf",
+      "de mi madre": "von meiner Mutter"
+    }
+  },
+  {
+    "id": "4228",
+    "spanish": "la legumbre",
+    "german": "die Hülsenfrucht",
+    "type": "noun",
+    "sentence_es": "Las lentejas son una legumbre muy sana.",
+    "sentence_de": "Linsen sind eine sehr gesunde Hülsenfrucht.",
+    "audio": "",
+    "word_translations": {
+      "las lentejas": "Linsen",
+      "son": "sind",
+      "una legumbre muy sana": "eine sehr gesunde Hülsenfrucht"
+    }
+  },
+  {
+    "id": "4229",
+    "spanish": "la bulla",
+    "german": "der Lärm / das Getöse",
+    "type": "noun",
+    "sentence_es": "Los vecinos hacen mucha bulla por la noche.",
+    "sentence_de": "Die Nachbarn machen nachts viel Lärm.",
+    "audio": "",
+    "word_translations": {
+      "los vecinos": "die Nachbarn",
+      "hacen mucha bulla": "machen viel Lärm",
+      "por la noche": "nachts"
+    },
+    "note": "ugs.; v. a. Lateinamerika/Andalusien"
+  },
+  {
+    "id": "4230",
+    "spanish": "perrear",
+    "german": "Reggaeton tanzen",
+    "type": "verb",
+    "sentence_es": "En la fiesta todos querían perrear.",
+    "sentence_de": "Auf der Party wollten alle Reggaeton tanzen.",
+    "audio": "",
+    "word_translations": {
+      "en la fiesta": "auf der Party",
+      "todos querían": "alle wollten",
+      "perrear": "Reggaeton tanzen"
+    },
+    "note": "Slang"
+  },
+  {
+    "id": "4231",
+    "spanish": "prender",
+    "german": "anzünden / anmachen",
+    "type": "verb",
+    "sentence_es": "¿Puedes prender la luz?",
+    "sentence_de": "Kannst du das Licht anmachen?",
+    "audio": "",
+    "word_translations": {
+      "puedes": "kannst du",
+      "prender la luz": "das Licht anmachen"
+    },
+    "note": "Lateinamerika: einschalten (Licht, Gerät); ugs. auch: die Party in Schwung bringen (¡Esto se prendió!)"
+  },
+  {
+    "id": "4232",
+    "spanish": "caprichoso",
+    "german": "launisch",
+    "type": "adjective",
+    "sentence_es": "Mi gato es muy caprichoso con la comida.",
+    "sentence_de": "Meine Katze ist beim Essen sehr launisch.",
+    "audio": "",
+    "word_translations": {
+      "mi gato": "meine Katze",
+      "es muy caprichoso": "ist sehr launisch",
+      "con la comida": "beim Essen"
+    },
+    "note": "fem.: caprichosa"
+  },
+  {
+    "id": "4233",
+    "spanish": "la patrulla",
+    "german": "die Streife / der Streifenwagen",
+    "type": "noun",
+    "sentence_es": "Una patrulla de policía pasó por la calle.",
+    "sentence_de": "Ein Streifenwagen der Polizei fuhr durch die Straße.",
+    "audio": "",
+    "word_translations": {
+      "una patrulla de policía": "ein Polizeistreifenwagen",
+      "pasó": "fuhr",
+      "por la calle": "durch die Straße"
+    }
+  },
+  {
+    "id": "4234",
+    "spanish": "ladrar",
+    "german": "bellen",
+    "type": "verb",
+    "sentence_es": "El perro del vecino ladra todo el día.",
+    "sentence_de": "Der Hund des Nachbarn bellt den ganzen Tag.",
+    "audio": "",
+    "word_translations": {
+      "el perro del vecino": "der Hund des Nachbarn",
+      "ladra": "bellt",
+      "todo el día": "den ganzen Tag"
+    }
+  },
+  {
+    "id": "4235",
+    "spanish": "maullar",
+    "german": "miauen",
+    "type": "verb",
+    "sentence_es": "El gato maúlla cuando tiene hambre.",
+    "sentence_de": "Die Katze miaut, wenn sie Hunger hat.",
+    "audio": "",
+    "word_translations": {
+      "el gato": "die Katze",
+      "maúlla": "miaut",
+      "cuando tiene hambre": "wenn sie Hunger hat"
+    }
+  },
+  {
+    "id": "4236",
+    "spanish": "el saoko",
+    "german": "der Swagger / das gewisse Etwas",
+    "type": "noun",
+    "sentence_es": "Ese chico baila con mucho saoko.",
+    "sentence_de": "Der Typ tanzt mit viel Swagger.",
+    "audio": "",
+    "word_translations": {
+      "ese chico": "der Typ",
+      "baila": "tanzt",
+      "con mucho saoko": "mit viel Swagger"
+    },
+    "note": "Slang, Karibik/Reggaeton; auch: saoco. Ursprünglich kubanisches Getränk (Rum mit Kokoswasser), daraus: Würze, Energie, Stil"
+  },
+  {
+    "id": "4237",
+    "spanish": "el pique",
+    "german": "die Rivalität / die Reibung",
+    "type": "noun",
+    "sentence_es": "Hay mucho pique entre los dos equipos.",
+    "sentence_de": "Zwischen den beiden Mannschaften gibt es viel Rivalität.",
+    "audio": "",
+    "word_translations": {
+      "hay mucho pique": "es gibt viel Rivalität",
+      "entre los dos equipos": "zwischen den beiden Mannschaften"
+    },
+    "note": "Slang; Karibik/Kolumbien ugs. auch: Anziehung, Flirt – regional unterschiedlich"
+  },
+  {
+    "id": "4238",
+    "spanish": "¡Qué chimba!",
+    "german": "Wie krass! / Wie geil!",
+    "type": "phrase",
+    "sentence_es": "¡Qué chimba de concierto anoche!",
+    "sentence_de": "Wie geil war das Konzert gestern Abend!",
+    "audio": "",
+    "word_translations": {
+      "qué chimba": "wie geil",
+      "de concierto": "das Konzert",
+      "anoche": "gestern Abend"
+    },
+    "note": "Kolumbien, Slang"
+  },
+  {
+    "id": "4239",
+    "spanish": "el combito",
+    "german": "die kleine Gruppe / die Clique",
+    "type": "noun",
+    "sentence_es": "Esta noche salgo con el combito del trabajo.",
+    "sentence_de": "Heute Abend gehe ich mit der Clique von der Arbeit aus.",
+    "audio": "",
+    "word_translations": {
+      "esta noche": "heute Abend",
+      "salgo": "ich gehe aus",
+      "con el combito": "mit der Clique",
+      "del trabajo": "von der Arbeit"
+    },
+    "note": "Lateinamerika, Slang"
+  },
+  {
+    "id": "4240",
+    "spanish": "embalar",
+    "german": "verpacken",
+    "type": "verb",
+    "sentence_es": "Tenemos que embalar bien los platos para la mudanza.",
+    "sentence_de": "Wir müssen die Teller für den Umzug gut verpacken.",
+    "audio": "",
+    "word_translations": {
+      "tenemos que": "wir müssen",
+      "embalar bien": "gut verpacken",
+      "los platos": "die Teller",
+      "para la mudanza": "für den Umzug"
+    },
+    "note": "Partizip: embalado = (gut) verpackt"
+  },
+  {
+    "id": "4241",
+    "spanish": "suelto",
+    "german": "lose",
+    "type": "adjective",
+    "sentence_es": "Los tornillos van sueltos en la caja.",
+    "sentence_de": "Die Schrauben liegen lose im Karton.",
+    "audio": "",
+    "word_translations": {
+      "los tornillos": "die Schrauben",
+      "van sueltos": "liegen lose",
+      "en la caja": "im Karton"
+    },
+    "note": "weiblich: suelta, Plural: sueltos / sueltas"
+  },
+  {
+    "id": "4242",
+    "spanish": "el trámite",
+    "german": "der Behördengang / die Formalität",
+    "type": "noun",
+    "sentence_es": "Todavía me falta un trámite en el ayuntamiento.",
+    "sentence_de": "Mir fehlt noch ein Behördengang im Rathaus.",
+    "audio": "",
+    "word_translations": {
+      "todavía": "noch",
+      "me falta": "mir fehlt",
+      "un trámite": "ein Behördengang",
+      "en el ayuntamiento": "im Rathaus"
+    }
+  },
+  {
+    "id": "4243",
+    "spanish": "el albarán",
+    "german": "der Lieferschein",
+    "type": "noun",
+    "sentence_es": "Firme aquí el albarán, por favor.",
+    "sentence_de": "Unterschreiben Sie bitte hier den Lieferschein.",
+    "audio": "",
+    "word_translations": {
+      "firme aquí": "unterschreiben Sie hier",
+      "el albarán": "den Lieferschein",
+      "por favor": "bitte"
+    }
+  },
+  {
+    "id": "4244",
+    "spanish": "envolver",
+    "german": "einpacken / einwickeln",
+    "type": "verb",
+    "sentence_es": "¿Me lo puede envolver para regalo?",
+    "sentence_de": "Können Sie es mir als Geschenk einpacken?",
+    "audio": "",
+    "word_translations": {
+      "me lo puede envolver": "können Sie es mir einpacken",
+      "para regalo": "als Geschenk"
+    },
+    "note": "Partizip: envuelto = eingepackt"
+  },
+  {
+    "id": "4245",
+    "spanish": "el tramo",
+    "german": "der Abschnitt / die Teilstrecke",
+    "type": "noun",
+    "sentence_es": "El último tramo del camino es muy empinado.",
+    "sentence_de": "Der letzte Abschnitt des Weges ist sehr steil.",
+    "audio": "",
+    "word_translations": {
+      "el último tramo": "der letzte Abschnitt",
+      "del camino": "des Weges",
+      "es muy empinado": "ist sehr steil"
+    }
+  },
+  {
+    "id": "4246",
+    "spanish": "el carril bici",
+    "german": "der Fahrradweg",
+    "type": "noun",
+    "sentence_es": "Por el carril bici llegas en diez minutos.",
+    "sentence_de": "Über den Fahrradweg bist du in zehn Minuten da.",
+    "audio": "",
+    "word_translations": {
+      "por el carril bici": "über den Fahrradweg",
+      "llegas": "kommst du an",
+      "en diez minutos": "in zehn Minuten"
+    }
+  },
+  {
+    "id": "4247",
+    "spanish": "la cantimplora",
+    "german": "die Trinkflasche (Feldflasche)",
+    "type": "noun",
+    "sentence_es": "No te olvides de llenar la cantimplora.",
+    "sentence_de": "Vergiss nicht, die Trinkflasche aufzufüllen.",
+    "audio": "",
+    "word_translations": {
+      "no te olvides de": "vergiss nicht",
+      "llenar": "auffüllen",
+      "la cantimplora": "die Trinkflasche"
+    }
+  },
+  {
+    "id": "4248",
+    "spanish": "el freno",
+    "german": "die Bremse",
+    "type": "noun",
+    "sentence_es": "Los frenos de mi bici no funcionan bien.",
+    "sentence_de": "Die Bremsen an meinem Fahrrad funktionieren nicht gut.",
+    "audio": "",
+    "word_translations": {
+      "los frenos": "die Bremsen",
+      "de mi bici": "an meinem Fahrrad",
+      "no funcionan bien": "funktionieren nicht gut"
+    },
+    "note": "Plural: los frenos; frenar = bremsen"
+  },
+  {
+    "id": "4249",
+    "spanish": "acomodar",
+    "german": "unterbringen / zurechtrücken",
+    "type": "verb",
+    "sentence_es": "Estoy acomodando las cosas en el armario.",
+    "sentence_de": "Ich räume die Sachen im Schrank zurecht.",
+    "audio": "",
+    "word_translations": {
+      "estoy acomodando": "ich räume zurecht",
+      "las cosas": "die Sachen",
+      "en el armario": "im Schrank"
+    },
+    "note": "acomodarse = es sich bequem machen"
+  },
+  {
+    "id": "4250",
+    "spanish": "el borrador",
+    "german": "der Entwurf",
+    "type": "noun",
+    "sentence_es": "Te mando el borrador del correo antes de enviarlo.",
+    "sentence_de": "Ich schicke dir den Entwurf der Mail, bevor ich sie abschicke.",
+    "audio": "",
+    "word_translations": {
+      "te mando": "ich schicke dir",
+      "el borrador": "den Entwurf",
+      "del correo": "der Mail",
+      "antes de enviarlo": "bevor ich sie abschicke"
+    },
+    "note": "auch: Tafelschwamm; in Lateinamerika: Radiergummi"
   }
 ]

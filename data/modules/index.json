@@ -136,6 +136,14 @@
     "file": "vokabeln-17.json"
   },
   {
+    "id": "vokabeln-18",
+    "name": "Vokabeln 18",
+    "description": "Fortgeschrittener Wortschatz",
+    "icon": "📒",
+    "type": "vocabulary",
+    "file": "vokabeln-18.json"
+  },
+  {
     "id": "phrasen",
     "name": "Phrasen",
     "description": "Meine eigene Sammlung nützlicher Sätze & Wendungen",

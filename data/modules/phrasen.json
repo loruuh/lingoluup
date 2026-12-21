@@ -1015,6 +1015,516 @@
         "lo siento": "tut mir leid",
         "tengo la tarde cogida": "mein Nachmittag ist verplant"
       }
+    },
+    {
+      "id": "p78",
+      "spanish": "¿Te vale así?",
+      "german": "Reicht dir das so?",
+      "literal": "",
+      "sentence_es": "Te lo corto así, ¿te vale así?",
+      "sentence_de": "Ich schneide es dir so, reicht dir das so?",
+      "audio": "",
+      "word_translations": {
+        "te lo corto así": "ich schneide es dir so",
+        "te vale así": "reicht dir das so"
+      }
+    },
+    {
+      "id": "p79",
+      "spanish": "Hasta otra.",
+      "german": "Bis ein andermal.",
+      "literal": "",
+      "sentence_es": "Me tengo que ir. Hasta otra.",
+      "sentence_de": "Ich muss gehen. Bis ein andermal.",
+      "audio": "",
+      "word_translations": {
+        "me tengo que ir": "ich muss gehen",
+        "hasta otra": "bis ein andermal"
+      }
+    },
+    {
+      "id": "p80",
+      "spanish": "¿Te animas?",
+      "german": "Hast du Lust? / Bist du dabei?",
+      "literal": "",
+      "sentence_es": "Mañana vamos a la playa, ¿te animas?",
+      "sentence_de": "Morgen gehen wir an den Strand, bist du dabei?",
+      "audio": "",
+      "word_translations": {
+        "mañana vamos a la playa": "morgen gehen wir an den Strand",
+        "te animas": "bist du dabei"
+      }
+    },
+    {
+      "id": "p81",
+      "spanish": "antes de que oscurezca",
+      "german": "bevor es dunkel wird",
+      "literal": "",
+      "note": "Subjuntivo nach antes de que",
+      "sentence_es": "Volvamos antes de que oscurezca.",
+      "sentence_de": "Lass uns zurückgehen, bevor es dunkel wird.",
+      "audio": "",
+      "word_translations": {
+        "volvamos": "lass uns zurückgehen",
+        "antes de que oscurezca": "bevor es dunkel wird"
+      }
+    },
+    {
+      "id": "p82",
+      "spanish": "por si refresca",
+      "german": "falls es kühler wird",
+      "literal": "",
+      "sentence_es": "Llévate una chaqueta por si refresca.",
+      "sentence_de": "Nimm eine Jacke mit, falls es kühler wird.",
+      "audio": "",
+      "word_translations": {
+        "llévate una chaqueta": "nimm eine Jacke mit",
+        "por si refresca": "falls es kühler wird"
+      }
+    },
+    {
+      "id": "p83",
+      "spanish": "¡Hecho!",
+      "german": "Abgemacht!",
+      "literal": "",
+      "sentence_es": "Te invito yo. - ¡Hecho!",
+      "sentence_de": "Ich lade dich ein. - Abgemacht!",
+      "audio": "",
+      "word_translations": {
+        "te invito yo": "ich lade dich ein",
+        "hecho": "abgemacht"
+      }
+    },
+    {
+      "id": "p84",
+      "spanish": "me está pidiendo",
+      "german": "er/sie/es verlangt von mir",
+      "literal": "",
+      "sentence_es": "El móvil me está pidiendo la contraseña.",
+      "sentence_de": "Das Handy verlangt von mir das Passwort.",
+      "audio": "",
+      "word_translations": {
+        "el móvil": "das Handy",
+        "me está pidiendo": "verlangt von mir",
+        "la contraseña": "das Passwort"
+      }
+    },
+    {
+      "id": "p85",
+      "spanish": "deshacer la maleta",
+      "german": "den Koffer auspacken",
+      "literal": "",
+      "sentence_es": "Mañana deshago la maleta.",
+      "sentence_de": "Morgen packe ich den Koffer aus.",
+      "audio": "",
+      "word_translations": {
+        "mañana": "morgen",
+        "deshago la maleta": "ich packe den Koffer aus"
+      }
+    },
+    {
+      "id": "p86",
+      "spanish": "hacer la maleta",
+      "german": "den Koffer packen",
+      "literal": "",
+      "sentence_es": "Esta noche tengo que hacer la maleta.",
+      "sentence_de": "Heute Abend muss ich den Koffer packen.",
+      "audio": "",
+      "word_translations": {
+        "esta noche": "heute Abend",
+        "tengo que": "ich muss",
+        "hacer la maleta": "den Koffer packen"
+      }
+    },
+    {
+      "id": "p87",
+      "spanish": "ponerme al día",
+      "german": "mich auf den neuesten Stand bringen",
+      "literal": "",
+      "sentence_es": "Tengo que ponerme al día con los correos.",
+      "sentence_de": "Ich muss mich bei den E-Mails auf den neuesten Stand bringen.",
+      "audio": "",
+      "word_translations": {
+        "tengo que": "ich muss",
+        "ponerme al día": "mich auf den neuesten Stand bringen",
+        "con los correos": "bei den E-Mails"
+      }
+    },
+    {
+      "id": "p88",
+      "spanish": "¿Qué toca hoy?",
+      "german": "Was steht heute an?",
+      "literal": "",
+      "note": "tocar = dran sein",
+      "sentence_es": "Buenos días, ¿qué toca hoy?",
+      "sentence_de": "Guten Morgen, was steht heute an?",
+      "audio": "",
+      "word_translations": {
+        "buenos días": "guten Morgen",
+        "qué toca hoy": "was steht heute an"
+      }
+    },
+    {
+      "id": "p89",
+      "spanish": "Vemos qué toca hacer primero.",
+      "german": "Mal sehen, was wir als Erstes machen müssen.",
+      "literal": "",
+      "note": "tocar = dran sein",
+      "sentence_es": "Hay mucho trabajo. Vemos qué toca hacer primero.",
+      "sentence_de": "Es gibt viel Arbeit. Mal sehen, was wir als Erstes machen müssen.",
+      "audio": "",
+      "word_translations": {
+        "hay mucho trabajo": "es gibt viel Arbeit",
+        "vemos": "mal sehen",
+        "qué toca hacer primero": "was wir als Erstes machen müssen"
+      }
+    },
+    {
+      "id": "p90",
+      "spanish": "¿Me pone una cerveza?",
+      "german": "Könnten Sie mir ein Bier geben? / Ein Bier, bitte.",
+      "literal": "",
+      "note": "Spanien, typisch an der Bar",
+      "sentence_es": "Buenas tardes. ¿Me pone una cerveza, por favor?",
+      "sentence_de": "Guten Tag. Ein Bier, bitte.",
+      "audio": "",
+      "word_translations": {
+        "buenas tardes": "guten Tag",
+        "me pone": "geben Sie mir",
+        "una cerveza": "ein Bier",
+        "por favor": "bitte"
+      }
+    },
+    {
+      "id": "p91",
+      "spanish": "muy buenas",
+      "german": "Guten Tag",
+      "literal": "",
+      "note": "locker",
+      "sentence_es": "Muy buenas, ¿qué desean?",
+      "sentence_de": "Guten Tag, was darf es sein?",
+      "audio": "",
+      "word_translations": {
+        "muy buenas": "guten Tag",
+        "qué desean": "was darf es sein"
+      }
+    },
+    {
+      "id": "p92",
+      "spanish": "nada de nada",
+      "german": "überhaupt nichts",
+      "literal": "",
+      "sentence_es": "No he dormido nada de nada.",
+      "sentence_de": "Ich habe überhaupt nicht geschlafen.",
+      "audio": "",
+      "word_translations": {
+        "no he dormido": "ich habe nicht geschlafen",
+        "nada de nada": "überhaupt nichts"
+      }
+    },
+    {
+      "id": "p93",
+      "spanish": "ponerse en marcha",
+      "german": "sich auf den Weg machen / loslegen",
+      "literal": "",
+      "sentence_es": "Nos ponemos en marcha a las ocho.",
+      "sentence_de": "Wir machen uns um acht auf den Weg.",
+      "audio": "",
+      "word_translations": {
+        "nos ponemos en marcha": "wir machen uns auf den Weg",
+        "a las ocho": "um acht"
+      }
+    },
+    {
+      "id": "p94",
+      "spanish": "sin agobios",
+      "german": "ohne Stress",
+      "literal": "",
+      "sentence_es": "Hazlo con calma, sin agobios.",
+      "sentence_de": "Mach es in Ruhe, ohne Stress.",
+      "audio": "",
+      "word_translations": {
+        "hazlo": "mach es",
+        "con calma": "in Ruhe",
+        "sin agobios": "ohne Stress"
+      }
+    },
+    {
+      "id": "p95",
+      "spanish": "a primera hora",
+      "german": "gleich in der Früh",
+      "literal": "",
+      "sentence_es": "Mañana salimos a primera hora.",
+      "sentence_de": "Morgen fahren wir gleich in der Früh los.",
+      "audio": "",
+      "word_translations": {
+        "mañana": "morgen",
+        "salimos": "wir fahren los",
+        "a primera hora": "gleich in der Früh"
+      }
+    },
+    {
+      "id": "p96",
+      "spanish": "tal cual",
+      "german": "genau so / unverändert",
+      "literal": "",
+      "sentence_es": "Te lo copio tal cual.",
+      "sentence_de": "Ich kopiere es dir genau so.",
+      "audio": "",
+      "word_translations": {
+        "te lo copio": "ich kopiere es dir",
+        "tal cual": "genau so"
+      }
+    },
+    {
+      "id": "p97",
+      "spanish": "quitarse un peso de encima",
+      "german": "sich eine Last von den Schultern nehmen",
+      "literal": "",
+      "sentence_es": "Con el examen aprobado me he quitado un peso de encima.",
+      "sentence_de": "Mit der bestandenen Prüfung ist mir eine Last von den Schultern gefallen.",
+      "audio": "",
+      "word_translations": {
+        "con el examen aprobado": "mit der bestandenen Prüfung",
+        "me he quitado un peso de encima": "mir ist eine Last von den Schultern gefallen"
+      }
+    },
+    {
+      "id": "p98",
+      "spanish": "ir pillado de tiempo",
+      "german": "zeitlich knapp dran sein",
+      "literal": "",
+      "note": "Spanien, ugs.",
+      "sentence_es": "Voy pillado de tiempo, hablamos luego.",
+      "sentence_de": "Ich bin zeitlich knapp dran, wir sprechen später.",
+      "audio": "",
+      "word_translations": {
+        "voy pillado de tiempo": "ich bin zeitlich knapp dran",
+        "hablamos luego": "wir sprechen später"
+      }
+    },
+    {
+      "id": "p99",
+      "spanish": "salir con margen",
+      "german": "mit Zeitpuffer losgehen",
+      "literal": "",
+      "sentence_es": "Salimos con margen por si hay tráfico.",
+      "sentence_de": "Wir fahren mit Zeitpuffer los, falls Verkehr ist.",
+      "audio": "",
+      "word_translations": {
+        "salimos con margen": "wir fahren mit Zeitpuffer los",
+        "por si hay tráfico": "falls Verkehr ist"
+      }
+    },
+    {
+      "id": "p100",
+      "spanish": "llevar diez minutos de retraso",
+      "german": "zehn Minuten Verspätung haben",
+      "literal": "",
+      "sentence_es": "El tren lleva diez minutos de retraso.",
+      "sentence_de": "Der Zug hat zehn Minuten Verspätung.",
+      "audio": "",
+      "word_translations": {
+        "el tren": "der Zug",
+        "lleva diez minutos de retraso": "hat zehn Minuten Verspätung"
+      }
+    },
+    {
+      "id": "p101",
+      "spanish": "liarla",
+      "german": "Mist bauen",
+      "literal": "",
+      "note": "Spanien, ugs.",
+      "sentence_es": "¡Ya la hemos liado!",
+      "sentence_de": "Jetzt haben wir Mist gebaut!",
+      "audio": "",
+      "word_translations": {
+        "ya": "jetzt",
+        "la hemos liado": "wir haben Mist gebaut"
+      }
+    },
+    {
+      "id": "p102",
+      "spanish": "un pelín",
+      "german": "ein kleines bisschen",
+      "literal": "",
+      "sentence_es": "La sopa está un pelín salada.",
+      "sentence_de": "Die Suppe ist ein kleines bisschen salzig.",
+      "audio": "",
+      "word_translations": {
+        "la sopa": "die Suppe",
+        "está": "ist",
+        "un pelín": "ein kleines bisschen",
+        "salada": "salzig"
+      }
+    },
+    {
+      "id": "p103",
+      "spanish": "tener la voz tomada",
+      "german": "eine heisere Stimme haben",
+      "literal": "",
+      "sentence_es": "Hoy tengo la voz tomada.",
+      "sentence_de": "Heute habe ich eine heisere Stimme.",
+      "audio": "",
+      "word_translations": {
+        "hoy": "heute",
+        "tengo la voz tomada": "ich habe eine heisere Stimme"
+      }
+    },
+    {
+      "id": "p104",
+      "spanish": "un analgésico puntual",
+      "german": "ein Schmerzmittel bei Bedarf",
+      "literal": "",
+      "sentence_es": "Solo tomo un analgésico puntual.",
+      "sentence_de": "Ich nehme nur bei Bedarf ein Schmerzmittel.",
+      "audio": "",
+      "word_translations": {
+        "solo tomo": "ich nehme nur",
+        "un analgésico puntual": "ein Schmerzmittel bei Bedarf"
+      }
+    },
+    {
+      "id": "p105",
+      "spanish": "deja la bulla",
+      "german": "mach kein Theater",
+      "literal": "",
+      "note": "ugs.",
+      "sentence_es": "Deja la bulla, que no es para tanto.",
+      "sentence_de": "Mach kein Theater, so schlimm ist es nicht.",
+      "audio": "",
+      "word_translations": {
+        "deja la bulla": "mach kein Theater",
+        "que no es para tanto": "so schlimm ist es nicht"
+      }
+    },
+    {
+      "id": "p106",
+      "spanish": "deja que fluya",
+      "german": "lass es einfach laufen",
+      "literal": "",
+      "sentence_es": "Relájate y deja que fluya.",
+      "sentence_de": "Entspann dich und lass es einfach laufen.",
+      "audio": "",
+      "word_translations": {
+        "relájate": "entspann dich",
+        "deja que fluya": "lass es einfach laufen"
+      }
+    },
+    {
+      "id": "p107",
+      "spanish": "juego para el otro equipo",
+      "german": "ich bin schwul",
+      "literal": "ich spiele für das andere Team",
+      "note": "scherzhafter Slang, je nach Kontext",
+      "sentence_es": "¿Te gusta Laura? - No, juego para el otro equipo.",
+      "sentence_de": "Gefällt dir Laura? - Nein, ich bin schwul.",
+      "audio": "",
+      "word_translations": {
+        "te gusta laura": "gefällt dir Laura",
+        "juego para el otro equipo": "ich bin schwul"
+      }
+    },
+    {
+      "id": "p108",
+      "spanish": "a la vez un poco melancólico",
+      "german": "und gleichzeitig ein bisschen melancholisch",
+      "literal": "",
+      "sentence_es": "La canción es alegre y, a la vez, un poco melancólica.",
+      "sentence_de": "Das Lied ist fröhlich und gleichzeitig ein bisschen melancholisch.",
+      "audio": "",
+      "word_translations": {
+        "la canción es alegre": "das Lied ist fröhlich",
+        "a la vez": "gleichzeitig",
+        "un poco melancólica": "ein bisschen melancholisch"
+      }
+    },
+    {
+      "id": "p109",
+      "spanish": "No tengo fiebre ni nada de eso.",
+      "german": "Ich habe kein Fieber oder so was.",
+      "literal": "",
+      "sentence_es": "¿Estás enfermo? - No, no tengo fiebre ni nada de eso.",
+      "sentence_de": "Bist du krank? - Nein, ich habe kein Fieber oder so was.",
+      "audio": "",
+      "word_translations": {
+        "estás enfermo": "bist du krank",
+        "no tengo fiebre": "ich habe kein Fieber",
+        "ni nada de eso": "oder so was"
+      },
+      "note": "ni nada de eso = oder so was / nichts dergleichen"
+    },
+    {
+      "id": "p110",
+      "spanish": "No había casi gente.",
+      "german": "Es waren kaum Leute da.",
+      "literal": "",
+      "sentence_es": "Fui al súper temprano y no había casi gente.",
+      "sentence_de": "Ich war früh im Supermarkt und es waren kaum Leute da.",
+      "audio": "",
+      "word_translations": {
+        "fui al súper": "ich war im Supermarkt",
+        "temprano": "früh",
+        "no había casi gente": "es waren kaum Leute da"
+      }
+    },
+    {
+      "id": "p111",
+      "spanish": "algo de abrigo",
+      "german": "etwas Warmes (zum Anziehen)",
+      "literal": "",
+      "sentence_es": "Llévate algo de abrigo, por la noche hace frío.",
+      "sentence_de": "Nimm etwas Warmes mit, nachts ist es kalt.",
+      "audio": "",
+      "word_translations": {
+        "llévate": "nimm mit",
+        "algo de abrigo": "etwas Warmes",
+        "por la noche": "nachts",
+        "hace frío": "ist es kalt"
+      }
+    },
+    {
+      "id": "p112",
+      "spanish": "perder el hilo",
+      "german": "den Faden verlieren",
+      "literal": "",
+      "sentence_es": "Perdona, he perdido el hilo. ¿Qué decías?",
+      "sentence_de": "Entschuldige, ich habe den Faden verloren. Was hast du gesagt?",
+      "audio": "",
+      "word_translations": {
+        "perdona": "entschuldige",
+        "he perdido el hilo": "ich habe den Faden verloren",
+        "qué decías": "was hast du gesagt"
+      }
+    },
+    {
+      "id": "p113",
+      "spanish": "¡Ahora sí!",
+      "german": "Jetzt aber! / Jetzt passt's!",
+      "literal": "",
+      "sentence_es": "Ya funciona el wifi. ¡Ahora sí!",
+      "sentence_de": "Das WLAN geht wieder. Jetzt passt's!",
+      "audio": "",
+      "word_translations": {
+        "ya funciona": "geht wieder",
+        "el wifi": "das WLAN",
+        "ahora sí": "jetzt passt's"
+      }
+    },
+    {
+      "id": "p114",
+      "spanish": "comparar dos cosas a la vez",
+      "german": "zwei Dinge gleichzeitig vergleichen",
+      "literal": "",
+      "sentence_es": "Es difícil comparar dos cosas a la vez.",
+      "sentence_de": "Es ist schwer, zwei Dinge gleichzeitig zu vergleichen.",
+      "audio": "",
+      "word_translations": {
+        "es difícil": "es ist schwer",
+        "comparar": "vergleichen",
+        "dos cosas": "zwei Dinge",
+        "a la vez": "gleichzeitig"
+      }
     }
   ]
 }

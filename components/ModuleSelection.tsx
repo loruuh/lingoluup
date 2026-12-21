@@ -41,7 +41,7 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
     sublabel: "Oberstufe · B1 – C1",
     emoji: "🚀",
     color: { accent: "#f97316", bg: "rgba(249,115,22,0.07)", border: "rgba(249,115,22,0.22)", glow: "rgba(249,115,22,0.14)", badge: "rgba(249,115,22,0.12)" },
-    moduleIds: ["vokabeln-13", "vokabeln-14", "vokabeln-15", "vokabeln-16", "vokabeln-17"],
+    moduleIds: ["vokabeln-13", "vokabeln-14", "vokabeln-15", "vokabeln-16", "vokabeln-17", "vokabeln-18"],
   },
   {
     id: "thematisch",

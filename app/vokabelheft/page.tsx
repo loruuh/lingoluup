@@ -117,10 +117,22 @@ export default function VokabelheftPage() {
                 <VocabTimer />
               </div>
             </div>
+          </div>
 
-            {/* Hide toggles — Vokabeln view only */}
-            {!showHistory && (
-              <div className="mt-3">
+          {/* ── Vokabeln View ── */}
+          {!showHistory && (
+            <>
+              <VokabelheftList
+                favorites={favorites}
+                resolvedCount={resolvedCount}
+                onUpdate={loadFavorites}
+                hideGerman={hideGerman}
+                hideSpanish={hideSpanish}
+              />
+
+              {/* Hide toggles — unter der Liste, bleiben beim Scrollen unten am Rand (daumenfreundlich) */}
+              {favorites.length > 0 && (
+              <div className="sticky bottom-0 z-10 mt-4 -mx-4 px-4 pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] bg-background/90 backdrop-blur-xl border-t border-white/6">
                 <VokabelheftToggle
                   hideGerman={hideGerman}
                   hideSpanish={hideSpanish}
@@ -128,18 +140,8 @@ export default function VokabelheftPage() {
                   onToggleSpanish={() => setHideSpanish(!hideSpanish)}
                 />
               </div>
-            )}
-          </div>
-
-          {/* ── Vokabeln View ── */}
-          {!showHistory && (
-            <VokabelheftList
-              favorites={favorites}
-              resolvedCount={resolvedCount}
-              onUpdate={loadFavorites}
-              hideGerman={hideGerman}
-              hideSpanish={hideSpanish}
-            />
+              )}
+            </>
           )}
 
           {/* ── Historie View ── */}

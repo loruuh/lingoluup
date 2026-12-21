@@ -78,20 +78,6 @@
       }
     },
     {
-      "id": "s9-06",
-      "spanish": "¿En qué trabajas?",
-      "german": "Was arbeitest du?",
-      "literal": "",
-      "note": "du-Form; vgl. ¿A qué te dedicas?",
-      "sentence_es": "¿En qué trabajas? - Soy enfermera.",
-      "sentence_de": "Was arbeitest du? - Ich bin Krankenschwester.",
-      "audio": "",
-      "word_translations": {
-        "en qué trabajas": "was arbeitest du",
-        "soy enfermera": "ich bin Krankenschwester"
-      }
-    },
-    {
       "id": "s9-07",
       "spanish": "¿En qué trabaja?",
       "german": "Was arbeiten Sie?",
@@ -335,6 +321,240 @@
         "mira el cielo": "schau dir den Himmel an",
         "se presenta": "es kündigt sich an",
         "un día muy bonito": "ein sehr schöner Tag"
+      }
+    },
+    {
+      "id": "s9-24",
+      "spanish": "Me parece bien el plan.",
+      "german": "Der Plan ist mir recht.",
+      "literal": "",
+      "note": "Muster: me parece bien = ist mir recht / finde ich gut",
+      "sentence_es": "¿Vamos al cine y luego a cenar? - Me parece bien el plan.",
+      "sentence_de": "Gehen wir ins Kino und dann essen? - Der Plan ist mir recht.",
+      "audio": "",
+      "word_translations": {
+        "vamos al cine": "gehen wir ins Kino",
+        "luego a cenar": "dann essen",
+        "me parece bien": "ist mir recht",
+        "el plan": "der Plan"
+      }
+    },
+    {
+      "id": "s9-25",
+      "spanish": "Si a ti te parece bien, lo hacemos.",
+      "german": "Wenn es dir recht ist, machen wir es.",
+      "literal": "",
+      "note": "Muster: me parece bien = ist mir recht / finde ich gut",
+      "sentence_es": "Si a ti te parece bien, lo hacemos.",
+      "sentence_de": "Wenn es dir recht ist, machen wir es.",
+      "audio": "",
+      "word_translations": {
+        "si a ti te parece bien": "wenn es dir recht ist",
+        "lo hacemos": "machen wir es"
+      }
+    },
+    {
+      "id": "s9-26",
+      "spanish": "¿Te parece bien a las ocho?",
+      "german": "Passt dir acht Uhr?",
+      "literal": "",
+      "note": "Muster: me parece bien = ist mir recht / finde ich gut",
+      "sentence_es": "Podemos quedar mañana. ¿Te parece bien a las ocho?",
+      "sentence_de": "Wir können uns morgen treffen. Passt dir acht Uhr?",
+      "audio": "",
+      "word_translations": {
+        "podemos quedar mañana": "wir können uns morgen treffen",
+        "te parece bien": "passt es dir",
+        "a las ocho": "um acht"
+      }
+    },
+    {
+      "id": "s9-27",
+      "spanish": "¿Cómo vamos de tiempo?",
+      "german": "Wie sieht es zeitlich aus?",
+      "literal": "",
+      "note": "Muster: ¿cómo vamos de tiempo? = wie sieht es zeitlich aus? – vamos bien / justos de tiempo",
+      "sentence_es": "Tenemos que coger el tren. ¿Cómo vamos de tiempo?",
+      "sentence_de": "Wir müssen den Zug erwischen. Wie sieht es zeitlich aus?",
+      "audio": "",
+      "word_translations": {
+        "tenemos que coger el tren": "wir müssen den Zug erwischen",
+        "cómo vamos de tiempo": "wie sieht es zeitlich aus"
+      }
+    },
+    {
+      "id": "s9-28",
+      "spanish": "Vamos bien de tiempo.",
+      "german": "Wir liegen gut in der Zeit.",
+      "literal": "",
+      "note": "Muster: ¿cómo vamos de tiempo? = wie sieht es zeitlich aus? – vamos bien / justos de tiempo",
+      "sentence_es": "Tranquilo, vamos bien de tiempo.",
+      "sentence_de": "Keine Sorge, wir liegen gut in der Zeit.",
+      "audio": "",
+      "word_translations": {
+        "tranquilo": "keine Sorge",
+        "vamos bien de tiempo": "wir liegen gut in der Zeit"
+      }
+    },
+    {
+      "id": "s9-29",
+      "spanish": "Vamos justos de tiempo.",
+      "german": "Wir sind zeitlich knapp dran.",
+      "literal": "",
+      "note": "Muster: ¿cómo vamos de tiempo? = wie sieht es zeitlich aus? – vamos bien / justos de tiempo",
+      "sentence_es": "Date prisa, vamos justos de tiempo.",
+      "sentence_de": "Beeil dich, wir sind zeitlich knapp dran.",
+      "audio": "",
+      "word_translations": {
+        "date prisa": "beeil dich",
+        "vamos justos de tiempo": "wir sind zeitlich knapp dran"
+      }
+    },
+    {
+      "id": "s9-30",
+      "spanish": "Dime la hora, como tú veas.",
+      "german": "Sag mir die Uhrzeit, wie es dir passt.",
+      "literal": "",
+      "note": "Muster: como tú veas = wie du meinst / wie es dir passt",
+      "sentence_es": "Dime la hora, como tú veas.",
+      "sentence_de": "Sag mir die Uhrzeit, wie es dir passt.",
+      "audio": "",
+      "word_translations": {
+        "dime la hora": "sag mir die Uhrzeit",
+        "como tú veas": "wie es dir passt"
+      }
+    },
+    {
+      "id": "s9-31",
+      "spanish": "¿Pizza o pasta? - Como tú veas.",
+      "german": "Pizza oder Pasta? - Wie du meinst.",
+      "literal": "",
+      "note": "Muster: como tú veas = wie du meinst / wie es dir passt",
+      "sentence_es": "¿Pizza o pasta? - Como tú veas.",
+      "sentence_de": "Pizza oder Pasta? - Wie du meinst.",
+      "audio": "",
+      "word_translations": {
+        "pizza o pasta": "Pizza oder Pasta",
+        "como tú veas": "wie du meinst"
+      }
+    },
+    {
+      "id": "s9-32",
+      "spanish": "Preguntamos y nos quitamos las dudas.",
+      "german": "Wir fragen nach und räumen die Zweifel aus.",
+      "literal": "",
+      "note": "Muster: quitarse las dudas = Zweifel ausräumen / Klarheit schaffen",
+      "sentence_es": "No sé si abre hoy. Preguntamos y nos quitamos las dudas.",
+      "sentence_de": "Ich weiß nicht, ob heute geöffnet ist. Wir fragen nach und räumen die Zweifel aus.",
+      "audio": "",
+      "word_translations": {
+        "no sé si abre hoy": "ich weiß nicht, ob heute geöffnet ist",
+        "preguntamos": "wir fragen nach",
+        "nos quitamos las dudas": "wir räumen die Zweifel aus"
+      }
+    },
+    {
+      "id": "s9-33",
+      "spanish": "Los hice por mi cuenta, sin ayuda.",
+      "german": "Ich habe sie selbst gemacht, ohne Hilfe.",
+      "literal": "",
+      "note": "Muster: por mi cuenta = auf eigene Faust / selbstständig",
+      "sentence_es": "¿Quién hizo estos dibujos? - Los hice por mi cuenta, sin ayuda.",
+      "sentence_de": "Wer hat diese Zeichnungen gemacht? - Ich habe sie selbst gemacht, ohne Hilfe.",
+      "audio": "",
+      "word_translations": {
+        "quién hizo estos dibujos": "wer hat diese Zeichnungen gemacht",
+        "los hice": "ich habe sie gemacht",
+        "por mi cuenta": "selbst",
+        "sin ayuda": "ohne Hilfe"
+      }
+    },
+    {
+      "id": "s9-34",
+      "spanish": "Ganaron por los pelos.",
+      "german": "Sie haben knapp gewonnen.",
+      "literal": "",
+      "note": "Muster: por los pelos = ganz knapp / gerade noch",
+      "sentence_es": "El partido estuvo muy igualado. Ganaron por los pelos.",
+      "sentence_de": "Das Spiel war sehr ausgeglichen. Sie haben knapp gewonnen.",
+      "audio": "",
+      "word_translations": {
+        "el partido estuvo muy igualado": "das Spiel war sehr ausgeglichen",
+        "ganaron": "sie haben gewonnen",
+        "por los pelos": "ganz knapp"
+      }
+    },
+    {
+      "id": "s9-35",
+      "spanish": "Aprobé el examen por los pelos.",
+      "german": "Ich habe die Prüfung gerade noch bestanden.",
+      "literal": "",
+      "note": "Muster: por los pelos = ganz knapp / gerade noch",
+      "sentence_es": "Aprobé el examen por los pelos.",
+      "sentence_de": "Ich habe die Prüfung gerade noch bestanden.",
+      "audio": "",
+      "word_translations": {
+        "aprobé el examen": "ich habe die Prüfung bestanden",
+        "por los pelos": "gerade noch"
+      }
+    },
+    {
+      "id": "s9-36",
+      "spanish": "Hoy tengo energía, no hay quien me pare.",
+      "german": "Heute habe ich Energie, niemand kann mich aufhalten.",
+      "literal": "",
+      "note": "Muster: no hay quien + Subjuntivo = niemand kann … (no hay quien me pare = mich hält keiner auf)",
+      "sentence_es": "Hoy tengo energía, no hay quien me pare.",
+      "sentence_de": "Heute habe ich Energie, niemand kann mich aufhalten.",
+      "audio": "",
+      "word_translations": {
+        "hoy tengo energía": "heute habe ich Energie",
+        "no hay quien me pare": "niemand kann mich aufhalten"
+      }
+    },
+    {
+      "id": "s9-37",
+      "spanish": "Lleva un paraguas, no vaya a ser que llueva.",
+      "german": "Nimm einen Regenschirm mit, nicht dass es regnet.",
+      "literal": "",
+      "note": "Muster: no vaya a ser que + Subjuntivo = nicht dass … / für den Fall, dass …",
+      "sentence_es": "Lleva un paraguas, no vaya a ser que llueva.",
+      "sentence_de": "Nimm einen Regenschirm mit, nicht dass es regnet.",
+      "audio": "",
+      "word_translations": {
+        "lleva un paraguas": "nimm einen Regenschirm mit",
+        "no vaya a ser que": "nicht dass",
+        "llueva": "es regnet"
+      }
+    },
+    {
+      "id": "s9-38",
+      "spanish": "Antes de firmar el contrato, lo leí de arriba abajo.",
+      "german": "Bevor ich den Vertrag unterschrieb, habe ich ihn von oben bis unten gelesen.",
+      "literal": "",
+      "note": "Muster: de arriba abajo = von oben bis unten / komplett",
+      "sentence_es": "Antes de firmar el contrato, lo leí de arriba abajo.",
+      "sentence_de": "Bevor ich den Vertrag unterschrieb, habe ich ihn von oben bis unten gelesen.",
+      "audio": "",
+      "word_translations": {
+        "antes de firmar": "bevor ich unterschrieb",
+        "el contrato": "den Vertrag",
+        "lo leí": "ich habe ihn gelesen",
+        "de arriba abajo": "von oben bis unten"
+      }
+    },
+    {
+      "id": "s9-39",
+      "spanish": "Lo dejo listo para mañana.",
+      "german": "Ich mache es bis morgen fertig.",
+      "literal": "",
+      "note": "Muster: dejar listo = fertig machen / vorbereiten",
+      "sentence_es": "Lo dejo listo para mañana.",
+      "sentence_de": "Ich mache es bis morgen fertig.",
+      "audio": "",
+      "word_translations": {
+        "lo dejo listo": "ich mache es fertig",
+        "para mañana": "bis morgen"
       }
     }
   ]

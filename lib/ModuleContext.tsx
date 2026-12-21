@@ -22,6 +22,7 @@ import vokabeln14 from "@/data/modules/vokabeln-14.json";
 import vokabeln15 from "@/data/modules/vokabeln-15.json";
 import vokabeln16 from "@/data/modules/vokabeln-16.json";
 import vokabeln17 from "@/data/modules/vokabeln-17.json";
+import vokabeln18 from "@/data/modules/vokabeln-18.json";
 import phrasenModule from "@/data/modules/phrasen.json";
 import zahlenModule from "@/data/modules/zahlen.json";
 import ausspracheTipps from "@/data/modules/aussprache-tipps.json";
@@ -189,6 +190,7 @@ export const moduleDataMap: Record<string, Module> = {
   "vokabeln-15": vokabeln15 as unknown as VocabModule,
   "vokabeln-16": vokabeln16 as unknown as VocabModule,
   "vokabeln-17": vokabeln17 as unknown as VocabModule,
+  "vokabeln-18": vokabeln18 as unknown as VocabModule,
   "phrasen": phrasenModule as unknown as PhrasesModule,
   "zahlen": zahlenModule as unknown as NumbersModule,
   "aussprache-tipps": ausspracheTipps as unknown as TipsModule,

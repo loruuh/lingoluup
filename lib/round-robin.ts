@@ -224,7 +224,8 @@ export async function markSeen(
   }
 
   return {
-    seenCount: current.seenIds.size,
+    // Nur IDs zählen, die noch im Modul sind (verschobene/gelöschte Einträge ignorieren)
+    seenCount: allVocabIds.filter((id) => current.seenIds.has(id)).length,
     total,
     round: current.round,
     roundJustCompleted,
@@ -245,9 +246,13 @@ export function pickNext(
   moduleVocab: Vocabulary[],
   seenSet: Set<string>
 ): Vocabulary | null {
+  if (moduleVocab.length === 0) return null;
   const unseen = moduleVocab.filter((v) => !seenSet.has(v.id));
-  if (unseen.length === 0) return null;
-  return unseen[Math.floor(Math.random() * unseen.length)];
+  // Alle aktuellen Wörter schon gesehen (z. B. weil ungesehene Wörter aus dem
+  // Modul entfernt wurden): irgendeins zeigen – das nächste markSeen schließt
+  // dann die Runde ab, statt dass das Modul ohne Karte hängen bleibt.
+  const pool = unseen.length > 0 ? unseen : moduleVocab;
+  return pool[Math.floor(Math.random() * pool.length)];
 }
 
 // ── Public: Play count helpers ────────────────────────────────────────────────

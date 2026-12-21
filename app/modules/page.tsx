@@ -118,7 +118,7 @@ export default function Home() {
       const moduleVocab = getModuleVocab(moduleId);
       const progress = await getProgress(moduleId);
       setRrSeenSet(progress.seenIds);
-      setRrSeenCount(progress.seenIds.size);
+      setRrSeenCount(moduleVocab.filter((v) => progress.seenIds.has(v.id)).length);
       setRrTotal(moduleVocab.length);
       setRrRound(progress.round);
       setPlayCounts(progress.playCounts);
