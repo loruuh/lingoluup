@@ -7,6 +7,7 @@ import HistoryButton from "./HistoryButton";
 import SearchButton from "./SearchButton";
 import { NavIcon } from "./NavIcon";
 import Link from "next/link";
+import { VERBS_HIDDEN } from "@/lib/hidden-modules";
 import { getModulePlayCounts, calcModuleAverage } from "@/lib/round-robin";
 
 const BookIcon = () => (
@@ -69,7 +70,7 @@ const LEVEL_GROUPS: { id: string; label: string; sublabel: string; emoji: string
   },
   {
     id: "verben",
-    hidden: true, // vorübergehend ausgeblendet – auf false setzen, um wieder anzuzeigen
+    hidden: VERBS_HIDDEN, // Schalter in lib/hidden-modules.ts
     label: "Verben",
     sublabel: "Konjugationen · 15 Verben",
     emoji: "⚡",

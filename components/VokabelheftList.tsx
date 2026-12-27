@@ -2,6 +2,7 @@
 
 import { resolveFavorite } from "@/lib/favorites";
 import { removeFavorite } from "@/lib/local-storage";
+import { skipInRandomDraw } from "@/lib/random-vocab";
 
 interface VokabelheftListProps {
   favorites: string[];
@@ -45,6 +46,7 @@ export default function VokabelheftList({
 }: VokabelheftListProps) {
   const handleDelete = (vocabId: string) => {
     removeFavorite(vocabId);
+    skipInRandomDraw([vocabId]); // gelöscht = gelernt/unerwünscht → nicht gleich wieder zufällig ziehen
     onUpdate();
     window.dispatchEvent(new CustomEvent("favoritesChanged"));
   };
@@ -59,7 +61,7 @@ export default function VokabelheftList({
         <p className="text-gray-500 text-sm max-w-xs leading-relaxed">
           Tippe beim Lernen auf das{" "}
           <span className="text-secondary font-semibold">♥ Herz</span>{" "}
-          um Vokabeln hier zu speichern.
+          um Vokabeln hier zu speichern, oder füge oben zufällige hinzu.
         </p>
       </div>
     );

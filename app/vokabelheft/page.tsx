@@ -5,6 +5,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import VokabelheftList from "@/components/VokabelheftList";
+import RandomVocabPanel from "@/components/RandomVocabPanel";
 import VokabelheftToggle from "@/components/VokabelheftToggle";
 import { getFavorites, getHistory, type HistoryEntry } from "@/lib/local-storage";
 import { getVocabById } from "@/lib/spaced-repetition";
@@ -122,6 +123,8 @@ export default function VokabelheftPage() {
           {/* ── Vokabeln View ── */}
           {!showHistory && (
             <>
+              <RandomVocabPanel favorites={favorites} />
+
               <VokabelheftList
                 favorites={favorites}
                 resolvedCount={resolvedCount}
