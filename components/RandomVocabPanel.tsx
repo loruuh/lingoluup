@@ -73,11 +73,10 @@ export default function RandomVocabPanel({ favorites }: { favorites: string[] })
           const entry = resolveFavorite(id);
           if (!entry) return null;
           return (
-            <li key={id} className="flex items-center justify-between gap-3 py-1.5">
-              <div className="min-w-0 break-words text-sm leading-snug">
-                <span className="text-primary font-medium">{entry.spanish}</span>
-                <span className="block text-gray-400 text-xs mt-0.5">{entry.german}</span>
-              </div>
+            // Spanisch links, Deutsch rechts: mit Abstand, damit man sich erst selbst abfragen kann
+            <li key={id} className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_auto] items-center gap-3 py-1.5">
+              <span lang="es" className="break-words text-sm leading-snug text-primary font-medium">{entry.spanish}</span>
+              <span className="break-words text-right text-xs leading-snug text-gray-400">{entry.german}</span>
               <button
                 onClick={() => handleKnown(id)}
                 aria-label={`${entry.spanish}: kenne ich schon, aus dem Vokabelheft entfernen`}
