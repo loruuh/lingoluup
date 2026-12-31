@@ -65095,5 +65095,550 @@
       "antes de enviarlo": "bevor ich sie abschicke"
     },
     "note": "auch: Tafelschwamm; in Lateinamerika: Radiergummi"
+  },
+  {
+    "id": "4251",
+    "spanish": "el cabrón",
+    "german": "der Mistkerl / das Arschloch (Schimpfwort)",
+    "type": "noun",
+    "sentence_es": "Ese cabrón me ha robado la bici.",
+    "sentence_de": "Dieser Mistkerl hat mir das Fahrrad geklaut.",
+    "audio": "",
+    "word_translations": {
+      "ese cabrón": "dieser Mistkerl",
+      "me ha robado": "hat mir geklaut",
+      "la bici": "das Fahrrad"
+    },
+    "note": "(derb/vulgär — nur informell verwenden). Unter Freunden auch kumpelhaft; wörtlich: der Ziegenbock"
+  },
+  {
+    "id": "4252",
+    "spanish": "la perra",
+    "german": "die Hündin / die Schlampe (vulgär)",
+    "type": "noun",
+    "sentence_es": "La perra de mi vecina ha tenido cachorros.",
+    "sentence_de": "Die Hündin meiner Nachbarin hat Welpen bekommen.",
+    "audio": "",
+    "word_translations": {
+      "la perra": "die Hündin",
+      "de mi vecina": "meiner Nachbarin",
+      "ha tenido cachorros": "hat Welpen bekommen"
+    },
+    "note": "Als Schimpfwort für eine Frau derb/vulgär"
+  },
+  {
+    "id": "4253",
+    "spanish": "la chingada",
+    "german": "vulgärer Kraftausdruck (vete a la chingada = verpiss dich)",
+    "type": "noun",
+    "sentence_es": "¡Vete a la chingada y déjame en paz!",
+    "sentence_de": "Verpiss dich und lass mich in Ruhe!",
+    "audio": "",
+    "word_translations": {
+      "vete a la chingada": "verpiss dich",
+      "y": "und",
+      "déjame en paz": "lass mich in Ruhe"
+    },
+    "note": "Mexiko; (derb/vulgär — nur informell verwenden)"
+  },
+  {
+    "id": "4254",
+    "spanish": "el pendejo",
+    "german": "der Idiot / der Vollidiot (Schimpfwort)",
+    "type": "noun",
+    "sentence_es": "No seas pendejo y ponte el casco.",
+    "sentence_de": "Sei kein Idiot und setz den Helm auf.",
+    "audio": "",
+    "word_translations": {
+      "no seas pendejo": "sei kein Idiot",
+      "y": "und",
+      "ponte el casco": "setz den Helm auf"
+    },
+    "note": "v.a. Mexiko; (derb/vulgär — nur informell verwenden). In Argentinien: Bengel / Jugendlicher"
+  },
+  {
+    "id": "4255",
+    "spanish": "el culero",
+    "german": "das Arschloch / der Fiesling (Schimpfwort)",
+    "type": "noun",
+    "sentence_es": "No seas culero y ayúdame.",
+    "sentence_de": "Sei kein Arschloch und hilf mir.",
+    "audio": "",
+    "word_translations": {
+      "no seas culero": "sei kein Arschloch",
+      "y": "und",
+      "ayúdame": "hilf mir"
+    },
+    "note": "Mexiko; (derb/vulgär — nur informell verwenden)"
+  },
+  {
+    "id": "4256",
+    "spanish": "la suegra",
+    "german": "die Schwiegermutter",
+    "type": "noun",
+    "sentence_es": "Mi suegra viene a comer el domingo.",
+    "sentence_de": "Meine Schwiegermutter kommt am Sonntag zum Essen.",
+    "audio": "",
+    "word_translations": {
+      "mi suegra": "meine Schwiegermutter",
+      "viene a comer": "kommt zum Essen",
+      "el domingo": "am Sonntag"
+    },
+    "note": "el suegro = der Schwiegervater; los suegros = die Schwiegereltern"
+  },
+  {
+    "id": "4257",
+    "spanish": "asomarse",
+    "german": "sich hinauslehnen / hinausschauen",
+    "type": "verb",
+    "sentence_es": "Asómate a la ventana, está nevando.",
+    "sentence_de": "Schau mal aus dem Fenster, es schneit.",
+    "audio": "",
+    "word_translations": {
+      "asómate a la ventana": "schau mal aus dem Fenster",
+      "está nevando": "es schneit"
+    },
+    "note": "Imperativ: ¡asómate! = schau mal raus!"
+  },
+  {
+    "id": "4258",
+    "spanish": "el belén",
+    "german": "die Weihnachtskrippe",
+    "type": "noun",
+    "sentence_es": "En Navidad montamos el belén en el salón.",
+    "sentence_de": "An Weihnachten bauen wir die Krippe im Wohnzimmer auf.",
+    "audio": "",
+    "word_translations": {
+      "en Navidad": "an Weihnachten",
+      "montamos": "bauen wir auf",
+      "el belén": "die Krippe",
+      "en el salón": "im Wohnzimmer"
+    },
+    "note": "Belén (großgeschrieben) = Bethlehem; auch ein Frauenname"
+  },
+  {
+    "id": "4259",
+    "spanish": "el pastorcillo",
+    "german": "der Hirtenjunge / der kleine Hirte",
+    "type": "noun",
+    "sentence_es": "Mi hijo hace de pastorcillo en la obra de Navidad.",
+    "sentence_de": "Mein Sohn spielt im Weihnachtsstück den Hirtenjungen.",
+    "audio": "",
+    "word_translations": {
+      "mi hijo": "mein Sohn",
+      "hace de pastorcillo": "spielt den Hirtenjungen",
+      "en la obra de Navidad": "im Weihnachtsstück"
+    },
+    "note": "Verkleinerung von el pastor = der Hirte"
+  },
+  {
+    "id": "4260",
+    "spanish": "el rebaño",
+    "german": "die Herde",
+    "type": "noun",
+    "sentence_es": "El pastor cuida de su rebaño de ovejas.",
+    "sentence_de": "Der Hirte kümmert sich um seine Schafherde.",
+    "audio": "",
+    "word_translations": {
+      "el pastor": "der Hirte",
+      "cuida de": "kümmert sich um",
+      "su rebaño de ovejas": "seine Schafherde"
+    }
+  },
+  {
+    "id": "4261",
+    "spanish": "el requesón",
+    "german": "der Quark / der Hüttenkäse",
+    "type": "noun",
+    "sentence_es": "Desayuno requesón con miel y nueces.",
+    "sentence_de": "Ich frühstücke Quark mit Honig und Nüssen.",
+    "audio": "",
+    "word_translations": {
+      "desayuno": "ich frühstücke",
+      "requesón": "Quark",
+      "con miel": "mit Honig",
+      "y nueces": "und Nüssen"
+    },
+    "note": "ähnlich wie Ricotta, nicht genau wie deutscher Quark"
+  },
+  {
+    "id": "4262",
+    "spanish": "la manteca",
+    "german": "das Schmalz",
+    "type": "noun",
+    "sentence_es": "Mi abuela hace las galletas con manteca.",
+    "sentence_de": "Meine Oma macht die Kekse mit Schmalz.",
+    "audio": "",
+    "word_translations": {
+      "mi abuela": "meine Oma",
+      "hace las galletas": "macht die Kekse",
+      "con manteca": "mit Schmalz"
+    },
+    "note": "In Argentinien/Uruguay: die Butter"
+  },
+  {
+    "id": "4263",
+    "spanish": "el portal",
+    "german": "der Hauseingang",
+    "type": "noun",
+    "sentence_es": "Te espero abajo, en el portal.",
+    "sentence_de": "Ich warte unten im Hauseingang auf dich.",
+    "audio": "",
+    "word_translations": {
+      "te espero": "ich warte auf dich",
+      "abajo": "unten",
+      "en el portal": "im Hauseingang"
+    }
+  },
+  {
+    "id": "4264",
+    "spanish": "asequible",
+    "german": "erschwinglich / bezahlbar",
+    "type": "adjective",
+    "sentence_es": "Buscamos un piso asequible en el centro.",
+    "sentence_de": "Wir suchen eine bezahlbare Wohnung im Zentrum.",
+    "audio": "",
+    "word_translations": {
+      "buscamos": "wir suchen",
+      "un piso asequible": "eine bezahlbare Wohnung",
+      "en el centro": "im Zentrum"
+    }
+  },
+  {
+    "id": "4265",
+    "spanish": "el trastero",
+    "german": "der Abstellraum",
+    "type": "noun",
+    "sentence_es": "Las maletas están en el trastero.",
+    "sentence_de": "Die Koffer sind im Abstellraum.",
+    "audio": "",
+    "word_translations": {
+      "las maletas": "die Koffer",
+      "están": "sind",
+      "en el trastero": "im Abstellraum"
+    }
+  },
+  {
+    "id": "4266",
+    "spanish": "el punto limpio",
+    "german": "der Wertstoffhof / der Recyclinghof",
+    "type": "noun",
+    "sentence_es": "Tenemos que llevar el sofá viejo al punto limpio.",
+    "sentence_de": "Wir müssen das alte Sofa zum Wertstoffhof bringen.",
+    "audio": "",
+    "word_translations": {
+      "tenemos que llevar": "wir müssen bringen",
+      "el sofá viejo": "das alte Sofa",
+      "al punto limpio": "zum Wertstoffhof"
+    },
+    "note": "v.a. Spanien"
+  },
+  {
+    "id": "4267",
+    "spanish": "las mantas dobladas",
+    "german": "die gefalteten Decken",
+    "type": "noun",
+    "sentence_es": "Las mantas dobladas están en el armario.",
+    "sentence_de": "Die gefalteten Decken sind im Schrank.",
+    "audio": "",
+    "word_translations": {
+      "las mantas dobladas": "die gefalteten Decken",
+      "están": "sind",
+      "en el armario": "im Schrank"
+    },
+    "note": "doblar = falten / biegen; doblado/a = gefaltet"
+  },
+  {
+    "id": "4268",
+    "spanish": "el paño húmedo",
+    "german": "das feuchte Tuch",
+    "type": "noun",
+    "sentence_es": "Limpia la pantalla con un paño húmedo.",
+    "sentence_de": "Wisch den Bildschirm mit einem feuchten Tuch ab.",
+    "audio": "",
+    "word_translations": {
+      "limpia": "wisch ab",
+      "la pantalla": "den Bildschirm",
+      "con un paño húmedo": "mit einem feuchten Tuch"
+    }
+  },
+  {
+    "id": "4269",
+    "spanish": "delante",
+    "german": "vorne / davor",
+    "type": "adverb",
+    "sentence_es": "Yo me siento delante, al lado del conductor.",
+    "sentence_de": "Ich setze mich nach vorne, neben den Fahrer.",
+    "audio": "",
+    "word_translations": {
+      "yo me siento": "ich setze mich",
+      "delante": "nach vorne",
+      "al lado del conductor": "neben den Fahrer"
+    },
+    "note": "delante de = vor (örtlich)"
+  },
+  {
+    "id": "4270",
+    "spanish": "detrás",
+    "german": "hinten / dahinter",
+    "type": "adverb",
+    "sentence_es": "El jardín está detrás de la casa.",
+    "sentence_de": "Der Garten ist hinter dem Haus.",
+    "audio": "",
+    "word_translations": {
+      "el jardín": "der Garten",
+      "está": "ist",
+      "detrás de la casa": "hinter dem Haus"
+    },
+    "note": "detrás de = hinter (örtlich)"
+  },
+  {
+    "id": "4271",
+    "spanish": "triunfar",
+    "german": "Erfolg haben / triumphieren",
+    "type": "verb",
+    "sentence_es": "Quiere triunfar como cantante.",
+    "sentence_de": "Sie will als Sängerin Erfolg haben.",
+    "audio": "",
+    "word_translations": {
+      "quiere": "sie will",
+      "triunfar": "Erfolg haben",
+      "como cantante": "als Sängerin"
+    }
+  },
+  {
+    "id": "4272",
+    "spanish": "la viuda",
+    "german": "die Witwe",
+    "type": "noun",
+    "sentence_es": "La viuda vive sola en una casa enorme.",
+    "sentence_de": "Die Witwe lebt allein in einem riesigen Haus.",
+    "audio": "",
+    "word_translations": {
+      "la viuda": "die Witwe",
+      "vive sola": "lebt allein",
+      "en una casa enorme": "in einem riesigen Haus"
+    },
+    "note": "el viudo = der Witwer"
+  },
+  {
+    "id": "4273",
+    "spanish": "la bandera",
+    "german": "die Flagge / die Fahne",
+    "type": "noun",
+    "sentence_es": "Las banderas ondean delante del ayuntamiento.",
+    "sentence_de": "Die Flaggen wehen vor dem Rathaus.",
+    "audio": "",
+    "word_translations": {
+      "las banderas": "die Flaggen",
+      "ondean": "wehen",
+      "delante del ayuntamiento": "vor dem Rathaus"
+    }
+  },
+  {
+    "id": "4274",
+    "spanish": "la autopista",
+    "german": "die Autobahn",
+    "type": "noun",
+    "sentence_es": "Hay mucho tráfico en la autopista.",
+    "sentence_de": "Auf der Autobahn ist viel Verkehr.",
+    "audio": "",
+    "word_translations": {
+      "hay": "es gibt",
+      "mucho tráfico": "viel Verkehr",
+      "en la autopista": "auf der Autobahn"
+    },
+    "note": "In Spanien oft mautpflichtig; la autovía = mautfreie Schnellstraße"
+  },
+  {
+    "id": "4275",
+    "spanish": "el contrabando",
+    "german": "der Schmuggel",
+    "type": "noun",
+    "sentence_es": "La policía lucha contra el contrabando de tabaco.",
+    "sentence_de": "Die Polizei kämpft gegen den Tabakschmuggel.",
+    "audio": "",
+    "word_translations": {
+      "la policía": "die Polizei",
+      "lucha contra": "kämpft gegen",
+      "el contrabando de tabaco": "den Tabakschmuggel"
+    }
+  },
+  {
+    "id": "4276",
+    "spanish": "suceder",
+    "german": "geschehen / passieren",
+    "type": "verb",
+    "sentence_es": "Nadie sabe qué sucedió anoche.",
+    "sentence_de": "Niemand weiß, was gestern Nacht passiert ist.",
+    "audio": "",
+    "word_translations": {
+      "nadie sabe": "niemand weiß",
+      "qué sucedió": "was passiert ist",
+      "anoche": "gestern Nacht"
+    },
+    "note": "Synonyme: pasar, ocurrir"
+  },
+  {
+    "id": "4277",
+    "spanish": "guardar algo",
+    "german": "etwas wegräumen / verstauen",
+    "type": "verb",
+    "sentence_es": "Guarda los juguetes antes de cenar.",
+    "sentence_de": "Räum die Spielsachen vor dem Abendessen weg.",
+    "audio": "",
+    "word_translations": {
+      "guarda": "räum weg",
+      "los juguetes": "die Spielsachen",
+      "antes de cenar": "vor dem Abendessen"
+    },
+    "note": "guardar heißt auch: aufbewahren, (Datei) speichern"
+  },
+  {
+    "id": "4278",
+    "spanish": "encerrado / encerrada",
+    "german": "eingesperrt / drinnen (im Haus)",
+    "type": "adjective",
+    "sentence_es": "Con esta lluvia llevamos todo el día encerrados en casa.",
+    "sentence_de": "Bei diesem Regen hocken wir schon den ganzen Tag drinnen.",
+    "audio": "",
+    "word_translations": {
+      "con esta lluvia": "bei diesem Regen",
+      "llevamos todo el día": "wir sind schon den ganzen Tag",
+      "encerrados en casa": "drinnen im Haus"
+    },
+    "note": "von encerrar = einsperren"
+  },
+  {
+    "id": "4279",
+    "spanish": "encima",
+    "german": "obendrauf / darüber",
+    "type": "adverb",
+    "sentence_es": "Deja las llaves encima de la mesa.",
+    "sentence_de": "Lass die Schlüssel auf dem Tisch liegen.",
+    "audio": "",
+    "word_translations": {
+      "deja": "lass liegen",
+      "las llaves": "die Schlüssel",
+      "encima de la mesa": "auf dem Tisch"
+    },
+    "note": "encima de = auf / über; ugs. auch: obendrein"
+  },
+  {
+    "id": "4280",
+    "spanish": "la entrega",
+    "german": "die Lieferung / die Übergabe",
+    "type": "noun",
+    "sentence_es": "La entrega del paquete es mañana.",
+    "sentence_de": "Die Lieferung des Pakets ist morgen.",
+    "audio": "",
+    "word_translations": {
+      "la entrega": "die Lieferung",
+      "del paquete": "des Pakets",
+      "es mañana": "ist morgen"
+    },
+    "note": "entregar = abgeben / übergeben"
+  },
+  {
+    "id": "4281",
+    "spanish": "la traga",
+    "german": "der Schwarm / die Verknalltheit",
+    "type": "noun",
+    "sentence_es": "Camila es mi traga desde el colegio.",
+    "sentence_de": "Camila ist seit der Schulzeit mein Schwarm.",
+    "audio": "",
+    "word_translations": {
+      "es mi traga": "ist mein Schwarm",
+      "desde el colegio": "seit der Schulzeit"
+    },
+    "note": "Kolumbien, ugs.; estar tragado/a de alguien = in jdn. verknallt sein"
+  },
+  {
+    "id": "4282",
+    "spanish": "acordarse",
+    "german": "sich erinnern",
+    "type": "verb",
+    "sentence_es": "No me acuerdo de su nombre.",
+    "sentence_de": "Ich erinnere mich nicht an seinen Namen.",
+    "audio": "",
+    "word_translations": {
+      "no me acuerdo de": "ich erinnere mich nicht an",
+      "su nombre": "seinen Namen"
+    },
+    "note": "mit de: acordarse de algo; acordar = vereinbaren"
+  },
+  {
+    "id": "4283",
+    "spanish": "mero / mera",
+    "german": "bloß / rein",
+    "type": "adjective",
+    "sentence_es": "Fue una mera casualidad.",
+    "sentence_de": "Es war reiner Zufall.",
+    "audio": "",
+    "word_translations": {
+      "fue": "es war",
+      "una mera casualidad": "reiner Zufall"
+    },
+    "note": "steht vor dem Substantiv; in Mexiko auch: genau / selbst (el mero mero = der Boss)"
+  },
+  {
+    "id": "4284",
+    "spanish": "terciarse",
+    "german": "sich ergeben / sich anbieten",
+    "type": "verb",
+    "sentence_es": "Si se tercia, cenamos juntos.",
+    "sentence_de": "Wenn es sich ergibt, essen wir zusammen zu Abend.",
+    "audio": "",
+    "word_translations": {
+      "si se tercia": "wenn es sich ergibt",
+      "cenamos": "essen wir zu Abend",
+      "juntos": "zusammen"
+    },
+    "note": "v.a. Spanien, meist als: si se tercia"
+  },
+  {
+    "id": "4285",
+    "spanish": "Sinterklaas",
+    "german": "Sinterklaas (der niederländische Nikolaus)",
+    "type": "noun",
+    "sentence_es": "Sinterklaas trae regalos a los niños en diciembre.",
+    "sentence_de": "Sinterklaas bringt den Kindern im Dezember Geschenke.",
+    "audio": "",
+    "word_translations": {
+      "trae regalos": "bringt Geschenke",
+      "a los niños": "den Kindern",
+      "en diciembre": "im Dezember"
+    },
+    "note": "niederländisches Wort; auf Spanisch: San Nicolás"
+  },
+  {
+    "id": "4286",
+    "spanish": "disfrazarse",
+    "german": "sich verkleiden",
+    "type": "verb",
+    "sentence_es": "En carnaval me disfrazo de pirata.",
+    "sentence_de": "An Karneval verkleide ich mich als Pirat.",
+    "audio": "",
+    "word_translations": {
+      "en carnaval": "an Karneval",
+      "me disfrazo de": "verkleide ich mich als",
+      "pirata": "Pirat"
+    },
+    "note": "disfrazarse de = sich verkleiden als; el disfraz = das Kostüm"
+  },
+  {
+    "id": "4287",
+    "spanish": "los Países Bajos",
+    "german": "die Niederlande",
+    "type": "noun",
+    "sentence_es": "Los Países Bajos son famosos por sus tulipanes.",
+    "sentence_de": "Die Niederlande sind berühmt für ihre Tulpen.",
+    "audio": "",
+    "word_translations": {
+      "los Países Bajos": "die Niederlande",
+      "son famosos por": "sind berühmt für",
+      "sus tulipanes": "ihre Tulpen"
+    },
+    "note": "ugs. auch: Holanda"
   }
 ]

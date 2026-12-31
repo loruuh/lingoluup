@@ -278,8 +278,8 @@
     },
     {
       "id": "p22",
-      "spanish": "No consigo dar en el clavo.",
-      "german": "Ich treffe nicht den Nagel auf den Kopf.",
+      "spanish": "dar en el clavo",
+      "german": "den Nagel auf den Kopf treffen",
       "literal": "",
       "sentence_es": "No consigo dar en el clavo.",
       "sentence_de": "Ich treffe nicht den Nagel auf den Kopf.",
@@ -1524,6 +1524,89 @@
         "comparar": "vergleichen",
         "dos cosas": "zwei Dinge",
         "a la vez": "gleichzeitig"
+      }
+    },
+    {
+      "id": "p115",
+      "spanish": "pasar volando",
+      "german": "wie im Flug vergehen",
+      "literal": "",
+      "sentence_es": "Las vacaciones siempre pasan volando.",
+      "sentence_de": "Der Urlaub vergeht immer wie im Flug.",
+      "audio": "",
+      "word_translations": {
+        "las vacaciones": "der Urlaub",
+        "siempre": "immer",
+        "pasan volando": "vergeht wie im Flug"
+      }
+    },
+    {
+      "id": "p116",
+      "spanish": "por si acaso",
+      "german": "für alle Fälle / vorsichtshalber",
+      "literal": "",
+      "sentence_es": "Llévate una chaqueta, por si acaso.",
+      "sentence_de": "Nimm für alle Fälle eine Jacke mit.",
+      "audio": "",
+      "word_translations": {
+        "llévate": "nimm mit",
+        "una chaqueta": "eine Jacke",
+        "por si acaso": "für alle Fälle"
+      }
+    },
+    {
+      "id": "p117",
+      "spanish": "cinco grados bajo cero",
+      "german": "fünf Grad unter null",
+      "literal": "",
+      "sentence_es": "Esta mañana estábamos a cinco grados bajo cero.",
+      "sentence_de": "Heute Morgen hatten wir fünf Grad unter null.",
+      "audio": "",
+      "word_translations": {
+        "esta mañana": "heute Morgen",
+        "estábamos a": "hatten wir",
+        "cinco grados bajo cero": "fünf Grad unter null"
+      }
+    },
+    {
+      "id": "p118",
+      "spanish": "hace sol",
+      "german": "die Sonne scheint / es ist sonnig",
+      "literal": "",
+      "sentence_es": "Hoy hace sol, vamos a la playa.",
+      "sentence_de": "Heute scheint die Sonne, lass uns an den Strand gehen.",
+      "audio": "",
+      "word_translations": {
+        "hoy": "heute",
+        "hace sol": "scheint die Sonne",
+        "vamos a la playa": "lass uns an den Strand gehen"
+      }
+    },
+    {
+      "id": "p119",
+      "spanish": "tener sueño",
+      "german": "müde sein",
+      "literal": "",
+      "sentence_es": "Tengo sueño, me voy a la cama.",
+      "sentence_de": "Ich bin müde, ich gehe ins Bett.",
+      "audio": "",
+      "word_translations": {
+        "tengo sueño": "ich bin müde",
+        "me voy a la cama": "ich gehe ins Bett"
+      }
+    },
+    {
+      "id": "p120",
+      "spanish": "me viene bien",
+      "german": "das tut mir gut / das passt mir gut",
+      "literal": "",
+      "sentence_es": "Un poco de aire fresco me viene bien.",
+      "sentence_de": "Ein bisschen frische Luft tut mir gut.",
+      "audio": "",
+      "word_translations": {
+        "un poco de": "ein bisschen",
+        "aire fresco": "frische Luft",
+        "me viene bien": "tut mir gut"
       }
     }
   ]
