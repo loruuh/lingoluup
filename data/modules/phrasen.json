@@ -1608,6 +1608,20 @@
         "aire fresco": "frische Luft",
         "me viene bien": "tut mir gut"
       }
+    },
+    {
+      "id": "p121",
+      "spanish": "¿te parece?",
+      "german": "einverstanden?",
+      "literal": "",
+      "sentence_es": "Quedamos a las ocho, ¿te parece?",
+      "sentence_de": "Wir treffen uns um acht, einverstanden?",
+      "audio": "",
+      "word_translations": {
+        "quedamos": "wir treffen uns",
+        "a las ocho": "um acht",
+        "te parece": "einverstanden"
+      }
     }
   ]
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState, type ReactNode } from "react";
 import { resolveFavorite } from "@/lib/favorites";
 import { removeFavorite } from "@/lib/local-storage";
 import { skipInRandomDraw } from "@/lib/random-vocab";
@@ -16,7 +17,7 @@ function DeleteButton({ onClick, label }: { onClick: () => void; label: string }
   return (
     <button
       onClick={onClick}
-      className="ml-3 p-1.5 sm:opacity-0 sm:group-hover:opacity-100 hover:bg-[var(--notebook-delete-hover)] active:bg-[var(--notebook-delete-hover)] rounded-lg transition-all duration-150 shrink-0 focus-visible:outline-none focus-visible:opacity-100 focus-visible:ring-2 focus-visible:ring-red-400"
+      className="p-1.5 sm:opacity-0 sm:group-hover:opacity-100 hover:bg-[var(--notebook-delete-hover)] active:bg-[var(--notebook-delete-hover)] rounded-lg transition-all duration-150 shrink-0 focus-visible:outline-none focus-visible:opacity-100 focus-visible:ring-2 focus-visible:ring-red-400"
       aria-label={label}
     >
       <svg
@@ -37,6 +38,45 @@ function DeleteButton({ onClick, label }: { onClick: () => void; label: string }
   );
 }
 
+// Inhalt einer Spalte: bei ausgeblendeter Sprache einzeln per Antippen auf- und wieder zudeckbar
+function RevealCell({
+  hidden,
+  revealed,
+  onToggle,
+  hiddenLabel,
+  children,
+}: {
+  hidden: boolean;
+  revealed: boolean;
+  onToggle: () => void;
+  hiddenLabel: string;
+  children: ReactNode;
+}) {
+  const text = (
+    <span className="block min-w-0 break-words text-[var(--notebook-text)] text-sm font-medium leading-snug">
+      {children}
+    </span>
+  );
+  if (!hidden) return <div className="flex-1 min-w-0 pl-5 pr-3 py-3.5">{text}</div>;
+  return (
+    <button
+      type="button"
+      onClick={onToggle}
+      aria-label={revealed ? undefined : hiddenLabel}
+      title={revealed ? "Wieder verdecken" : "Aufdecken"}
+      className="flex flex-1 self-stretch items-center min-w-0 pl-5 pr-3 py-3.5 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary"
+    >
+      {revealed ? text : <span className="block h-3 w-20 max-w-full bg-[var(--notebook-placeholder)] rounded-full" />}
+    </button>
+  );
+}
+
+function toggleId(prev: Set<string>, id: string): Set<string> {
+  const next = new Set(prev);
+  if (!next.delete(id)) next.add(id);
+  return next;
+}
+
 export default function VokabelheftList({
   favorites,
   resolvedCount,
@@ -44,6 +84,14 @@ export default function VokabelheftList({
   hideGerman,
   hideSpanish,
 }: VokabelheftListProps) {
+  // Einzeln aufgedeckte Einträge je Sprache
+  const [revealedGerman, setRevealedGerman] = useState<Set<string>>(new Set());
+  const [revealedSpanish, setRevealedSpanish] = useState<Set<string>>(new Set());
+
+  // Nach dem Umschalten über die Buttons unten starten wieder alle verdeckt
+  useEffect(() => setRevealedGerman(new Set()), [hideGerman]);
+  useEffect(() => setRevealedSpanish(new Set()), [hideSpanish]);
+
   const handleDelete = (vocabId: string) => {
     removeFavorite(vocabId);
     skipInRandomDraw([vocabId]); // gelöscht = gelernt/unerwünscht → nicht gleich wieder zufällig ziehen
@@ -101,7 +149,7 @@ export default function VokabelheftList({
                 style={{ minHeight: "56px" }}
               >
                 <div className="flex items-center justify-between px-5 py-3.5 min-h-[56px]">
-                  <span className="min-w-0 break-words text-[var(--notebook-text-muted)] text-sm italic leading-snug">
+                  <span className="mr-3 min-w-0 break-words text-[var(--notebook-text-muted)] text-sm italic leading-snug">
                     Entfernter Eintrag ({vocabId})
                   </span>
                   <DeleteButton onClick={() => handleDelete(vocabId)} label="Entfernten Eintrag löschen" />
@@ -125,28 +173,30 @@ export default function VokabelheftList({
 
               <div className="grid grid-cols-2">
                 {/* German column */}
-                <div className="flex items-center min-w-0 px-5 py-3.5 min-h-[56px]">
-                  {!hideGerman ? (
-                    <span className="min-w-0 break-words text-[var(--notebook-text)] text-sm font-medium leading-snug">
-                      {vocab.german}
-                      {vocab.source !== "vocab" && vocab.note && (
-                        <span className="block text-[var(--notebook-text-muted)] text-xs font-normal mt-0.5">{vocab.note}</span>
-                      )}
-                    </span>
-                  ) : (
-                    <div className="h-3 w-20 bg-[var(--notebook-placeholder)] rounded-full" />
-                  )}
+                <div className="flex items-center min-w-0 min-h-[56px]">
+                  <RevealCell
+                    hidden={hideGerman}
+                    revealed={revealedGerman.has(vocabId)}
+                    onToggle={() => setRevealedGerman((prev) => toggleId(prev, vocabId))}
+                    hiddenLabel={hideSpanish ? "Deutsch aufdecken" : `Deutsch aufdecken: ${vocab.spanish}`}
+                  >
+                    {vocab.german}
+                    {vocab.source !== "vocab" && vocab.note && (
+                      <span className="block text-[var(--notebook-text-muted)] text-xs font-normal mt-0.5">{vocab.note}</span>
+                    )}
+                  </RevealCell>
                 </div>
 
                 {/* Spanish column + delete */}
-                <div className="flex items-center justify-between min-w-0 px-5 py-3.5 min-h-[56px]">
-                  {!hideSpanish ? (
-                    <span className="min-w-0 break-words text-[var(--notebook-text)] text-sm font-medium leading-snug flex-1">
-                      {vocab.spanish}
-                    </span>
-                  ) : (
-                    <div className="h-3 w-20 bg-[var(--notebook-placeholder)] rounded-full flex-1" />
-                  )}
+                <div className="flex items-center min-w-0 min-h-[56px] pr-5">
+                  <RevealCell
+                    hidden={hideSpanish}
+                    revealed={revealedSpanish.has(vocabId)}
+                    onToggle={() => setRevealedSpanish((prev) => toggleId(prev, vocabId))}
+                    hiddenLabel={hideGerman ? "Spanisch aufdecken" : `Spanisch aufdecken: ${vocab.german}`}
+                  >
+                    {vocab.spanish}
+                  </RevealCell>
 
                   {/* Delete button — always visible on mobile, hover on desktop */}
                   <DeleteButton onClick={() => handleDelete(vocabId)} label="Vokabel löschen" />

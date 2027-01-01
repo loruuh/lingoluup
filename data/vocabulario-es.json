@@ -30253,24 +30253,6 @@
     }
   },
   {
-    "id": "1858",
-    "spanish": "el decreto",
-    "german": "das Dekret",
-    "type": "noun",
-    "sentence_es": "El gobierno publicó un nuevo decreto ayer.",
-    "sentence_de": "Die Regierung veröffentlichte gestern ein neues Dekret.",
-    "audio": "/audio/1858.mp3",
-    "word_translations": {
-      "el": "der/das",
-      "gobierno": "Regierung",
-      "publicó": "veröffentlichte",
-      "un": "ein",
-      "nuevo": "neu",
-      "decreto": "Dekret",
-      "ayer": "gestern"
-    }
-  },
-  {
     "id": "1859",
     "spanish": "la resolución",
     "german": "der Beschluss",
@@ -30815,23 +30797,6 @@
       "mi": "meine",
       "expediente": "Akte/Dossier",
       "completo": "vollständig"
-    }
-  },
-  {
-    "id": "1892",
-    "spanish": "el dossier",
-    "german": "das Dossier",
-    "type": "noun",
-    "sentence_es": "El abogado revisó el dossier del cliente.",
-    "sentence_de": "Der Anwalt überprüfte die Akte des Klienten.",
-    "audio": "/audio/1892.mp3",
-    "word_translations": {
-      "el": "der",
-      "abogado": "Anwalt",
-      "revisó": "überprüfte",
-      "dossier": "Akte/Dossier",
-      "del": "des",
-      "cliente": "Klient"
     }
   },
   {
