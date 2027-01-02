@@ -172,8 +172,8 @@ export default function VokabelheftList({
               <div className="absolute left-1/2 top-0 bottom-0 w-0.5 bg-[var(--notebook-margin)]" />
 
               <div className="grid grid-cols-2">
-                {/* German column */}
-                <div className="flex items-center min-w-0 min-h-[56px]">
+                {/* German column + delete */}
+                <div className="flex items-center min-w-0 min-h-[56px] pr-3">
                   <RevealCell
                     hidden={hideGerman}
                     revealed={revealedGerman.has(vocabId)}
@@ -185,6 +185,9 @@ export default function VokabelheftList({
                       <span className="block text-[var(--notebook-text-muted)] text-xs font-normal mt-0.5">{vocab.note}</span>
                     )}
                   </RevealCell>
+
+                  {/* Gleicher Mülleimer wie rechts, damit man auch von der deutschen Seite aus löschen kann */}
+                  <DeleteButton onClick={() => handleDelete(vocabId)} label="Vokabel löschen" />
                 </div>
 
                 {/* Spanish column + delete */}
